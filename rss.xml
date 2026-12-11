@@ -259,18 +259,30 @@
 .step{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 24px 10px;margin:22px 0;scroll-margin-top:16px}.step-head{display:flex;gap:14px;align-items:center;margin:0 0 12px}.step-num{flex:none;width:46px;height:46px;border-radius:50%;background:var(--brand);color:#fff;font:800 22px/46px Inter,sans-serif;text-align:center}.step:nth-of-type(even) .step-num{background:var(--accent)}.step h2{margin:0;font-size:clamp(20px,3vw,24px)}.step ul{list-style:none;padding:0;margin:0 0 14px}.step li{position:relative;padding:0 0 0 22px;margin:8px 0;font:17px/1.5 Inter,sans-serif}.step li:before{content:'';position:absolute;left:4px;top:.55em;width:8px;height:8px;border-radius:50%;background:var(--accent)}.step p{font:16px/1.55 Inter,sans-serif;color:#3d3a34}.step img{margin:6px 0 14px}details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin:10px 0;padding:0 18px}summary{cursor:pointer;font:600 17px/1.4 Inter,sans-serif;padding:14px 0;list-style:none}summary::-webkit-details-marker{display:none}summary:after{content:'+';float:right;color:var(--accent);font-weight:800}details[open] summary:after{content:'−'}details p,details li{font:16px/1.55 Inter,sans-serif}<p>Чтобы защитить права на квартиру, сохраните договор покупки и документы, по которым видно, чьи деньги пошли на оплату. Кому достанется квартира, можно заранее закрепить в брачном договоре у нотариуса.</p>
 <p>Ниже 8 ситуаций. Нажмите на цифру на картинке, чтобы перейти к шагу.</p>
 1<h2>Квартира была вашей до брака</h2>
+<figure>
+<img src="https://loginova-home.ru/blog/kvartira-i-brak/shag-1-do-braka.png">
+</figure>
+
 <ul>
 <li>Квартира, которая принадлежала вам до регистрации брака, по общему правилу остаётся вашей.</li>
 <li>Сохраните договор, платёжки и выписки. Если платили личными деньгами, сохраните и документы, откуда они взялись, например договор продажи прежней квартиры.</li>
 <li>Ипотеку взяли до брака, а в браке платили общими деньгами? Второй супруг вправе требовать половину этих платежей.</li>
 </ul>
 2<h2>Квартира куплена в браке</h2>
+<figure>
+<img src="https://loginova-home.ru/blog/kvartira-i-brak/shag-2-v-brake.png">
+</figure>
+
 <ul>
 <li>Квартира, купленная в браке за общие деньги, по общему правилу принадлежит обоим, на кого бы ни была записана.</li>
 <li>При разделе доли по умолчанию равные.</li>
 <li>Часть оплатили деньгами от продажи своей добрачной квартиры? Эта часть может остаться вашей, если докажете: договор продажи, выписки, даты платежей.</li>
 </ul>
 3<h2>Ипотека в браке</h2>
+<figure>
+<img src="https://loginova-home.ru/blog/kvartira-i-brak/shag-3-ipoteka.png">
+</figure>
+
 <ul>
 <li>Заёмщики указаны в кредитном договоре. Если заёмщик один супруг, взыскать его долг из общего имущества можно, когда суд установит, что всё полученное ушло на нужды семьи.</li>
 <li>Когда один супруг отдаёт в залог общую квартиру, по общему правилу нужно нотариальное согласие второго.</li>
@@ -278,17 +290,29 @@
 <li>Семейная ипотека по договорам с 1 февраля 2026 года: супруг становится заёмщиком, даже если есть брачный договор. Исключения: у супруга нет гражданства РФ или заёмщик участник военной ипотеки.</li>
 </ul>
 4<h2>Подарок и наследство</h2>
+<figure>
+<img src="https://loginova-home.ru/blog/kvartira-i-brak/shag-4-podarok.png">
+</figure>
+
 <ul>
 <li>Квартира, подаренная только вам или полученная вами по наследству, ваша.</li>
 <li>Родители дают деньги на квартиру в браке? Оформите договор дарения денег на вас и переведите их на счёт оплаты безналом.</li>
 <li>В споре суд проверяет, кому подарены деньги и ушли ли они на эту квартиру. Договор и выписки могут это подтвердить.</li>
 </ul>
 5<h2>Своя квартира и ремонт в браке</h2>
+<figure>
+<img src="https://loginova-home.ru/blog/kvartira-i-brak/shag-5-remont.png">
+</figure>
+
 <ul>
 <li>Суд может признать вашу личную квартиру общей, если вложения в браке значительно увеличили её стоимость: капремонт, реконструкция за общие деньги или трудом второго супруга.</li>
 <li>Сам факт ремонта ничего не решает, важен заметный рост стоимости.</li>
 </ul>
 6<h2>Продажа квартиры</h2>
+<figure>
+<img src="https://loginova-home.ru/blog/kvartira-i-brak/shag-6-prodazha.png">
+</figure>
+
 <ul>
 <li>Когда один супруг продаёт общую квартиру, по общему правилу нужно нотариальное согласие второго. Без него сделку могут оспорить.</li>
 <li>Срок для этого год с момента, когда супруг узнал или должен был узнать о сделке.</li>
@@ -296,6 +320,10 @@
 <li>Покупаете у человека в разводе? Проверьте основание покупки квартиры, соглашение или решение суда о разделе, если оно есть, и свежую выписку ЕГРН.</li>
 </ul>
 7<h2>Брачный договор</h2>
+<figure>
+<img src="https://loginova-home.ru/blog/kvartira-i-brak/shag-7-dogovor.png">
+</figure>
+
 <ul>
 <li>Брачный договор это соглашение будущих или нынешних супругов об их имущественных правах в браке и при разводе. Его удостоверяет нотариус.</li>
 <li>Подписать можно до свадьбы (действует с регистрации брака) или в браке.</li>
@@ -304,6 +332,10 @@
 </ul>
 <p>Я за брачный договор. Эмоции в сторону, включаем рацио и действуем по шагам. К любви это не имеет никакого отношения.</p>
 8<h2>Развод и раздел</h2>
+<figure>
+<img src="https://loginova-home.ru/blog/kvartira-i-brak/shag-8-razdel.png">
+</figure>
+
 <ul>
 <li>Если брачный договор решает, кому при разводе достаётся эта квартира, применяют его.</li>
 <li>Если нет, общую квартиру делят нотариальным соглашением, при споре через суд.</li>
