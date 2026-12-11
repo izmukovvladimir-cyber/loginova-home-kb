@@ -1,5 +1,98 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Натали Логинова. Статьи о покупке квартиры</title><link>https://loginova-home.ru/blog/</link><description>Разбираю ипотеку, новостройки и сделки на цифрах.</description><language>ru</language><atom:link href="https://loginova-home.ru/rss.xml" rel="self" type="application/rss+xml"/><item><title>Своя квартира после 40: план покупки по шагам</title><link>https://loginova-home.ru/blog/svoya-kvartira-posle-40/</link><pdalink>https://loginova-home.ru/blog/svoya-kvartira-posle-40/</pdalink><guid isPermaLink="true">https://loginova-home.ru/blog/svoya-kvartira-posle-40/</guid><pubDate>Thu, 10 Dec 2026 09:00:00 +0300</pubDate><media:rating scheme="urn:simple">nonadult</media:rating><category>format-article</category><category>index</category><category>comment-all</category><description>Как купить свою квартиру после 40 лет: бюджет, ипотека до 75 лет, первый взнос, продать или сдавать своё жильё, район на годы вперёд, проверка сделки и налоговый вычет. 8 шагов.</description><enclosure url="https://loginova-home.ru/blog/svoya-kvartira-posle-40/cover.png" type="image/png"/><content:encoded><![CDATA[<figure><img src="https://loginova-home.ru/blog/svoya-kvartira-posle-40/cover.png"></figure><a href="#shag-1" aria-label="Шаг 1" style="position:absolute;left:5.500%;top:83.651%;width:5%;height:9.524%;border-radius:50%"></a><a href="#shag-2" aria-label="Шаг 2" style="position:absolute;left:11.333%;top:83.651%;width:5%;height:9.524%;border-radius:50%"></a><a href="#shag-3" aria-label="Шаг 3" style="position:absolute;left:17.167%;top:83.651%;width:5%;height:9.524%;border-radius:50%"></a><a href="#shag-4" aria-label="Шаг 4" style="position:absolute;left:23.000%;top:83.651%;width:5%;height:9.524%;border-radius:50%"></a><a href="#shag-5" aria-label="Шаг 5" style="position:absolute;left:28.833%;top:83.651%;width:5%;height:9.524%;border-radius:50%"></a><a href="#shag-6" aria-label="Шаг 6" style="position:absolute;left:34.667%;top:83.651%;width:5%;height:9.524%;border-radius:50%"></a><a href="#shag-7" aria-label="Шаг 7" style="position:absolute;left:40.500%;top:83.651%;width:5%;height:9.524%;border-radius:50%"></a><a href="#shag-8" aria-label="Шаг 8" style="position:absolute;left:46.333%;top:83.651%;width:5%;height:9.524%;border-radius:50%"></a>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Натали Логинова. Статьи о покупке квартиры</title><link>https://loginova-home.ru/blog/</link><description>Разбираю ипотеку, новостройки и сделки на цифрах.</description><language>ru</language><atom:link href="https://loginova-home.ru/rss.xml" rel="self" type="application/rss+xml"/><item><title>Как подготовить квартиру к продаже: что окупится, по шагам</title><link>https://loginova-home.ru/blog/podgotovka-kvartiry-k-prodazhe/</link><pdalink>https://loginova-home.ru/blog/podgotovka-kvartiry-k-prodazhe/</pdalink><guid isPermaLink="true">https://loginova-home.ru/blog/podgotovka-kvartiry-k-prodazhe/</guid><pubDate>Fri, 11 Dec 2026 09:00:00 +0300</pubDate><media:rating scheme="urn:simple">nonadult</media:rating><category>format-article</category><category>index</category><category>comment-all</category><description>Подготовка квартиры к продаже: документы, уборка, стены, свет, текстиль, хоумстейджинг, фото для объявления. Что окупается при продаже и когда продавать как есть. 8 шагов.</description><enclosure url="https://loginova-home.ru/blog/podgotovka-kvartiry-k-prodazhe/cover.png" type="image/png"/><content:encoded><![CDATA[<figure><img src="https://loginova-home.ru/blog/podgotovka-kvartiry-k-prodazhe/cover.png"></figure><a href="#shag-1" aria-label="Шаг 1" style="position:absolute;left:5.500%;top:83.651%;width:5%;height:9.524%;border-radius:50%"></a><a href="#shag-2" aria-label="Шаг 2" style="position:absolute;left:11.333%;top:83.651%;width:5%;height:9.524%;border-radius:50%"></a><a href="#shag-3" aria-label="Шаг 3" style="position:absolute;left:17.167%;top:83.651%;width:5%;height:9.524%;border-radius:50%"></a><a href="#shag-4" aria-label="Шаг 4" style="position:absolute;left:23.000%;top:83.651%;width:5%;height:9.524%;border-radius:50%"></a><a href="#shag-5" aria-label="Шаг 5" style="position:absolute;left:28.833%;top:83.651%;width:5%;height:9.524%;border-radius:50%"></a><a href="#shag-6" aria-label="Шаг 6" style="position:absolute;left:34.667%;top:83.651%;width:5%;height:9.524%;border-radius:50%"></a><a href="#shag-7" aria-label="Шаг 7" style="position:absolute;left:40.500%;top:83.651%;width:5%;height:9.524%;border-radius:50%"></a><a href="#shag-8" aria-label="Шаг 8" style="position:absolute;left:46.333%;top:83.651%;width:5%;height:9.524%;border-radius:50%"></a>
+.step{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 24px 10px;margin:22px 0;scroll-margin-top:16px}.step-head{display:flex;gap:14px;align-items:center;margin:0 0 12px}.step-num{flex:none;width:46px;height:46px;border-radius:50%;background:var(--brand);color:#fff;font:800 22px/46px Inter,sans-serif;text-align:center}.step:nth-of-type(even) .step-num{background:var(--accent)}.step h2{margin:0;font-size:clamp(20px,3vw,24px)}.step ul{list-style:none;padding:0;margin:0 0 14px}.step li{position:relative;padding:0 0 0 22px;margin:8px 0;font:17px/1.5 Inter,sans-serif}.step li:before{content:'';position:absolute;left:4px;top:.55em;width:8px;height:8px;border-radius:50%;background:var(--accent)}.step p{font:16px/1.55 Inter,sans-serif;color:#3d3a34}.step img{margin:6px 0 14px}details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin:10px 0;padding:0 18px}summary{cursor:pointer;font:600 17px/1.4 Inter,sans-serif;padding:14px 0;list-style:none}summary::-webkit-details-marker{display:none}summary:after{content:'+';float:right;color:var(--accent);font-weight:800}details[open] summary:after{content:'−'}details p,details li{font:16px/1.55 Inter,sans-serif}<p>Покупатель решает в первую минуту на показе, а часто ещё раньше, по фото в объявлении. Свет, чистота и запах работают на цену. Ниже 8 шагов подготовки, от документов до фото.</p>
+<p>Нажмите на цифру на картинке, чтобы перейти к шагу.</p>
+1<h2>Документы до объявления</h2>
+<figure>
+<img src="https://loginova-home.ru/blog/podgotovka-kvartiry-k-prodazhe/shag-1-dokumenty.png">
+</figure>
+
+<ul>
+<li>Выписка из ЕГРН о собственниках и обременениях.</li>
+<li>Кто прописан в квартире и куда будете выписываться. Дети выписываются только вместе с регистрацией по новому адресу.</li>
+<li>Покупали с маткапиталом? Проверьте, выделены ли доли детям.</li>
+<li>Была перепланировка? Она должна быть узаконена, иначе часть покупателей и банков откажется.</li>
+<li>Ипотека не закрыта? Узнайте остаток долга в банке.</li>
+</ul>
+2<h2>Уборка и вывоз старого</h2>
+<figure>
+<img src="https://loginova-home.ru/blog/podgotovka-kvartiry-k-prodazhe/shag-2-uborka.png">
+</figure>
+
+<ul>
+<li>Вывезите изношенное и всё, чем не пользуетесь.</li>
+<li>Освободите поверхности, шкафы и балкон: комнаты кажутся больше.</li>
+<li>Генеральная уборка: окна, сантехника, кухня.</li>
+</ul>
+3<h2>Стены</h2>
+<figure>
+<img src="https://loginova-home.ru/blog/podgotovka-kvartiry-k-prodazhe/shag-3-steny.png">
+</figure>
+
+<ul>
+<li>Светлая спокойная краска.</li>
+<li>Заделайте трещины, сколы и следы от мебели.</li>
+<li>Яркие и тёмные стены лучше перекрасить: на фото они съедают площадь.</li>
+</ul>
+4<h2>Свет</h2>
+<figure>
+<img src="https://loginova-home.ru/blog/podgotovka-kvartiry-k-prodazhe/shag-4-svet.png">
+</figure>
+
+<ul>
+<li>Новые люстры и лампы вместо старых.</li>
+<li>Одинаковый тёплый свет во всех комнатах.</li>
+<li>Перегоревшие лампочки меняем все до одной.</li>
+</ul>
+5<h2>Шторы и детали</h2>
+<figure>
+<img src="https://loginova-home.ru/blog/podgotovka-kvartiry-k-prodazhe/shag-5-detali.png">
+</figure>
+
+<ul>
+<li>Свежие шторы и текстиль.</li>
+<li>Постеры на стенах, растения.</li>
+<li>Новые дверцы шкафчиков на кухне, если старые потёрты.</li>
+<li>Спальное место, чтобы было понятно, где спальня.</li>
+</ul>
+6<h2>Чего не делать</h2>
+<figure>
+<img src="https://loginova-home.ru/blog/podgotovka-kvartiry-k-prodazhe/shag-6-ne-delat.png">
+</figure>
+
+<ul>
+<li>Капитальный ремонт под свой вкус обычно не окупается: покупатель переделает квартиру под себя.</li>
+<li>Перепланировку перед продажей не затевайте.</li>
+<li>Дорогую сантехнику и полы ради продажи не меняйте.</li>
+</ul>
+7<h2>Хоумстейджинг</h2>
+<figure>
+<img src="https://loginova-home.ru/blog/podgotovka-kvartiry-k-prodazhe/shag-7-houmstejdzhing.png">
+</figure>
+
+<ul>
+<li>Это упаковка квартиры перед фото и показами: свет, текстиль, детали, порядок.</li>
+<li>В моём кейсе обычная квартира в девятиэтажке после небольшого хоумстейджинга вышла на рыночную цену.</li>
+<li>Нет времени и сил? Продаём как есть и честно пишем в объявлении, что квартира требует вложений. Цену ставим с учётом этого.</li>
+</ul>
+8<h2>Фото и показы</h2>
+<figure>
+<img src="https://loginova-home.ru/blog/podgotovka-kvartiry-k-prodazhe/shag-8-foto.png">
+</figure>
+
+<ul>
+<li>Снимайте днём, при открытых шторах и включённом свете.</li>
+<li>Перед показом проветрите и уберите личные вещи.</li>
+<li>Показы ставьте плотно, в один-два дня.</li>
+</ul>
+<h2>Разбор вашей квартиры</h2>
+<p>Напишите, где квартира, сколько комнат, в каком она состоянии и когда хотите продать. Подскажу, что стоит сделать перед продажей, а что лучше оставить покупателю: </p><p><a class="btn" href="https://t.me/lngestate_bot?start=upakovka">Разобрать мою квартиру</a></p>
+<h2>Частые вопросы</h2>
+Делать ли ремонт перед продажей?<p>Капитальный обычно нет. Окупаются недорогие вещи: уборка, стены, свет, шторы и детали.</p>
+Что такое хоумстейджинг?<p>Подготовка квартиры к фото и показам: порядок, свет, текстиль, детали. Квартира выглядит дороже, и это видно уже в объявлении.</p>
+Можно ли продать квартиру как есть?<p>Можно. Честно пишем, что квартира требует вложений, и ставим цену с учётом этого.</p>
+<h2>Как выбрать квартиру: главные разборы</h2><ul><li><a href="https://loginova-home.ru/blog/kvartira-biznes-klassa/">Квартира бизнес-класса: что отличает дом и как его проверить</a></li><li><a href="https://loginova-home.ru/blog/kak-vybrat-planirovku-kvartiry/">Как выбрать планировку квартиры для семьи</a></li><li><a href="https://loginova-home.ru/blog/vidovaya-kvartira/">Окна, вид, этаж и тишина: на что смотреть в квартире</a></li><li><a href="https://loginova-home.ru/blog/kvartira-v-starom-fonde/">Квартира в старом фонде: панель, сталинка, реновация</a></li></ul>
+<h2>Об авторе</h2><p>Натали Логинова, эксперт по недвижимости. 6 лет помогаю семьям купить и продать жильё в Москве и Петербурге. До недвижимости работала в банке: прошла путь от кассира-операциониста до директора территориального офиса, поэтому ипотеку и расчёты по сделке знаю изнутри. В 2025 году получила диплом коуча.</p><p><a href="https://loginova-home.ru/about/">Подробнее обо мне</a></p>]]></content:encoded></item><item><title>Своя квартира после 40: план покупки по шагам</title><link>https://loginova-home.ru/blog/svoya-kvartira-posle-40/</link><pdalink>https://loginova-home.ru/blog/svoya-kvartira-posle-40/</pdalink><guid isPermaLink="true">https://loginova-home.ru/blog/svoya-kvartira-posle-40/</guid><pubDate>Thu, 10 Dec 2026 09:00:00 +0300</pubDate><media:rating scheme="urn:simple">nonadult</media:rating><category>format-article</category><category>index</category><category>comment-all</category><description>Как купить свою квартиру после 40 лет: бюджет, ипотека до 75 лет, первый взнос, продать или сдавать своё жильё, район на годы вперёд, проверка сделки и налоговый вычет. 8 шагов.</description><enclosure url="https://loginova-home.ru/blog/svoya-kvartira-posle-40/cover.png" type="image/png"/><content:encoded><![CDATA[<figure><img src="https://loginova-home.ru/blog/svoya-kvartira-posle-40/cover.png"></figure><a href="#shag-1" aria-label="Шаг 1" style="position:absolute;left:5.500%;top:83.651%;width:5%;height:9.524%;border-radius:50%"></a><a href="#shag-2" aria-label="Шаг 2" style="position:absolute;left:11.333%;top:83.651%;width:5%;height:9.524%;border-radius:50%"></a><a href="#shag-3" aria-label="Шаг 3" style="position:absolute;left:17.167%;top:83.651%;width:5%;height:9.524%;border-radius:50%"></a><a href="#shag-4" aria-label="Шаг 4" style="position:absolute;left:23.000%;top:83.651%;width:5%;height:9.524%;border-radius:50%"></a><a href="#shag-5" aria-label="Шаг 5" style="position:absolute;left:28.833%;top:83.651%;width:5%;height:9.524%;border-radius:50%"></a><a href="#shag-6" aria-label="Шаг 6" style="position:absolute;left:34.667%;top:83.651%;width:5%;height:9.524%;border-radius:50%"></a><a href="#shag-7" aria-label="Шаг 7" style="position:absolute;left:40.500%;top:83.651%;width:5%;height:9.524%;border-radius:50%"></a><a href="#shag-8" aria-label="Шаг 8" style="position:absolute;left:46.333%;top:83.651%;width:5%;height:9.524%;border-radius:50%"></a>
 .step{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 24px 10px;margin:22px 0;scroll-margin-top:16px}.step-head{display:flex;gap:14px;align-items:center;margin:0 0 12px}.step-num{flex:none;width:46px;height:46px;border-radius:50%;background:var(--brand);color:#fff;font:800 22px/46px Inter,sans-serif;text-align:center}.step:nth-of-type(even) .step-num{background:var(--accent)}.step h2{margin:0;font-size:clamp(20px,3vw,24px)}.step ul{list-style:none;padding:0;margin:0 0 14px}.step li{position:relative;padding:0 0 0 22px;margin:8px 0;font:17px/1.5 Inter,sans-serif}.step li:before{content:'';position:absolute;left:4px;top:.55em;width:8px;height:8px;border-radius:50%;background:var(--accent)}.step p{font:16px/1.55 Inter,sans-serif;color:#3d3a34}.step img{margin:6px 0 14px}details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin:10px 0;padding:0 18px}summary{cursor:pointer;font:600 17px/1.4 Inter,sans-serif;padding:14px 0;list-style:none}summary::-webkit-details-marker{display:none}summary:after{content:'+';float:right;color:var(--accent);font-weight:800}details[open] summary:after{content:'−'}details p,details li{font:16px/1.55 Inter,sans-serif}<p>Купить свою квартиру после 40 реально. Ниже 8 шагов, по которым я веду таких клиентов. Нажмите на цифру на картинке, чтобы перейти к шагу.</p>
 1<h2>Считаем бюджет</h2>
 <ul>
