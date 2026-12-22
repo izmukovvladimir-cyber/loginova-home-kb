@@ -23,7 +23,7 @@ h3{font-weight:700;font-size:21px;line-height:1.3;margin:34px 0 10px}
 p,li,figcaption,td,th{text-wrap:pretty}p{margin:0 0 16px}ul,ol{padding-left:22px;margin:0 0 18px}li{margin:6px 0}
 .meta{font:15px/1.4 Inter,sans-serif;color:var(--muted);margin-bottom:22px}
 img{max-width:100%;height:auto;display:block;border-radius:12px}
-.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
+li.chk{list-style:none;position:relative}li.chk::before{content:"";position:absolute;left:-1.45em;top:.42em;width:.85em;height:.85em;border:2px solid var(--brand);border-radius:4px}.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
 .qa{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--brand);border-radius:12px;padding:18px 22px;margin:22px 0}.qa p{margin:0;font-style:italic}
 .rel,.author{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px 22px 14px;margin:40px 0 0}.rel h2,.author h2{font-size:21px;margin:18px 0 10px}.rel a,.author a{color:var(--brand)}
 a{color:var(--brand);text-underline-offset:3px}strong{font-weight:700}
@@ -80,11 +80,11 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Схема">Сумма продажи</td><td data-label="Как работает">14 млн ₽</td><td data-label="Что вы получаете">15 млн ₽</td></tr>
-<tr><td data-label="Схема">Комиссия риелтора</td><td data-label="Как работает">нет</td><td data-label="Что вы получаете">условно 300 тыс. ₽</td></tr>
-<tr><td data-label="Схема">Аренда жилья между продажей и покупкой</td><td data-label="Как работает">нет</td><td data-label="Что вы получаете">зависит от сроков</td></tr>
-<tr><td data-label="Схема">Изменение цены новостройки за время продажи</td><td data-label="Как работает">цена зафиксирована</td><td data-label="Что вы получаете">может вырасти</td></tr>
-<tr><td data-label="Схема">Итог на руки</td><td data-label="Как работает">14 млн ₽</td><td data-label="Что вы получаете">14,7 млн ₽ минус аренда и риск роста цены</td></tr>
+<tr><td data-label="Статья">Сумма продажи</td><td data-label="Выкуп">14 млн ₽</td><td data-label="Самостоятельная продажа">15 млн ₽</td></tr>
+<tr><td data-label="Статья">Комиссия риелтора</td><td data-label="Выкуп">нет</td><td data-label="Самостоятельная продажа">условно 300 тыс. ₽</td></tr>
+<tr><td data-label="Статья">Аренда жилья между продажей и покупкой</td><td data-label="Выкуп">нет</td><td data-label="Самостоятельная продажа">зависит от сроков</td></tr>
+<tr><td data-label="Статья">Изменение цены новостройки за время продажи</td><td data-label="Выкуп">цена зафиксирована</td><td data-label="Самостоятельная продажа">может вырасти</td></tr>
+<tr><td data-label="Статья">Итог на руки</td><td data-label="Выкуп">14 млн ₽</td><td data-label="Самостоятельная продажа">14,7 млн ₽ минус аренда и риск роста цены</td></tr>
 </tbody>
 </table></div>
 <p>В этом примере разница 700 тыс. ₽ это цена скорости и определённости. Если цена выбранной новостройки за время вашей самостоятельной продажи вырастет больше, выкуп окажется выгоднее. Поэтому я всегда спрашиваю застройщика, фиксируется ли цена новой квартиры, и на сколько.</p>
@@ -200,11 +200,11 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Схема">Новая квартира</td><td data-label="Как работает">Новостройка у застройщика</td><td data-label="Что вы получаете">Обычно вторичка</td></tr>
-<tr><td data-label="Схема">Кто организует</td><td data-label="Как работает">Застройщик и его партнёр</td><td data-label="Что вы получаете">Продавец, покупатели и риелторы</td></tr>
-<tr><td data-label="Схема">Договор на новую квартиру</td><td data-label="Как работает">ДДУ с застройщиком</td><td data-label="Что вы получаете">Договор купли-продажи</td></tr>
-<tr><td data-label="Схема">Цена новой квартиры</td><td data-label="Как работает">Может фиксироваться на срок брони</td><td data-label="Что вы получаете">Договорная, фиксируется в договоре</td></tr>
-<tr><td data-label="Схема">Гибкость по цене старой</td><td data-label="Как работает">Зависит от условий партнёра</td><td data-label="Что вы получаете">Договариваетесь сами</td></tr>
+<tr><td data-label="">Новая квартира</td><td data-label="Трейд-ин">Новостройка у застройщика</td><td data-label="Альтернативная сделка">Обычно вторичка</td></tr>
+<tr><td data-label="">Кто организует</td><td data-label="Трейд-ин">Застройщик и его партнёр</td><td data-label="Альтернативная сделка">Продавец, покупатели и риелторы</td></tr>
+<tr><td data-label="">Договор на новую квартиру</td><td data-label="Трейд-ин">ДДУ с застройщиком</td><td data-label="Альтернативная сделка">Договор купли-продажи</td></tr>
+<tr><td data-label="">Цена новой квартиры</td><td data-label="Трейд-ин">Может фиксироваться на срок брони</td><td data-label="Альтернативная сделка">Договорная, фиксируется в договоре</td></tr>
+<tr><td data-label="">Гибкость по цене старой</td><td data-label="Трейд-ин">Зависит от условий партнёра</td><td data-label="Альтернативная сделка">Договариваетесь сами</td></tr>
 </tbody>
 </table></div>
 <p>Иногда выгоднее продать старую квартиру альтернативной сделкой с риелтором и купить новостройку напрямую, без программы трейд-ин. Я считаю оба варианта под каждого клиента.</p>

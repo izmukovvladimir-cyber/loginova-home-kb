@@ -23,7 +23,7 @@ h3{font-weight:700;font-size:21px;line-height:1.3;margin:34px 0 10px}
 p,li,figcaption,td,th{text-wrap:pretty}p{margin:0 0 16px}ul,ol{padding-left:22px;margin:0 0 18px}li{margin:6px 0}
 .meta{font:15px/1.4 Inter,sans-serif;color:var(--muted);margin-bottom:22px}
 img{max-width:100%;height:auto;display:block;border-radius:12px}
-.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
+li.chk{list-style:none;position:relative}li.chk::before{content:"";position:absolute;left:-1.45em;top:.42em;width:.85em;height:.85em;border:2px solid var(--brand);border-radius:4px}.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
 .qa{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--brand);border-radius:12px;padding:18px 22px;margin:22px 0}.qa p{margin:0;font-style:italic}
 .rel,.author{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px 22px 14px;margin:40px 0 0}.rel h2,.author h2{font-size:21px;margin:18px 0 10px}.rel a,.author a{color:var(--brand)}
 a{color:var(--brand);text-underline-offset:3px}strong{font-weight:700}
@@ -93,13 +93,13 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Параметр">Регистрация ДДУ</td><td data-label="Покупка у застройщика">выписка из ЕГРН по объекту долевого строительства</td><td data-label="Покупка по переуступке">ДДУ нет в ЕГРН или участник другой</td></tr>
-<tr><td data-label="Параметр">Обременения</td><td data-label="Покупка у застройщика">та же выписка</td><td data-label="Покупка по переуступке">залог банка по ипотеке продавца, арест</td></tr>
-<tr><td data-label="Параметр">Оплата ДДУ</td><td data-label="Покупка у застройщика">справка застройщика об оплате или выписка по эскроу</td><td data-label="Покупка по переуступке">нет документа об оплате, долг не оговорён</td></tr>
-<tr><td data-label="Параметр">Предыдущие уступки</td><td data-label="Покупка у застройщика">выписка из ЕГРН</td><td data-label="Покупка по переуступке">несколько уступок подряд за короткий срок</td></tr>
-<tr><td data-label="Параметр">Согласие супруга продавца</td><td data-label="Покупка у застройщика">нотариальное согласие</td><td data-label="Покупка по переуступке">права приобретены в браке, согласия нет</td></tr>
-<tr><td data-label="Параметр">Застройщик и дом</td><td data-label="Покупка у застройщика">ЕИСЖС наш.дом.рф, разрешение на строительство</td><td data-label="Покупка по переуступке">переносы сроков, проблемы с проектной декларацией</td></tr>
-<tr><td data-label="Параметр">Условия ДДУ</td><td data-label="Покупка у застройщика">сам ДДУ</td><td data-label="Покупка по переуступке">требование согласия застройщика, штрафы за уступку</td></tr>
+<tr><td data-label="Что проверить">Регистрация ДДУ</td><td data-label="Где взять">выписка из ЕГРН по объекту долевого строительства</td><td data-label="Что настораживает">ДДУ нет в ЕГРН или участник другой</td></tr>
+<tr><td data-label="Что проверить">Обременения</td><td data-label="Где взять">та же выписка</td><td data-label="Что настораживает">залог банка по ипотеке продавца, арест</td></tr>
+<tr><td data-label="Что проверить">Оплата ДДУ</td><td data-label="Где взять">справка застройщика об оплате или выписка по эскроу</td><td data-label="Что настораживает">нет документа об оплате, долг не оговорён</td></tr>
+<tr><td data-label="Что проверить">Предыдущие уступки</td><td data-label="Где взять">выписка из ЕГРН</td><td data-label="Что настораживает">несколько уступок подряд за короткий срок</td></tr>
+<tr><td data-label="Что проверить">Согласие супруга продавца</td><td data-label="Где взять">нотариальное согласие</td><td data-label="Что настораживает">права приобретены в браке, согласия нет</td></tr>
+<tr><td data-label="Что проверить">Застройщик и дом</td><td data-label="Где взять">ЕИСЖС наш.дом.рф, разрешение на строительство</td><td data-label="Что настораживает">переносы сроков, проблемы с проектной декларацией</td></tr>
+<tr><td data-label="Что проверить">Условия ДДУ</td><td data-label="Где взять">сам ДДУ</td><td data-label="Что настораживает">требование согласия застройщика, штрафы за уступку</td></tr>
 </tbody>
 </table></div>
 <p>Проверка дома и застройщика по единой информационной системе жилищного строительства показывает срок ввода, проектную декларацию и процент готовности. Если срок ввода переносился несколько раз, это повод спросить продавца, почему он продаёт.</p>
@@ -140,12 +140,12 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Параметр">Доход от уступки</td><td data-label="Покупка у застройщика">14,5 млн ₽</td></tr>
-<tr><td data-label="Параметр">Расходы на ДДУ</td><td data-label="Покупка у застройщика">12 млн ₽</td></tr>
-<tr><td data-label="Параметр">Налоговая база</td><td data-label="Покупка у застройщика">2,5 млн ₽</td></tr>
-<tr><td data-label="Параметр">НДФЛ 13% с 2,4 млн ₽</td><td data-label="Покупка у застройщика">312 тыс ₽</td></tr>
-<tr><td data-label="Параметр">НДФЛ 15% с 100 тыс ₽</td><td data-label="Покупка у застройщика">15 тыс ₽</td></tr>
-<tr><td data-label="Параметр">Итого налог</td><td data-label="Покупка у застройщика">327 тыс ₽</td></tr>
+<tr><td data-label="Показатель">Доход от уступки</td><td data-label="Сумма">14,5 млн ₽</td></tr>
+<tr><td data-label="Показатель">Расходы на ДДУ</td><td data-label="Сумма">12 млн ₽</td></tr>
+<tr><td data-label="Показатель">Налоговая база</td><td data-label="Сумма">2,5 млн ₽</td></tr>
+<tr><td data-label="Показатель">НДФЛ 13% с 2,4 млн ₽</td><td data-label="Сумма">312 тыс ₽</td></tr>
+<tr><td data-label="Показатель">НДФЛ 15% с 100 тыс ₽</td><td data-label="Сумма">15 тыс ₽</td></tr>
+<tr><td data-label="Показатель">Итого налог</td><td data-label="Сумма">327 тыс ₽</td></tr>
 </tbody>
 </table></div>
 <p>Если продавец уступает права дешевле, чем сам купил, налоговая база нулевая, но декларацию 3-НДФЛ всё равно подают. Поэтому продавцу выгоднее сохранять ДДУ и платёжные документы до конца налоговой проверки.</p>
@@ -190,14 +190,14 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Параметр">ДДУ с отметкой о регистрации или выписка ЕГРН о регистрации</td><td data-label="Покупка у застройщика">продавец</td><td data-label="Покупка по переуступке">подтверждает права, которые уступают</td></tr>
-<tr><td data-label="Параметр">Справка застройщика об оплате или выписка по эскроу</td><td data-label="Покупка у застройщика">продавец</td><td data-label="Покупка по переуступке">подтверждает, что цена ДДУ уплачена</td></tr>
-<tr><td data-label="Параметр">Предыдущие договоры уступки, если были</td><td data-label="Покупка у застройщика">продавец</td><td data-label="Покупка по переуступке">цепочка перехода прав</td></tr>
-<tr><td data-label="Параметр">Нотариальное согласие супруга</td><td data-label="Покупка у застройщика">продавец</td><td data-label="Покупка по переуступке">права приобретены в браке</td></tr>
-<tr><td data-label="Параметр">Согласие застройщика или уведомление</td><td data-label="Покупка у застройщика">продавец</td><td data-label="Покупка по переуступке">если требует ДДУ или переводится долг</td></tr>
-<tr><td data-label="Параметр">Согласие банка продавца</td><td data-label="Покупка у застройщика">продавец</td><td data-label="Покупка по переуступке">если права в залоге по его ипотеке</td></tr>
-<tr><td data-label="Параметр">Паспорта сторон</td><td data-label="Покупка у застройщика">обе стороны</td><td data-label="Покупка по переуступке">для договора и регистрации</td></tr>
-<tr><td data-label="Параметр">Кредитный договор и отчёт об оценке</td><td data-label="Покупка у застройщика">покупатель</td><td data-label="Покупка по переуступке">если покупка в ипотеку</td></tr>
+<tr><td data-label="Документ">ДДУ с отметкой о регистрации или выписка ЕГРН о регистрации</td><td data-label="У кого">продавец</td><td data-label="Зачем">подтверждает права, которые уступают</td></tr>
+<tr><td data-label="Документ">Справка застройщика об оплате или выписка по эскроу</td><td data-label="У кого">продавец</td><td data-label="Зачем">подтверждает, что цена ДДУ уплачена</td></tr>
+<tr><td data-label="Документ">Предыдущие договоры уступки, если были</td><td data-label="У кого">продавец</td><td data-label="Зачем">цепочка перехода прав</td></tr>
+<tr><td data-label="Документ">Нотариальное согласие супруга</td><td data-label="У кого">продавец</td><td data-label="Зачем">права приобретены в браке</td></tr>
+<tr><td data-label="Документ">Согласие застройщика или уведомление</td><td data-label="У кого">продавец</td><td data-label="Зачем">если требует ДДУ или переводится долг</td></tr>
+<tr><td data-label="Документ">Согласие банка продавца</td><td data-label="У кого">продавец</td><td data-label="Зачем">если права в залоге по его ипотеке</td></tr>
+<tr><td data-label="Документ">Паспорта сторон</td><td data-label="У кого">обе стороны</td><td data-label="Зачем">для договора и регистрации</td></tr>
+<tr><td data-label="Документ">Кредитный договор и отчёт об оценке</td><td data-label="У кого">покупатель</td><td data-label="Зачем">если покупка в ипотеку</td></tr>
 </tbody>
 </table></div>
 <p>Если продавец получил права по наследству или в результате раздела имущества, добавляется свидетельство о праве на наследство или соглашение о разделе. Тогда я дополнительно проверяю круг наследников и нет ли споров.</p>

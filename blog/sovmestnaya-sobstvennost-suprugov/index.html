@@ -23,7 +23,7 @@ h3{font-weight:700;font-size:21px;line-height:1.3;margin:34px 0 10px}
 p,li,figcaption,td,th{text-wrap:pretty}p{margin:0 0 16px}ul,ol{padding-left:22px;margin:0 0 18px}li{margin:6px 0}
 .meta{font:15px/1.4 Inter,sans-serif;color:var(--muted);margin-bottom:22px}
 img{max-width:100%;height:auto;display:block;border-radius:12px}
-.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
+li.chk{list-style:none;position:relative}li.chk::before{content:"";position:absolute;left:-1.45em;top:.42em;width:.85em;height:.85em;border:2px solid var(--brand);border-radius:4px}.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
 .qa{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--brand);border-radius:12px;padding:18px 22px;margin:22px 0}.qa p{margin:0;font-style:italic}
 .rel,.author{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px 22px 14px;margin:40px 0 0}.rel h2,.author h2{font-size:21px;margin:18px 0 10px}.rel a,.author a{color:var(--brand)}
 a{color:var(--brand);text-underline-offset:3px}strong{font-weight:700}
@@ -90,12 +90,12 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Как появилась квартира">Размер долей</td><td data-label="Чья она по общему правилу">Не определён</td><td data-label="На что смотреть">Определены</td></tr>
-<tr><td data-label="Как появилась квартира">Кто может быть собственником</td><td data-label="Чья она по общему правилу">Супруги и другие случаи, прямо названные законом</td><td data-label="На что смотреть">Любые лица</td></tr>
-<tr><td data-label="Как появилась квартира">Продажа всей квартиры</td><td data-label="Чья она по общему правилу">Нужно согласие второго супруга</td><td data-label="На что смотреть">Договор подписывают все собственники</td></tr>
-<tr><td data-label="Как появилась квартира">Продажа части</td><td data-label="Чья она по общему правилу">Сначала определить долю</td><td data-label="На что смотреть">Можно; при продаже постороннему действует преимущественное право остальных</td></tr>
-<tr><td data-label="Как появилась квартира">Форма сделки по продаже доли</td><td data-label="Чья она по общему правилу">Доля ещё не определена</td><td data-label="На что смотреть">По общему правилу нотариальная, есть исключения, например продажа всех долей одной сделкой</td></tr>
-<tr><td data-label="Как появилась квартира">Наследование</td><td data-label="Чья она по общему правилу">Сначала выделяют супружескую долю</td><td data-label="На что смотреть">Наследуется доля умершего</td></tr>
+<tr><td data-label="Что сравниваем">Размер долей</td><td data-label="Совместная">Не определён</td><td data-label="Долевая">Определены</td></tr>
+<tr><td data-label="Что сравниваем">Кто может быть собственником</td><td data-label="Совместная">Супруги и другие случаи, прямо названные законом</td><td data-label="Долевая">Любые лица</td></tr>
+<tr><td data-label="Что сравниваем">Продажа всей квартиры</td><td data-label="Совместная">Нужно согласие второго супруга</td><td data-label="Долевая">Договор подписывают все собственники</td></tr>
+<tr><td data-label="Что сравниваем">Продажа части</td><td data-label="Совместная">Сначала определить долю</td><td data-label="Долевая">Можно; при продаже постороннему действует преимущественное право остальных</td></tr>
+<tr><td data-label="Что сравниваем">Форма сделки по продаже доли</td><td data-label="Совместная">Доля ещё не определена</td><td data-label="Долевая">По общему правилу нотариальная, есть исключения, например продажа всех долей одной сделкой</td></tr>
+<tr><td data-label="Что сравниваем">Наследование</td><td data-label="Совместная">Сначала выделяют супружескую долю</td><td data-label="Долевая">Наследуется доля умершего</td></tr>
 </tbody>
 </table></div>
 <p>Подробно о долях я рассказывала в статье <a href="/blog/dolevaya-sobstvennost-na-kvartiru/">Долевая собственность на квартиру</a>. Если собираетесь покупать часть жилья, посмотрите ещё <a href="/blog/pokupka-doli-v-kvartire/">покупку доли в квартире</a>.</p>
@@ -144,11 +144,11 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Как появилась квартира">Личная часть жены в цене</td><td data-label="Чья она по общему правилу">6 / 18</td><td data-label="На что смотреть">1/3</td></tr>
-<tr><td data-label="Как появилась квартира">Общая часть</td><td data-label="Чья она по общему правилу">12 / 18</td><td data-label="На что смотреть">2/3</td></tr>
-<tr><td data-label="Как появилась квартира">Доля каждого в общей части</td><td data-label="Чья она по общему правилу">2/3 / 2</td><td data-label="На что смотреть">1/3</td></tr>
-<tr><td data-label="Как появилась квартира">Доля жены</td><td data-label="Чья она по общему правилу">1/3 + 1/3</td><td data-label="На что смотреть">2/3, это 16 млн</td></tr>
-<tr><td data-label="Как появилась квартира">Доля мужа</td><td data-label="Чья она по общему правилу">1/3</td><td data-label="На что смотреть">8 млн</td></tr>
+<tr><td data-label="Шаг">Личная часть жены в цене</td><td data-label="Расчёт">6 / 18</td><td data-label="Результат">1/3</td></tr>
+<tr><td data-label="Шаг">Общая часть</td><td data-label="Расчёт">12 / 18</td><td data-label="Результат">2/3</td></tr>
+<tr><td data-label="Шаг">Доля каждого в общей части</td><td data-label="Расчёт">2/3 / 2</td><td data-label="Результат">1/3</td></tr>
+<tr><td data-label="Шаг">Доля жены</td><td data-label="Расчёт">1/3 + 1/3</td><td data-label="Результат">2/3, это 16 млн</td></tr>
+<tr><td data-label="Шаг">Доля мужа</td><td data-label="Расчёт">1/3</td><td data-label="Результат">8 млн</td></tr>
 </tbody>
 </table></div>
 <p>Пример учебный и показывает логику. В споре суд оценивает доказательства и может посчитать по-своему. Если личный вклад не доказан и других оснований менять доли нет, исходная точка по 12 млн каждому.</p>
@@ -174,11 +174,11 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Как появилась квартира">Когда заключают</td><td data-label="Чья она по общему правилу">До брака и в браке</td><td data-label="На что смотреть">В браке и после развода</td></tr>
-<tr><td data-label="Как появилась квартира">Будущие покупки</td><td data-label="Чья она по общему правилу">Можно включить</td><td data-label="На что смотреть">Нельзя, делят имеющееся</td></tr>
-<tr><td data-label="Как появилась квартира">Форма</td><td data-label="Чья она по общему правилу">Нотариальная</td><td data-label="На что смотреть">Нотариальная</td></tr>
-<tr><td data-label="Как появилась квартира">Личное имущество</td><td data-label="Чья она по общему правилу">Можно изменить режим</td><td data-label="На что смотреть">Предмет только общее имущество</td></tr>
-<tr><td data-label="Как появилась квартира">Кредиторы</td><td data-label="Чья она по общему правилу">Нужно уведомить своего кредитора о заключении, изменении и расторжении</td><td data-label="На что смотреть">Обязанности по долгам раздел сам не отменяет</td></tr>
+<tr><td data-label="Что сравниваем">Когда заключают</td><td data-label="Брачный договор">До брака и в браке</td><td data-label="Соглашение о разделе">В браке и после развода</td></tr>
+<tr><td data-label="Что сравниваем">Будущие покупки</td><td data-label="Брачный договор">Можно включить</td><td data-label="Соглашение о разделе">Нельзя, делят имеющееся</td></tr>
+<tr><td data-label="Что сравниваем">Форма</td><td data-label="Брачный договор">Нотариальная</td><td data-label="Соглашение о разделе">Нотариальная</td></tr>
+<tr><td data-label="Что сравниваем">Личное имущество</td><td data-label="Брачный договор">Можно изменить режим</td><td data-label="Соглашение о разделе">Предмет только общее имущество</td></tr>
+<tr><td data-label="Что сравниваем">Кредиторы</td><td data-label="Брачный договор">Нужно уведомить своего кредитора о заключении, изменении и расторжении</td><td data-label="Соглашение о разделе">Обязанности по долгам раздел сам не отменяет</td></tr>
 </tbody>
 </table></div>
 <p>Что можно прописать, а что нельзя, читайте в статье <a href="/blog/brachnyj-dogovor-na-kvartiru/">Брачный договор на квартиру</a>.</p>

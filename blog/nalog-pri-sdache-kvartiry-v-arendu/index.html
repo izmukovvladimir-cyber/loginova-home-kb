@@ -23,7 +23,7 @@ h3{font-weight:700;font-size:21px;line-height:1.3;margin:34px 0 10px}
 p,li,figcaption,td,th{text-wrap:pretty}p{margin:0 0 16px}ul,ol{padding-left:22px;margin:0 0 18px}li{margin:6px 0}
 .meta{font:15px/1.4 Inter,sans-serif;color:var(--muted);margin-bottom:22px}
 img{max-width:100%;height:auto;display:block;border-radius:12px}
-.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
+li.chk{list-style:none;position:relative}li.chk::before{content:"";position:absolute;left:-1.45em;top:.42em;width:.85em;height:.85em;border:2px solid var(--brand);border-radius:4px}.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
 .qa{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--brand);border-radius:12px;padding:18px 22px;margin:22px 0}.qa p{margin:0;font-style:italic}
 .rel,.author{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px 22px 14px;margin:40px 0 0}.rel h2,.author h2{font-size:21px;margin:18px 0 10px}.rel a,.author a{color:var(--brand)}
 a{color:var(--brand);text-underline-offset:3px}strong{font-weight:700}
@@ -110,10 +110,10 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Режим">НДФЛ 13%</td><td data-label="Ставка">960 000 × 13%</td><td data-label="Лимит дохода">124 800 ₽</td></tr>
-<tr><td data-label="Режим">Самозанятость 4%</td><td data-label="Ставка">960 000 × 4%</td><td data-label="Лимит дохода">38 400 ₽</td></tr>
-<tr><td data-label="Режим">Самозанятость, пока есть вычет 10 000 ₽</td><td data-label="Ставка">960 000 × 3%</td><td data-label="Лимит дохода">28 800 ₽</td></tr>
-<tr><td data-label="Режим">ИП на УСН 6% без работников</td><td data-label="Ставка">налог 57 600 ₽, взносы 57 390 + 6 600 ₽</td><td data-label="Лимит дохода">63 990 ₽: взносы перекрывают налог, если их можно учесть в этом же году</td></tr>
+<tr><td data-label="Режим">НДФЛ 13%</td><td data-label="Расчёт">960 000 × 13%</td><td data-label="Платёж за год">124 800 ₽</td></tr>
+<tr><td data-label="Режим">Самозанятость 4%</td><td data-label="Расчёт">960 000 × 4%</td><td data-label="Платёж за год">38 400 ₽</td></tr>
+<tr><td data-label="Режим">Самозанятость, пока есть вычет 10 000 ₽</td><td data-label="Расчёт">960 000 × 3%</td><td data-label="Платёж за год">28 800 ₽</td></tr>
+<tr><td data-label="Режим">ИП на УСН 6% без работников</td><td data-label="Расчёт">налог 57 600 ₽, взносы 57 390 + 6 600 ₽</td><td data-label="Платёж за год">63 990 ₽: взносы перекрывают налог, если их можно учесть в этом же году</td></tr>
 </tbody>
 </table></div>
 <p>Разница между НДФЛ и самозанятостью в этом примере 86 400 ₽ в год, а с вычетом 96 000 ₽. Режим самозанятых по закону действует до конца 2028 года, поэтому дальше этой даты экономию не планирую. Цифры условные, на вашей квартире я считаю по реальной аренде.</p>
@@ -150,11 +150,11 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Режим">Доход за год</td><td data-label="Ставка">880 000 ₽</td><td data-label="Лимит дохода">880 000 ₽</td></tr>
-<tr><td data-label="Режим">Налог</td><td data-label="Ставка">114 400 ₽</td><td data-label="Лимит дохода">35 200 ₽</td></tr>
-<tr><td data-label="Режим">Налог на имущество и содержание, условно</td><td data-label="Ставка">60 000 ₽</td><td data-label="Лимит дохода">60 000 ₽</td></tr>
-<tr><td data-label="Режим">Чистый доход</td><td data-label="Ставка">705 600 ₽</td><td data-label="Лимит дохода">784 800 ₽</td></tr>
-<tr><td data-label="Режим">Доходность к цене покупки</td><td data-label="Ставка">4,4%</td><td data-label="Лимит дохода">4,9%</td></tr>
+<tr><td data-label="Статья">Доход за год</td><td data-label="НДФЛ 13%">880 000 ₽</td><td data-label="Самозанятость 4%">880 000 ₽</td></tr>
+<tr><td data-label="Статья">Налог</td><td data-label="НДФЛ 13%">114 400 ₽</td><td data-label="Самозанятость 4%">35 200 ₽</td></tr>
+<tr><td data-label="Статья">Налог на имущество и содержание, условно</td><td data-label="НДФЛ 13%">60 000 ₽</td><td data-label="Самозанятость 4%">60 000 ₽</td></tr>
+<tr><td data-label="Статья">Чистый доход</td><td data-label="НДФЛ 13%">705 600 ₽</td><td data-label="Самозанятость 4%">784 800 ₽</td></tr>
+<tr><td data-label="Статья">Доходность к цене покупки</td><td data-label="НДФЛ 13%">4,4%</td><td data-label="Самозанятость 4%">4,9%</td></tr>
 </tbody>
 </table></div>
 <p>Разница около половины процентного пункта только за счёт налогового режима. Про то, как выбрать квартиру под сдачу, я рассказываю в статье <a href="/blog/investicii-v-nedvizhimost/">Инвестиции в недвижимость</a>.</p>

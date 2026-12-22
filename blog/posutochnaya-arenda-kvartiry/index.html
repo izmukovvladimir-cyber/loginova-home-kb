@@ -23,7 +23,7 @@ h3{font-weight:700;font-size:21px;line-height:1.3;margin:34px 0 10px}
 p,li,figcaption,td,th{text-wrap:pretty}p{margin:0 0 16px}ul,ol{padding-left:22px;margin:0 0 18px}li{margin:6px 0}
 .meta{font:15px/1.4 Inter,sans-serif;color:var(--muted);margin-bottom:22px}
 img{max-width:100%;height:auto;display:block;border-radius:12px}
-.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
+li.chk{list-style:none;position:relative}li.chk::before{content:"";position:absolute;left:-1.45em;top:.42em;width:.85em;height:.85em;border:2px solid var(--brand);border-radius:4px}.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
 .qa{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--brand);border-radius:12px;padding:18px 22px;margin:22px 0}.qa p{margin:0;font-style:italic}
 .rel,.author{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px 22px 14px;margin:40px 0 0}.rel h2,.author h2{font-size:21px;margin:18px 0 10px}.rel a,.author a{color:var(--brand)}
 a{color:var(--brand);text-underline-offset:3px}strong{font-weight:700}
@@ -66,15 +66,15 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Статья">21 ночь по 5 000 ₽</td></tr>
-<tr><td data-label="Статья">Комиссия площадок, условно 15%</td></tr>
-<tr><td data-label="Статья">Уборка и бельё, 10 заездов по 2 000 ₽</td></tr>
-<tr><td data-label="Статья">Расходники: средства, чай, мелочи</td></tr>
-<tr><td data-label="Статья">Коммунальные услуги и интернет</td></tr>
-<tr><td data-label="Статья">Резерв на износ и мелкий ремонт, 5% выручки</td></tr>
-<tr><td data-label="Статья"><strong>До налога</strong></td></tr>
-<tr><td data-label="Статья">Налог самозанятого 4% с выручки</td></tr>
-<tr><td data-label="Статья"><strong>Чистыми за месяц</strong></td></tr>
+<tr><td data-label="Статья">21 ночь по 5 000 ₽</td><td data-label="Сумма">105 000 ₽</td></tr>
+<tr><td data-label="Статья">Комиссия площадок, условно 15%</td><td data-label="Сумма">−15 750 ₽</td></tr>
+<tr><td data-label="Статья">Уборка и бельё, 10 заездов по 2 000 ₽</td><td data-label="Сумма">−20 000 ₽</td></tr>
+<tr><td data-label="Статья">Расходники: средства, чай, мелочи</td><td data-label="Сумма">−3 000 ₽</td></tr>
+<tr><td data-label="Статья">Коммунальные услуги и интернет</td><td data-label="Сумма">−8 000 ₽</td></tr>
+<tr><td data-label="Статья">Резерв на износ и мелкий ремонт, 5% выручки</td><td data-label="Сумма">−5 250 ₽</td></tr>
+<tr><td data-label="Статья"><strong>До налога</strong></td><td data-label="Сумма"><strong>53 000 ₽</strong></td></tr>
+<tr><td data-label="Статья">Налог самозанятого 4% с выручки</td><td data-label="Сумма">−4 200 ₽</td></tr>
+<tr><td data-label="Статья"><strong>Чистыми за месяц</strong></td><td data-label="Сумма"><strong>48 800 ₽</strong></td></tr>
 </tbody>
 </table></div>
 <p>Обратите внимание на две вещи. Уборку я считаю по числу заездов: гость на три ночи требует одной уборки. И налог самозанятого берётся со всей полученной оплаты, расходы его не уменьшают.</p>
@@ -162,12 +162,12 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Статья">Выручка</td><td data-label="Параметр">выше при хорошей загрузке</td><td data-label="Посуточная">ниже, зато каждый месяц</td></tr>
-<tr><td data-label="Статья">Время собственника</td><td data-label="Параметр">каждый заезд: переписка, ключи, уборка</td><td data-label="Посуточная">один договор на год</td></tr>
-<tr><td data-label="Статья">Износ</td><td data-label="Параметр">высокий</td><td data-label="Посуточная">умеренный</td></tr>
-<tr><td data-label="Статья">Сезонность</td><td data-label="Параметр">сильная</td><td data-label="Посуточная">слабая</td></tr>
-<tr><td data-label="Статья">Риски</td><td data-label="Параметр">шум, жалобы соседей, порча имущества</td><td data-label="Посуточная">неплатежи одного жильца</td></tr>
-<tr><td data-label="Статья">Налог самозанятого</td><td data-label="Параметр">4% или 6%</td><td data-label="Посуточная">4% или 6%</td></tr>
+<tr><td data-label="Параметр">Выручка</td><td data-label="Посуточная">выше при хорошей загрузке</td><td data-label="Долгосрочная">ниже, зато каждый месяц</td></tr>
+<tr><td data-label="Параметр">Время собственника</td><td data-label="Посуточная">каждый заезд: переписка, ключи, уборка</td><td data-label="Долгосрочная">один договор на год</td></tr>
+<tr><td data-label="Параметр">Износ</td><td data-label="Посуточная">высокий</td><td data-label="Долгосрочная">умеренный</td></tr>
+<tr><td data-label="Параметр">Сезонность</td><td data-label="Посуточная">сильная</td><td data-label="Долгосрочная">слабая</td></tr>
+<tr><td data-label="Параметр">Риски</td><td data-label="Посуточная">шум, жалобы соседей, порча имущества</td><td data-label="Долгосрочная">неплатежи одного жильца</td></tr>
+<tr><td data-label="Параметр">Налог самозанятого</td><td data-label="Посуточная">4% или 6%</td><td data-label="Долгосрочная">4% или 6%</td></tr>
 </tbody>
 </table></div>
 <p>Если посуточная после всех расходов даёт меньше полутора долгосрочных доходов, я бы выбрала долгосрочную аренду: разница не стоит потраченного времени. Это мой ориентир, цифру каждый собственник определяет для себя. Как сравнить разные вложения, я разобрала в статье <a href="/blog/investicii-v-nedvizhimost/">инвестиции в недвижимость</a>.</p>

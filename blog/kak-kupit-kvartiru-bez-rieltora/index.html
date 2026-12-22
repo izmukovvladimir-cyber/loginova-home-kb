@@ -23,7 +23,7 @@ h3{font-weight:700;font-size:21px;line-height:1.3;margin:34px 0 10px}
 p,li,figcaption,td,th{text-wrap:pretty}p{margin:0 0 16px}ul,ol{padding-left:22px;margin:0 0 18px}li{margin:6px 0}
 .meta{font:15px/1.4 Inter,sans-serif;color:var(--muted);margin-bottom:22px}
 img{max-width:100%;height:auto;display:block;border-radius:12px}
-.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
+li.chk{list-style:none;position:relative}li.chk::before{content:"";position:absolute;left:-1.45em;top:.42em;width:.85em;height:.85em;border:2px solid var(--brand);border-radius:4px}.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
 .qa{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--brand);border-radius:12px;padding:18px 22px;margin:22px 0}.qa p{margin:0;font-style:italic}
 .rel,.author{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px 22px 14px;margin:40px 0 0}.rel h2,.author h2{font-size:21px;margin:18px 0 10px}.rel a,.author a{color:var(--brand)}
 a{color:var(--brand);text-underline-offset:3px}strong{font-weight:700}
@@ -158,9 +158,9 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Документ">Аккредитив</td><td data-label="Зачем">банк платит продавцу, когда получит документы из условий аккредитива. Запишите туда выписку ЕГРН, где собственник уже вы</td><td data-label="Способ">статья 867 ГК РФ</td></tr>
-<tr><td data-label="Документ">Депонирование у нотариуса</td><td data-label="Зачем">нотариус хранит деньги и выдаёт их при событии, которое записали стороны, например после регистрации</td><td data-label="Способ">статья 88.1 Основ законодательства о нотариате</td></tr>
-<tr><td data-label="Документ">Сервис безопасных расчётов</td><td data-label="Зачем">схема зависит от сервиса. Кто хранит деньги до регистрации и на каком счёте, прочитайте в договоре</td><td data-label="Способ">условия сервиса</td></tr>
+<tr><td data-label="Способ">Аккредитив</td><td data-label="Как работает">банк платит продавцу, когда получит документы из условий аккредитива. Запишите туда выписку ЕГРН, где собственник уже вы</td><td data-label="Основание">статья 867 ГК РФ</td></tr>
+<tr><td data-label="Способ">Депонирование у нотариуса</td><td data-label="Как работает">нотариус хранит деньги и выдаёт их при событии, которое записали стороны, например после регистрации</td><td data-label="Основание">статья 88.1 Основ законодательства о нотариате</td></tr>
+<tr><td data-label="Способ">Сервис безопасных расчётов</td><td data-label="Как работает">схема зависит от сервиса. Кто хранит деньги до регистрации и на каком счёте, прочитайте в договоре</td><td data-label="Основание">условия сервиса</td></tr>
 </tbody>
 </table></div>
 <p>Передача наличных до регистрации это риск: если регистрация не состоится, вернуть деньги придётся через продавца, а иногда через суд. Банковская ячейка тоже возможна, но условия доступа к ней нужно прописать в договоре аренды ячейки очень точно.</p>
@@ -199,11 +199,11 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Документ">Госпошлина за регистрацию права</td><td data-label="Зачем">4 000 ₽ при кадастровой стоимости до 20 млн ₽</td><td data-label="Способ">покупатель</td></tr>
-<tr><td data-label="Документ">Аккредитив или депонирование у нотариуса</td><td data-label="Зачем">по тарифу банка или нотариуса</td><td data-label="Способ">по договорённости</td></tr>
-<tr><td data-label="Документ">Нотариус, если обязателен</td><td data-label="Зачем">по статье 333.24 НК РФ и тарифам нотариальной палаты</td><td data-label="Способ">по договорённости</td></tr>
-<tr><td data-label="Документ">Выписки ЕГРН</td><td data-label="Зачем">зависит от вида выписки и от того, кто её просит. Собственник может бесплатно получить на Госуслугах онлайн-выписку о своей квартире</td><td data-label="Способ">кто заказывает</td></tr>
-<tr><td data-label="Документ">Юридическая проверка, если нужна</td><td data-label="Зачем">по договору с юристом</td><td data-label="Способ">кто заказал</td></tr>
+<tr><td data-label="Расход">Госпошлина за регистрацию права</td><td data-label="Сумма">4 000 ₽ при кадастровой стоимости до 20 млн ₽</td><td data-label="Кто платит">покупатель</td></tr>
+<tr><td data-label="Расход">Аккредитив или депонирование у нотариуса</td><td data-label="Сумма">по тарифу банка или нотариуса</td><td data-label="Кто платит">по договорённости</td></tr>
+<tr><td data-label="Расход">Нотариус, если обязателен</td><td data-label="Сумма">по статье 333.24 НК РФ и тарифам нотариальной палаты</td><td data-label="Кто платит">по договорённости</td></tr>
+<tr><td data-label="Расход">Выписки ЕГРН</td><td data-label="Сумма">зависит от вида выписки и от того, кто её просит. Собственник может бесплатно получить на Госуслугах онлайн-выписку о своей квартире</td><td data-label="Кто платит">кто заказывает</td></tr>
+<tr><td data-label="Расход">Юридическая проверка, если нужна</td><td data-label="Сумма">по договору с юристом</td><td data-label="Кто платит">кто заказал</td></tr>
 </tbody>
 </table></div>
 <p>Распределение расходов между сторонами стороны определяют договором, кроме госпошлины, которую платит заявитель.</p>

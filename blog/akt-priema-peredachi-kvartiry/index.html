@@ -23,7 +23,7 @@ h3{font-weight:700;font-size:21px;line-height:1.3;margin:34px 0 10px}
 p,li,figcaption,td,th{text-wrap:pretty}p{margin:0 0 16px}ul,ol{padding-left:22px;margin:0 0 18px}li{margin:6px 0}
 .meta{font:15px/1.4 Inter,sans-serif;color:var(--muted);margin-bottom:22px}
 img{max-width:100%;height:auto;display:block;border-radius:12px}
-.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
+li.chk{list-style:none;position:relative}li.chk::before{content:"";position:absolute;left:-1.45em;top:.42em;width:.85em;height:.85em;border:2px solid var(--brand);border-radius:4px}.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
 .qa{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--brand);border-radius:12px;padding:18px 22px;margin:22px 0}.qa p{margin:0;font-style:italic}
 .rel,.author{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px 22px 14px;margin:40px 0 0}.rel h2,.author h2{font-size:21px;margin:18px 0 10px}.rel a,.author a{color:var(--brand)}
 a{color:var(--brand);text-underline-offset:3px}strong{font-weight:700}
@@ -90,14 +90,14 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Вариант">Стороны и квартира</td><td data-label="Когда подходит">ФИО, паспорта, адрес, кадастровый номер, реквизиты договора</td></tr>
-<tr><td data-label="Вариант">Счётчики</td><td data-label="Когда подходит">Показания воды, электричества, газа и тепла, номера приборов</td></tr>
-<tr><td data-label="Вариант">Ключи</td><td data-label="Когда подходит">Сколько комплектов, ключи от почтового ящика, домофона, кладовой, парковки</td></tr>
-<tr><td data-label="Вариант">Мебель и техника</td><td data-label="Когда подходит">Перечень того, что остаётся, и её состояние</td></tr>
-<tr><td data-label="Вариант">Состояние квартиры</td><td data-label="Когда подходит">Найденные недостатки: трещины, протечки, неисправная сантехника</td></tr>
-<tr><td data-label="Вариант">Долги</td><td data-label="Когда подходит">Отсутствие задолженности за коммунальные услуги и капремонт</td></tr>
-<tr><td data-label="Вариант">Жильцы</td><td data-label="Когда подходит">Все выписаны, или срок, к которому выпишутся</td></tr>
-<tr><td data-label="Вариант">Документы</td><td data-label="Когда подходит">Квитанции, паспорта приборов, договоры с управляющей компанией</td></tr>
+<tr><td data-label="Раздел">Стороны и квартира</td><td data-label="Что написать">ФИО, паспорта, адрес, кадастровый номер, реквизиты договора</td></tr>
+<tr><td data-label="Раздел">Счётчики</td><td data-label="Что написать">Показания воды, электричества, газа и тепла, номера приборов</td></tr>
+<tr><td data-label="Раздел">Ключи</td><td data-label="Что написать">Сколько комплектов, ключи от почтового ящика, домофона, кладовой, парковки</td></tr>
+<tr><td data-label="Раздел">Мебель и техника</td><td data-label="Что написать">Перечень того, что остаётся, и её состояние</td></tr>
+<tr><td data-label="Раздел">Состояние квартиры</td><td data-label="Что написать">Найденные недостатки: трещины, протечки, неисправная сантехника</td></tr>
+<tr><td data-label="Раздел">Долги</td><td data-label="Что написать">Отсутствие задолженности за коммунальные услуги и капремонт</td></tr>
+<tr><td data-label="Раздел">Жильцы</td><td data-label="Что написать">Все выписаны, или срок, к которому выпишутся</td></tr>
+<tr><td data-label="Раздел">Документы</td><td data-label="Что написать">Квитанции, паспорта приборов, договоры с управляющей компанией</td></tr>
 </tbody>
 </table></div>
 <p>Показания счётчиков лучше сфотографировать в присутствии продавца и приложить фото к акту. Если мебель и техника остаются, перечислите их поштучно: «шкаф-купе в прихожей, холодильник, варочная панель». Общая фраза «вся мебель» потом не помогает. Подробно о мебели в статье <a href="/blog/mebel-i-tehnika-pri-prodazhe-kvartiry/">Мебель и техника при продаже квартиры</a>.</p>
@@ -197,11 +197,11 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Вариант">Прихожая</td><td data-label="Когда подходит">Входная дверь закрывается, замки работают, ключей 3 комплекта</td></tr>
-<tr><td data-label="Вариант">Кухня</td><td data-label="Когда подходит">Мойка и смеситель исправны, на столешнице скол у плиты, вытяжка работает</td></tr>
-<tr><td data-label="Вариант">Санузел</td><td data-label="Когда подходит">Следов протечек на потолке нет, ванна без сколов, полотенцесушитель тёплый</td></tr>
-<tr><td data-label="Вариант">Комнаты</td><td data-label="Когда подходит">Окна открываются и закрываются, на стене у окна в спальне трещина штукатурки длиной около 20 см</td></tr>
-<tr><td data-label="Вариант">Балкон</td><td data-label="Когда подходит">Остекление целое, на полу следы влаги после дождя</td></tr>
+<tr><td data-label="Помещение">Прихожая</td><td data-label="Пример записи">Входная дверь закрывается, замки работают, ключей 3 комплекта</td></tr>
+<tr><td data-label="Помещение">Кухня</td><td data-label="Пример записи">Мойка и смеситель исправны, на столешнице скол у плиты, вытяжка работает</td></tr>
+<tr><td data-label="Помещение">Санузел</td><td data-label="Пример записи">Следов протечек на потолке нет, ванна без сколов, полотенцесушитель тёплый</td></tr>
+<tr><td data-label="Помещение">Комнаты</td><td data-label="Пример записи">Окна открываются и закрываются, на стене у окна в спальне трещина штукатурки длиной около 20 см</td></tr>
+<tr><td data-label="Помещение">Балкон</td><td data-label="Пример записи">Остекление целое, на полу следы влаги после дождя</td></tr>
 </tbody>
 </table></div>
 <p>Если квартира продаётся с ремонтом и мебелью, сделайте фото каждой комнаты в день передачи и подпишите вместе с продавцом, что фото являются приложением к акту. Так в случае спора проще показать, в каком виде квартира была передана.</p>

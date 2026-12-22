@@ -23,7 +23,7 @@ h3{font-weight:700;font-size:21px;line-height:1.3;margin:34px 0 10px}
 p,li,figcaption,td,th{text-wrap:pretty}p{margin:0 0 16px}ul,ol{padding-left:22px;margin:0 0 18px}li{margin:6px 0}
 .meta{font:15px/1.4 Inter,sans-serif;color:var(--muted);margin-bottom:22px}
 img{max-width:100%;height:auto;display:block;border-radius:12px}
-.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
+li.chk{list-style:none;position:relative}li.chk::before{content:"";position:absolute;left:-1.45em;top:.42em;width:.85em;height:.85em;border:2px solid var(--brand);border-radius:4px}.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
 .qa{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--brand);border-radius:12px;padding:18px 22px;margin:22px 0}.qa p{margin:0;font-style:italic}
 .rel,.author{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px 22px 14px;margin:40px 0 0}.rel h2,.author h2{font-size:21px;margin:18px 0 10px}.rel a,.author a{color:var(--brand)}
 a{color:var(--brand);text-underline-offset:3px}strong{font-weight:700}
@@ -119,9 +119,9 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Вид">Открытие и исполнение аккредитива</td><td data-label="Что значит">Фиксированная сумма или процент</td><td data-label="Подходит для квартиры">По договорённости, чаще покупатель</td></tr>
-<tr><td data-label="Вид">Изменение условий или продление</td><td data-label="Что значит">Отдельный тариф</td><td data-label="Подходит для квартиры">Тот, кто инициирует изменение</td></tr>
-<tr><td data-label="Вид">Перевод в другой банк</td><td data-label="Что значит">Иногда отдельная комиссия</td><td data-label="Подходит для квартиры">По тарифу банка</td></tr>
+<tr><td data-label="Что оплачивается">Открытие и исполнение аккредитива</td><td data-label="Обычно">Фиксированная сумма или процент</td><td data-label="Кто платит">По договорённости, чаще покупатель</td></tr>
+<tr><td data-label="Что оплачивается">Изменение условий или продление</td><td data-label="Обычно">Отдельный тариф</td><td data-label="Кто платит">Тот, кто инициирует изменение</td></tr>
+<tr><td data-label="Что оплачивается">Перевод в другой банк</td><td data-label="Обычно">Иногда отдельная комиссия</td><td data-label="Кто платит">По тарифу банка</td></tr>
 </tbody>
 </table></div>
 <p>Кто платит, решают стороны и записывают в договоре аванса. Тарифы меняются, поэтому перед сделкой спросите в своём банке точную сумму для вашей стоимости квартиры. Для сравнения: аренда ячейки и пересчёт наличных обычно стоят сопоставимо, а возни с ними больше.</p>
@@ -136,10 +136,10 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Вид">Аккредитив</td><td data-label="Что значит">Банк держит деньги и переводит после регистрации</td><td data-label="Подходит для квартиры">Безналично, оплата в банковских документах</td><td data-label="Что оплачивается">Банк формально сверяет документы</td></tr>
-<tr><td data-label="Вид">Банковская ячейка</td><td data-label="Что значит">Наличные в сейфе, доступ продавцу после регистрации</td><td data-label="Подходит для квартиры">Подходит, если деньги уже наличными</td><td data-label="Что оплачивается">Наличные, пересчёт, риск подмены, только расписка как доказательство</td></tr>
-<tr><td data-label="Вид">Сервис безопасных расчётов</td><td data-label="Что значит">Деньги на специальном счёте, перевод после регистрации</td><td data-label="Подходит для квартиры">Удобно при ипотеке в том же банке</td><td data-label="Что оплачивается">Условия задаёт банк, гибкости меньше</td></tr>
-<tr><td data-label="Вид">Депозит нотариуса</td><td data-label="Что значит">Деньги на счёте нотариуса, он передаёт продавцу после регистрации</td><td data-label="Подходит для квартиры">Нотариус сам проверяет документы</td><td data-label="Что оплачивается">Отдельная плата нотариусу</td></tr>
+<tr><td data-label="Способ">Аккредитив</td><td data-label="Как работает">Банк держит деньги и переводит после регистрации</td><td data-label="Плюсы">Безналично, оплата в банковских документах</td><td data-label="Минусы">Банк формально сверяет документы</td></tr>
+<tr><td data-label="Способ">Банковская ячейка</td><td data-label="Как работает">Наличные в сейфе, доступ продавцу после регистрации</td><td data-label="Плюсы">Подходит, если деньги уже наличными</td><td data-label="Минусы">Наличные, пересчёт, риск подмены, только расписка как доказательство</td></tr>
+<tr><td data-label="Способ">Сервис безопасных расчётов</td><td data-label="Как работает">Деньги на специальном счёте, перевод после регистрации</td><td data-label="Плюсы">Удобно при ипотеке в том же банке</td><td data-label="Минусы">Условия задаёт банк, гибкости меньше</td></tr>
+<tr><td data-label="Способ">Депозит нотариуса</td><td data-label="Как работает">Деньги на счёте нотариуса, он передаёт продавцу после регистрации</td><td data-label="Плюсы">Нотариус сам проверяет документы</td><td data-label="Минусы">Отдельная плата нотариусу</td></tr>
 </tbody>
 </table></div>
 <p>Наличные и ячейки уходят в прошлое, и я советую безналичные способы. Подробно сравнивала ячейку в статье <a href="/blog/bankovskaya-yachejka-pri-pokupke-kvartiry/">банковская ячейка при покупке квартиры</a>, сервис банка в материале <a href="/blog/servis-bezopasnyh-raschetov/">сервис безопасных расчётов</a>. При сделке с долей, где нотариус обязателен, удобен его депозит, подробнее в статье <a href="/blog/pokupka-doli-v-kvartire/">покупка доли в квартире</a>.</p>

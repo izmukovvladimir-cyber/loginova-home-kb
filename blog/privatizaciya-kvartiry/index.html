@@ -23,7 +23,7 @@ h3{font-weight:700;font-size:21px;line-height:1.3;margin:34px 0 10px}
 p,li,figcaption,td,th{text-wrap:pretty}p{margin:0 0 16px}ul,ol{padding-left:22px;margin:0 0 18px}li{margin:6px 0}
 .meta{font:15px/1.4 Inter,sans-serif;color:var(--muted);margin-bottom:22px}
 img{max-width:100%;height:auto;display:block;border-radius:12px}
-.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
+li.chk{list-style:none;position:relative}li.chk::before{content:"";position:absolute;left:-1.45em;top:.42em;width:.85em;height:.85em;border:2px solid var(--brand);border-radius:4px}.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
 .qa{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--brand);border-radius:12px;padding:18px 22px;margin:22px 0}.qa p{margin:0;font-style:italic}
 .rel,.author{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px 22px 14px;margin:40px 0 0}.rel h2,.author h2{font-size:21px;margin:18px 0 10px}.rel a,.author a{color:var(--brand)}
 a{color:var(--brand);text-underline-offset:3px}strong{font-weight:700}
@@ -108,15 +108,15 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Плюсы">Заявление о приватизации</td><td data-label="Минусы">Подписывают все участники</td></tr>
-<tr><td data-label="Плюсы">Паспорта всех участников</td><td data-label="Минусы">Для детей до 14 лет свидетельства о рождении</td></tr>
-<tr><td data-label="Плюсы">Договор социального найма или ордер</td><td data-label="Минусы">Основание проживания</td></tr>
-<tr><td data-label="Плюсы">Выписка из домовой книги или единый жилищный документ</td><td data-label="Минусы">Кто зарегистрирован в квартире</td></tr>
-<tr><td data-label="Плюсы">Документы БТИ или выписка из ЕГРН на квартиру</td><td data-label="Минусы">Технические характеристики</td></tr>
-<tr><td data-label="Плюсы">Справка о неучастии в приватизации</td><td data-label="Минусы">Для тех, кто менял место жительства после 1991 года</td></tr>
-<tr><td data-label="Плюсы">Отказы от участия</td><td data-label="Минусы">Если кто-то не участвует, обычно нотариальные</td></tr>
-<tr><td data-label="Плюсы">Разрешение органов опеки</td><td data-label="Минусы">Если ребёнка не включают в приватизацию</td></tr>
-<tr><td data-label="Плюсы">Доверенность</td><td data-label="Минусы">Если за кого-то действует представитель</td></tr>
+<tr><td data-label="Документ">Заявление о приватизации</td><td data-label="Комментарий">Подписывают все участники</td></tr>
+<tr><td data-label="Документ">Паспорта всех участников</td><td data-label="Комментарий">Для детей до 14 лет свидетельства о рождении</td></tr>
+<tr><td data-label="Документ">Договор социального найма или ордер</td><td data-label="Комментарий">Основание проживания</td></tr>
+<tr><td data-label="Документ">Выписка из домовой книги или единый жилищный документ</td><td data-label="Комментарий">Кто зарегистрирован в квартире</td></tr>
+<tr><td data-label="Документ">Документы БТИ или выписка из ЕГРН на квартиру</td><td data-label="Комментарий">Технические характеристики</td></tr>
+<tr><td data-label="Документ">Справка о неучастии в приватизации</td><td data-label="Комментарий">Для тех, кто менял место жительства после 1991 года</td></tr>
+<tr><td data-label="Документ">Отказы от участия</td><td data-label="Комментарий">Если кто-то не участвует, обычно нотариальные</td></tr>
+<tr><td data-label="Документ">Разрешение органов опеки</td><td data-label="Комментарий">Если ребёнка не включают в приватизацию</td></tr>
+<tr><td data-label="Документ">Доверенность</td><td data-label="Комментарий">Если за кого-то действует представитель</td></tr>
 </tbody>
 </table></div>
 <p>Самый трудоёмкий документ это подтверждение, что человек раньше не участвовал в приватизации. Подробнее о нём в отдельном разделе ниже. Если вы переезжали, могут понадобиться сведения с прежних адресов, список зависит от региона. Это может занять больше времени, чем сама приватизация.</p>
@@ -140,10 +140,10 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Плюсы">1</td><td data-label="Минусы">Вся квартира</td></tr>
-<tr><td data-label="Плюсы">2</td><td data-label="Минусы">По 1/2</td></tr>
-<tr><td data-label="Плюсы">3</td><td data-label="Минусы">По 1/3</td></tr>
-<tr><td data-label="Плюсы">4</td><td data-label="Минусы">По 1/4</td></tr>
+<tr><td data-label="Сколько участников">1</td><td data-label="Доля каждого">Вся квартира</td></tr>
+<tr><td data-label="Сколько участников">2</td><td data-label="Доля каждого">По 1/2</td></tr>
+<tr><td data-label="Сколько участников">3</td><td data-label="Доля каждого">По 1/3</td></tr>
+<tr><td data-label="Сколько участников">4</td><td data-label="Доля каждого">По 1/4</td></tr>
 </tbody>
 </table></div>
 <p>Доли можно установить и неравными, если все участники согласны, это прописывается в договоре передачи.</p>
@@ -224,11 +224,11 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Плюсы">Договор передачи квартиры в собственность</td><td data-label="Минусы">Кто участвовал, какие доли</td></tr>
-<tr><td data-label="Плюсы">Архивная выписка из домовой книги на дату приватизации</td><td data-label="Минусы">Кто был зарегистрирован и имел право участвовать</td></tr>
-<tr><td data-label="Плюсы">Отказы от участия, если они были</td><td data-label="Минусы">Кто отказался и где сейчас этот человек</td></tr>
-<tr><td data-label="Плюсы">Выписка из ЕГРН</td><td data-label="Минусы">Кто собственник сейчас, нет ли обременений</td></tr>
-<tr><td data-label="Плюсы">Справка о зарегистрированных сейчас</td><td data-label="Минусы">Кто ещё прописан в квартире</td></tr>
+<tr><td data-label="Документ">Договор передачи квартиры в собственность</td><td data-label="Что я в нём смотрю">Кто участвовал, какие доли</td></tr>
+<tr><td data-label="Документ">Архивная выписка из домовой книги на дату приватизации</td><td data-label="Что я в нём смотрю">Кто был зарегистрирован и имел право участвовать</td></tr>
+<tr><td data-label="Документ">Отказы от участия, если они были</td><td data-label="Что я в нём смотрю">Кто отказался и где сейчас этот человек</td></tr>
+<tr><td data-label="Документ">Выписка из ЕГРН</td><td data-label="Что я в нём смотрю">Кто собственник сейчас, нет ли обременений</td></tr>
+<tr><td data-label="Документ">Справка о зарегистрированных сейчас</td><td data-label="Что я в нём смотрю">Кто ещё прописан в квартире</td></tr>
 </tbody>
 </table></div>
 <p>Если среди зарегистрированных на дату приватизации есть человек, который не стал собственником и не выписался, это повод для отдельного разговора с продавцом до аванса.</p>
@@ -251,10 +251,10 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Плюсы">Семья живёт в квартире давно и не собирается переезжать</td><td data-label="Минусы">Приватизировать, чтобы квартира перешла по наследству</td></tr>
-<tr><td data-label="Плюсы">Планируется переезд в другой район или город</td><td data-label="Минусы">Приватизировать, выждать срок владения и продать</td></tr>
-<tr><td data-label="Плюсы">Квартира в доме, который могут признать аварийным</td><td data-label="Минусы">Сначала узнать статус дома и порядок расселения</td></tr>
-<tr><td data-label="Плюсы">Один из членов семьи против</td><td data-label="Минусы">Договориться, без его согласия приватизации не будет</td></tr>
+<tr><td data-label="Ситуация">Семья живёт в квартире давно и не собирается переезжать</td><td data-label="Что обычно разумно">Приватизировать, чтобы квартира перешла по наследству</td></tr>
+<tr><td data-label="Ситуация">Планируется переезд в другой район или город</td><td data-label="Что обычно разумно">Приватизировать, выждать срок владения и продать</td></tr>
+<tr><td data-label="Ситуация">Квартира в доме, который могут признать аварийным</td><td data-label="Что обычно разумно">Сначала узнать статус дома и порядок расселения</td></tr>
+<tr><td data-label="Ситуация">Один из членов семьи против</td><td data-label="Что обычно разумно">Договориться, без его согласия приватизации не будет</td></tr>
 </tbody>
 </table></div>
 <p>Это мои ориентиры по практике клиентов. Конкретное решение зависит от состава семьи, планов и того, кто будет жить в квартире дальше.</p>

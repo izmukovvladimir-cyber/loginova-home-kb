@@ -23,7 +23,7 @@ h3{font-weight:700;font-size:21px;line-height:1.3;margin:34px 0 10px}
 p,li,figcaption,td,th{text-wrap:pretty}p{margin:0 0 16px}ul,ol{padding-left:22px;margin:0 0 18px}li{margin:6px 0}
 .meta{font:15px/1.4 Inter,sans-serif;color:var(--muted);margin-bottom:22px}
 img{max-width:100%;height:auto;display:block;border-radius:12px}
-.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
+li.chk{list-style:none;position:relative}li.chk::before{content:"";position:absolute;left:-1.45em;top:.42em;width:.85em;height:.85em;border:2px solid var(--brand);border-radius:4px}.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
 .qa{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--brand);border-radius:12px;padding:18px 22px;margin:22px 0}.qa p{margin:0;font-style:italic}
 .rel,.author{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px 22px 14px;margin:40px 0 0}.rel h2,.author h2{font-size:21px;margin:18px 0 10px}.rel a,.author a{color:var(--brand)}
 a{color:var(--brand);text-underline-offset:3px}strong{font-weight:700}
@@ -88,10 +88,10 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="">Созаемщик без кредитов</td><td data-label="Созаемщик">Его доход может увеличить доступную сумму</td></tr>
-<tr><td data-label="">У созаемщика автокредит</td><td data-label="Созаемщик">Платёж прибавляют к общим платежам по кредитам</td></tr>
-<tr><td data-label="">У созаемщика кредитная карта с большим лимитом</td><td data-label="Созаемщик">Банк учитывает карту в нагрузке. Если картой пользовались, расчёт может идти от части лимита, даже когда долг небольшой</td></tr>
-<tr><td data-label="">У созаемщика просрочки</td><td data-label="Созаемщик">Банк может отказать всей заявке</td></tr>
+<tr><td data-label="Ситуация">Созаемщик без кредитов</td><td data-label="Что видит банк">Его доход может увеличить доступную сумму</td></tr>
+<tr><td data-label="Ситуация">У созаемщика автокредит</td><td data-label="Что видит банк">Платёж прибавляют к общим платежам по кредитам</td></tr>
+<tr><td data-label="Ситуация">У созаемщика кредитная карта с большим лимитом</td><td data-label="Что видит банк">Банк учитывает карту в нагрузке. Если картой пользовались, расчёт может идти от части лимита, даже когда долг небольшой</td></tr>
+<tr><td data-label="Ситуация">У созаемщика просрочки</td><td data-label="Что видит банк">Банк может отказать всей заявке</td></tr>
 </tbody>
 </table></div>
 <p>Поэтому перед заявкой я советую созаемщику закрыть ненужные кредитные карты и посмотреть свою кредитную историю. Подробно о расчёте в статье <a href="/blog/pokazatel-dolgovoj-nagruzki/">Показатель долговой нагрузки</a>.</p>
@@ -129,9 +129,9 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="">Супруг в общей совместной собственности</td><td data-label="Созаемщик">Да, каждому до 2 млн ₽</td><td data-label="Поручитель">Да, каждому до 3 млн ₽, расходы распределяют по заявлению</td></tr>
-<tr><td data-label="">Собственник доли</td><td data-label="Созаемщик">Да, по своим расходам</td><td data-label="Поручитель">Да, по своим уплаченным процентам</td></tr>
-<tr><td data-label="">Не собственник и не супруг</td><td data-label="Созаемщик">По общему правилу нет</td><td data-label="Поручитель">По общему правилу нет</td></tr>
+<tr><td data-label="Кто созаемщик">Супруг в общей совместной собственности</td><td data-label="Вычет за покупку">Да, каждому до 2 млн ₽</td><td data-label="Вычет по процентам">Да, каждому до 3 млн ₽, расходы распределяют по заявлению</td></tr>
+<tr><td data-label="Кто созаемщик">Собственник доли</td><td data-label="Вычет за покупку">Да, по своим расходам</td><td data-label="Вычет по процентам">Да, по своим уплаченным процентам</td></tr>
+<tr><td data-label="Кто созаемщик">Не собственник и не супруг</td><td data-label="Вычет за покупку">По общему правилу нет</td><td data-label="Вычет по процентам">По общему правилу нет</td></tr>
 </tbody>
 </table></div>
 <p>Само участие в кредите права на вычет не даёт. Есть исключение: родитель, который за свой счёт купил жильё в собственность несовершеннолетнего ребёнка. Для остальных это ещё один довод оформить долю. Подробно в статье <a href="/blog/nalogovyj-vychet-za-procenty-po-ipoteke/">Налоговый вычет за проценты по ипотеке</a>.</p>
@@ -177,12 +177,12 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="">Паспорт</td><td data-label="Созаемщик">Личность и регистрация</td></tr>
-<tr><td data-label="">СНИЛС</td><td data-label="Созаемщик">Номер, который банк запрашивает для анкеты и сведений о человеке</td></tr>
-<tr><td data-label="">Справка о доходах или выписка из Социального фонда</td><td data-label="Созаемщик">Подтверждение дохода, если он учитывается</td></tr>
-<tr><td data-label="">Копия трудовой книжки или сведения о трудовой деятельности</td><td data-label="Созаемщик">Стаж на последнем месте</td></tr>
-<tr><td data-label="">Свидетельство о браке и брачный договор, если он есть</td><td data-label="Созаемщик">Банк может запросить, если созаемщик супруг</td></tr>
-<tr><td data-label="">Согласие на запрос кредитной истории</td><td data-label="Созаемщик">Чтобы банк запросил кредитный отчёт в бюро кредитных историй</td></tr>
+<tr><td data-label="Документ">Паспорт</td><td data-label="Зачем">Личность и регистрация</td></tr>
+<tr><td data-label="Документ">СНИЛС</td><td data-label="Зачем">Номер, который банк запрашивает для анкеты и сведений о человеке</td></tr>
+<tr><td data-label="Документ">Справка о доходах или выписка из Социального фонда</td><td data-label="Зачем">Подтверждение дохода, если он учитывается</td></tr>
+<tr><td data-label="Документ">Копия трудовой книжки или сведения о трудовой деятельности</td><td data-label="Зачем">Стаж на последнем месте</td></tr>
+<tr><td data-label="Документ">Свидетельство о браке и брачный договор, если он есть</td><td data-label="Зачем">Банк может запросить, если созаемщик супруг</td></tr>
+<tr><td data-label="Документ">Согласие на запрос кредитной истории</td><td data-label="Зачем">Чтобы банк запросил кредитный отчёт в бюро кредитных историй</td></tr>
 </tbody>
 </table></div>
 <p>Для индивидуального предпринимателя добавляют налоговую декларацию и выписки по счёту, для самозанятого справку о доходах из приложения «Мой налог». Требования к стажу и доходу у каждого банка свои. Полный список в статье <a href="/blog/dokumenty-dlya-ipoteki/">Документы для ипотеки</a>.</p>
@@ -223,10 +223,10 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="">Доход</td><td data-label="Созаемщик">150 000 ₽</td><td data-label="Поручитель">250 000 ₽</td></tr>
-<tr><td data-label="">Половина дохода на все кредиты</td><td data-label="Созаемщик">75 000 ₽</td><td data-label="Поручитель">125 000 ₽</td></tr>
-<tr><td data-label="">Платежи по другим кредитам</td><td data-label="Созаемщик">0 ₽</td><td data-label="Поручитель">15 000 ₽ (автокредит созаемщика)</td></tr>
-<tr><td data-label="">Остаётся на новую ипотеку</td><td data-label="Созаемщик">75 000 ₽</td><td data-label="Поручитель">110 000 ₽</td></tr>
+<tr><td data-label="">Доход</td><td data-label="Без созаемщика">150 000 ₽</td><td data-label="С созаемщиком">250 000 ₽</td></tr>
+<tr><td data-label="">Половина дохода на все кредиты</td><td data-label="Без созаемщика">75 000 ₽</td><td data-label="С созаемщиком">125 000 ₽</td></tr>
+<tr><td data-label="">Платежи по другим кредитам</td><td data-label="Без созаемщика">0 ₽</td><td data-label="С созаемщиком">15 000 ₽ (автокредит созаемщика)</td></tr>
+<tr><td data-label="">Остаётся на новую ипотеку</td><td data-label="Без созаемщика">75 000 ₽</td><td data-label="С созаемщиком">110 000 ₽</td></tr>
 </tbody>
 </table></div>
 <p>Даже с автокредитом созаемщика доступный платёж вырос с 75 000 до 110 000 ₽. Если бы у созаемщика был ещё долг по кредитной карте, прибавка оказалась бы меньше. Поэтому я считаю заявку до подачи, пока отказа ещё нет в кредитной истории.</p>

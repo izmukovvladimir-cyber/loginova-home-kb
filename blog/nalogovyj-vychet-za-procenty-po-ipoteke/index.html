@@ -23,7 +23,7 @@ h3{font-weight:700;font-size:21px;line-height:1.3;margin:34px 0 10px}
 p,li,figcaption,td,th{text-wrap:pretty}p{margin:0 0 16px}ul,ol{padding-left:22px;margin:0 0 18px}li{margin:6px 0}
 .meta{font:15px/1.4 Inter,sans-serif;color:var(--muted);margin-bottom:22px}
 img{max-width:100%;height:auto;display:block;border-radius:12px}
-.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
+li.chk{list-style:none;position:relative}li.chk::before{content:"";position:absolute;left:-1.45em;top:.42em;width:.85em;height:.85em;border:2px solid var(--brand);border-radius:4px}.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
 .qa{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--brand);border-radius:12px;padding:18px 22px;margin:22px 0}.qa p{margin:0;font-style:italic}
 .rel,.author{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px 22px 14px;margin:40px 0 0}.rel h2,.author h2{font-size:21px;margin:18px 0 10px}.rel a,.author a{color:var(--brand)}
 a{color:var(--brand);text-underline-offset:3px}strong{font-weight:700}
@@ -80,12 +80,12 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Параметр">Резидентство</td><td data-label="Вычет за покупку">находитесь в России не меньше 183 дней за 12 месяцев</td><td data-label="Вычет по процентам">пункт 2 статьи 207 НК РФ</td></tr>
-<tr><td data-label="Параметр">Подходящий доход</td><td data-label="Вычет за покупку">зарплата, доход по договорам, аренда, с которых платится НДФЛ</td><td data-label="Вычет по процентам">пункт 3 статьи 210 НК РФ</td></tr>
-<tr><td data-label="Параметр">Целевой кредит</td><td data-label="Вычет за покупку">на покупку или строительство жилья в России, либо на его рефинансирование</td><td data-label="Вычет по процентам">подпункт 4 пункта 1 статьи 220 НК РФ</td></tr>
-<tr><td data-label="Параметр">Право на объект</td><td data-label="Вычет за покупку">зарегистрировано право собственности; по ДДУ год вычета считается по дате передаточного акта</td><td data-label="Вычет по процентам">подпункты 2 и 2.1 пункта 3 статьи 220 НК РФ</td></tr>
-<tr><td data-label="Параметр">Продавец не взаимозависим</td><td data-label="Вычет за покупку">покупка не у взаимозависимого лица по статье 105.1 НК РФ</td><td data-label="Вычет по процентам">пункт 5 статьи 220 НК РФ</td></tr>
-<tr><td data-label="Параметр">Платили сами</td><td data-label="Вычет за покупку">проценты оплачены вами, без средств работодателя и бюджета</td><td data-label="Вычет по процентам">пункт 5 статьи 220 НК РФ</td></tr>
+<tr><td data-label="Условие">Резидентство</td><td data-label="Что это значит">находитесь в России не меньше 183 дней за 12 месяцев</td><td data-label="Основание">пункт 2 статьи 207 НК РФ</td></tr>
+<tr><td data-label="Условие">Подходящий доход</td><td data-label="Что это значит">зарплата, доход по договорам, аренда, с которых платится НДФЛ</td><td data-label="Основание">пункт 3 статьи 210 НК РФ</td></tr>
+<tr><td data-label="Условие">Целевой кредит</td><td data-label="Что это значит">на покупку или строительство жилья в России, либо на его рефинансирование</td><td data-label="Основание">подпункт 4 пункта 1 статьи 220 НК РФ</td></tr>
+<tr><td data-label="Условие">Право на объект</td><td data-label="Что это значит">зарегистрировано право собственности; по ДДУ год вычета считается по дате передаточного акта</td><td data-label="Основание">подпункты 2 и 2.1 пункта 3 статьи 220 НК РФ</td></tr>
+<tr><td data-label="Условие">Продавец не взаимозависим</td><td data-label="Что это значит">покупка не у взаимозависимого лица по статье 105.1 НК РФ</td><td data-label="Основание">пункт 5 статьи 220 НК РФ</td></tr>
+<tr><td data-label="Условие">Платили сами</td><td data-label="Что это значит">проценты оплачены вами, без средств работодателя и бюджета</td><td data-label="Основание">пункт 5 статьи 220 НК РФ</td></tr>
 </tbody>
 </table></div>
 <p>Про взаимозависимость закон говорит точно: речь о взаимозависимых лицах по статье 105.1 НК РФ, это супруги, родители и дети, братья и сёстры, опекуны и подопечные, а также лица, связанные участием в организациях. Покупка квартиры у тёти или у друга вычета не лишает, у родителей или у брата лишает.</p>
@@ -106,9 +106,9 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Параметр">Упрощённый порядок</td><td data-label="Вычет за покупку">30 дней, при сомнениях до 3 месяцев</td><td data-label="Вычет по процентам">после решения по заявлению</td></tr>
-<tr><td data-label="Параметр">Декларация 3-НДФЛ</td><td data-label="Вычет за покупку">до 3 месяцев</td><td data-label="Вычет по процентам">после проверки, по заявлению о возврате</td></tr>
-<tr><td data-label="Параметр">Через работодателя</td><td data-label="Вычет за покупку">налоговая проверяет заявление о праве</td><td data-label="Вычет по процентам">ежемесячно в зарплате без удержания НДФЛ</td></tr>
+<tr><td data-label="Способ">Упрощённый порядок</td><td data-label="Проверка">30 дней, при сомнениях до 3 месяцев</td><td data-label="Когда приходят деньги">после решения по заявлению</td></tr>
+<tr><td data-label="Способ">Декларация 3-НДФЛ</td><td data-label="Проверка">до 3 месяцев</td><td data-label="Когда приходят деньги">после проверки, по заявлению о возврате</td></tr>
+<tr><td data-label="Способ">Через работодателя</td><td data-label="Проверка">налоговая проверяет заявление о праве</td><td data-label="Когда приходят деньги">ежемесячно в зарплате без удержания НДФЛ</td></tr>
 </tbody>
 </table></div>
 <h2>Когда можно подать на вычет по процентам</h2>
@@ -171,11 +171,11 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Параметр">1</td><td data-label="Вычет за покупку">≈ 715 тыс ₽</td><td data-label="Вычет по процентам">≈ 715 тыс ₽</td><td data-label="Условие">≈ 93 тыс ₽</td></tr>
-<tr><td data-label="Параметр">2</td><td data-label="Вычет за покупку">≈ 705 тыс ₽</td><td data-label="Вычет по процентам">≈ 1,42 млн ₽</td><td data-label="Условие">≈ 92 тыс ₽</td></tr>
-<tr><td data-label="Параметр">3</td><td data-label="Вычет за покупку">≈ 694 тыс ₽</td><td data-label="Вычет по процентам">≈ 2,11 млн ₽</td><td data-label="Условие">≈ 90 тыс ₽</td></tr>
-<tr><td data-label="Параметр">4</td><td data-label="Вычет за покупку">≈ 683 тыс ₽</td><td data-label="Вычет по процентам">≈ 2,8 млн ₽</td><td data-label="Условие">≈ 89 тыс ₽</td></tr>
-<tr><td data-label="Параметр">5</td><td data-label="Вычет за покупку">остаток лимита ≈ 200 тыс ₽</td><td data-label="Вычет по процентам">3 млн ₽</td><td data-label="Условие">≈ 26 тыс ₽</td></tr>
+<tr><td data-label="Год кредита">1</td><td data-label="Уплачено процентов за год">≈ 715 тыс ₽</td><td data-label="Нарастающим итогом">≈ 715 тыс ₽</td><td data-label="Возврат за год">≈ 93 тыс ₽</td></tr>
+<tr><td data-label="Год кредита">2</td><td data-label="Уплачено процентов за год">≈ 705 тыс ₽</td><td data-label="Нарастающим итогом">≈ 1,42 млн ₽</td><td data-label="Возврат за год">≈ 92 тыс ₽</td></tr>
+<tr><td data-label="Год кредита">3</td><td data-label="Уплачено процентов за год">≈ 694 тыс ₽</td><td data-label="Нарастающим итогом">≈ 2,11 млн ₽</td><td data-label="Возврат за год">≈ 90 тыс ₽</td></tr>
+<tr><td data-label="Год кредита">4</td><td data-label="Уплачено процентов за год">≈ 683 тыс ₽</td><td data-label="Нарастающим итогом">≈ 2,8 млн ₽</td><td data-label="Возврат за год">≈ 89 тыс ₽</td></tr>
+<tr><td data-label="Год кредита">5</td><td data-label="Уплачено процентов за год">остаток лимита ≈ 200 тыс ₽</td><td data-label="Нарастающим итогом">3 млн ₽</td><td data-label="Возврат за год">≈ 26 тыс ₽</td></tr>
 </tbody>
 </table></div>
 <p>В сумме за пять лет в этом примере возвращается 390 тыс ₽. График показывает и практический вывод: вычет по процентам работает как ежегодная скидка на ипотеку в первые годы, поэтому подавать заявление нужно каждый год, не откладывая.</p>

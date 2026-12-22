@@ -23,7 +23,7 @@ h3{font-weight:700;font-size:21px;line-height:1.3;margin:34px 0 10px}
 p,li,figcaption,td,th{text-wrap:pretty}p{margin:0 0 16px}ul,ol{padding-left:22px;margin:0 0 18px}li{margin:6px 0}
 .meta{font:15px/1.4 Inter,sans-serif;color:var(--muted);margin-bottom:22px}
 img{max-width:100%;height:auto;display:block;border-radius:12px}
-.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
+li.chk{list-style:none;position:relative}li.chk::before{content:"";position:absolute;left:-1.45em;top:.42em;width:.85em;height:.85em;border:2px solid var(--brand);border-radius:4px}.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
 .qa{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--brand);border-radius:12px;padding:18px 22px;margin:22px 0}.qa p{margin:0;font-style:italic}
 .rel,.author{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px 22px 14px;margin:40px 0 0}.rel h2,.author h2{font-size:21px;margin:18px 0 10px}.rel a,.author a{color:var(--brand)}
 a{color:var(--brand);text-underline-offset:3px}strong{font-weight:700}
@@ -102,11 +102,11 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Статья">Погасить долг своими деньгами</td><td data-label="Сумма">Вы закрываете ипотеку, снимаете обременение и продаёте квартиру без залога.</td><td data-label="Схема">Если есть свои деньги или короткий заём у близких.</td></tr>
-<tr><td data-label="Статья">Погашение задатком покупателя</td><td data-label="Сумма">Задаток покупателя переводят в банк продавца, после снятия залога проводят основную сделку.</td><td data-label="Схема">Покупателю, который готов внести задаток до основной сделки.</td></tr>
-<tr><td data-label="Статья">Аккредитив с погашением долга</td><td data-label="Сумма">Деньги покупателя на аккредитиве, после регистрации часть уходит банку продавца, остаток продавцу.</td><td data-label="Схема">Покупателю с собственными деньгами или со своей ипотекой.</td></tr>
-<tr><td data-label="Статья">Покупатель берёт ипотеку в банке продавца</td><td data-label="Сумма">Один банк закрывает кредит продавца и выдаёт кредит покупателю в рамках одной сделки.</td><td data-label="Схема">Если покупателю подходят условия банка продавца.</td></tr>
-<tr><td data-label="Статья">Перевод долга на покупателя</td><td data-label="Сумма">Покупатель становится новым должником по кредиту продавца с согласия банка.</td><td data-label="Схема">Возможен с согласия банка (статья 391 ГК РФ), банк оценивает нового заёмщика по своим правилам.</td></tr>
+<tr><td data-label="Схема">Погасить долг своими деньгами</td><td data-label="Как работает">Вы закрываете ипотеку, снимаете обременение и продаёте квартиру без залога.</td><td data-label="Кому подходит">Если есть свои деньги или короткий заём у близких.</td></tr>
+<tr><td data-label="Схема">Погашение задатком покупателя</td><td data-label="Как работает">Задаток покупателя переводят в банк продавца, после снятия залога проводят основную сделку.</td><td data-label="Кому подходит">Покупателю, который готов внести задаток до основной сделки.</td></tr>
+<tr><td data-label="Схема">Аккредитив с погашением долга</td><td data-label="Как работает">Деньги покупателя на аккредитиве, после регистрации часть уходит банку продавца, остаток продавцу.</td><td data-label="Кому подходит">Покупателю с собственными деньгами или со своей ипотекой.</td></tr>
+<tr><td data-label="Схема">Покупатель берёт ипотеку в банке продавца</td><td data-label="Как работает">Один банк закрывает кредит продавца и выдаёт кредит покупателю в рамках одной сделки.</td><td data-label="Кому подходит">Если покупателю подходят условия банка продавца.</td></tr>
+<tr><td data-label="Схема">Перевод долга на покупателя</td><td data-label="Как работает">Покупатель становится новым должником по кредиту продавца с согласия банка.</td><td data-label="Кому подходит">Возможен с согласия банка (статья 391 ГК РФ), банк оценивает нового заёмщика по своим правилам.</td></tr>
 </tbody>
 </table></div>
 <p>Чаще всего я веду сделку по схеме с аккредитивом. Деньги покупателя лежат в банке до регистрации, банк продавца получает свою часть при выполнении условий аккредитива, продавец получает остаток. Условия раскрытия, сумму и срок аккредитива я сверяю до подписания договора. Подробнее в статье <a href="/blog/akkreditiv-pri-pokupke-kvartiry/">аккредитив при покупке квартиры</a>.</p>
@@ -155,11 +155,11 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Статья">Справка о сумме погашения и согласование схемы с банком</td><td data-label="Сумма">Зависит от банка, обычно несколько рабочих дней.</td></tr>
-<tr><td data-label="Статья">Одобрение ипотеки покупателю, если он берёт кредит</td><td data-label="Сумма">По правилам банка покупателя.</td></tr>
-<tr><td data-label="Статья">Оценка квартиры для банка покупателя</td><td data-label="Сумма">Несколько рабочих дней.</td></tr>
-<tr><td data-label="Статья">Регистрация перехода права в Росреестре</td><td data-label="Сумма">7 рабочих дней, через МФЦ 9 рабочих дней.</td></tr>
-<tr><td data-label="Статья">Погашение записи об ипотеке</td><td data-label="Сумма">3 рабочих дня.</td></tr>
+<tr><td data-label="Этап">Справка о сумме погашения и согласование схемы с банком</td><td data-label="Срок">Зависит от банка, обычно несколько рабочих дней.</td></tr>
+<tr><td data-label="Этап">Одобрение ипотеки покупателю, если он берёт кредит</td><td data-label="Срок">По правилам банка покупателя.</td></tr>
+<tr><td data-label="Этап">Оценка квартиры для банка покупателя</td><td data-label="Срок">Несколько рабочих дней.</td></tr>
+<tr><td data-label="Этап">Регистрация перехода права в Росреестре</td><td data-label="Срок">7 рабочих дней, через МФЦ 9 рабочих дней.</td></tr>
+<tr><td data-label="Этап">Погашение записи об ипотеке</td><td data-label="Срок">3 рабочих дня.</td></tr>
 </tbody>
 </table></div>
 <p>Сроки регистрации взяты из статьи 16 закона «О государственной регистрации недвижимости», срок погашения записи из статьи 25 закона об ипотеке. Когда покупатель берёт ипотеку в том же банке, где кредит продавца, банк проводит обе части в одной сделке, и этапов меньше.</p>

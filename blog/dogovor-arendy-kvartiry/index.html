@@ -23,7 +23,7 @@ h3{font-weight:700;font-size:21px;line-height:1.3;margin:34px 0 10px}
 p,li,figcaption,td,th{text-wrap:pretty}p{margin:0 0 16px}ul,ol{padding-left:22px;margin:0 0 18px}li{margin:6px 0}
 .meta{font:15px/1.4 Inter,sans-serif;color:var(--muted);margin-bottom:22px}
 img{max-width:100%;height:auto;display:block;border-radius:12px}
-.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
+li.chk{list-style:none;position:relative}li.chk::before{content:"";position:absolute;left:-1.45em;top:.42em;width:.85em;height:.85em;border:2px solid var(--brand);border-radius:4px}.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
 .qa{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--brand);border-radius:12px;padding:18px 22px;margin:22px 0}.qa p{margin:0;font-style:italic}
 .rel,.author{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px 22px 14px;margin:40px 0 0}.rel h2,.author h2{font-size:21px;margin:18px 0 10px}.rel a,.author a{color:var(--brand)}
 a{color:var(--brand);text-underline-offset:3px}strong{font-weight:700}
@@ -87,15 +87,15 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Срок">1. Предмет договора</td><td data-label="Как называется">адрес, кадастровый номер, площадь, основание права собственника</td></tr>
-<tr><td data-label="Срок">2. Срок</td><td data-label="Как называется">дата начала и окончания, порядок продления</td></tr>
-<tr><td data-label="Срок">3. Плата</td><td data-label="Как называется">сумма, дата, способ оплаты, порядок изменения</td></tr>
-<tr><td data-label="Срок">4. Обеспечительный платёж</td><td data-label="Как называется">сумма, что обеспечивает, срок возврата, основания удержания</td></tr>
-<tr><td data-label="Срок">5. Коммунальные платежи</td><td data-label="Как называется">кто и что оплачивает, как передаются показания</td></tr>
-<tr><td data-label="Срок">6. Права и обязанности</td><td data-label="Как называется">ремонт, уход за техникой, доступ собственника, правила проживания</td></tr>
-<tr><td data-label="Срок">7. Постоянно проживающие</td><td data-label="Как называется">список граждан: в договоре на год и больше обязателен, в краткосрочном по соглашению сторон</td></tr>
-<tr><td data-label="Срок">8. Расторжение</td><td data-label="Как называется">сроки предупреждения, порядок выезда, возврат ключей</td></tr>
-<tr><td data-label="Срок">9. Приложения</td><td data-label="Как называется">акт приёма-передачи, опись имущества, фото</td></tr>
+<tr><td data-label="Раздел">1. Предмет договора</td><td data-label="Что внутри">адрес, кадастровый номер, площадь, основание права собственника</td></tr>
+<tr><td data-label="Раздел">2. Срок</td><td data-label="Что внутри">дата начала и окончания, порядок продления</td></tr>
+<tr><td data-label="Раздел">3. Плата</td><td data-label="Что внутри">сумма, дата, способ оплаты, порядок изменения</td></tr>
+<tr><td data-label="Раздел">4. Обеспечительный платёж</td><td data-label="Что внутри">сумма, что обеспечивает, срок возврата, основания удержания</td></tr>
+<tr><td data-label="Раздел">5. Коммунальные платежи</td><td data-label="Что внутри">кто и что оплачивает, как передаются показания</td></tr>
+<tr><td data-label="Раздел">6. Права и обязанности</td><td data-label="Что внутри">ремонт, уход за техникой, доступ собственника, правила проживания</td></tr>
+<tr><td data-label="Раздел">7. Постоянно проживающие</td><td data-label="Что внутри">список граждан: в договоре на год и больше обязателен, в краткосрочном по соглашению сторон</td></tr>
+<tr><td data-label="Раздел">8. Расторжение</td><td data-label="Что внутри">сроки предупреждения, порядок выезда, возврат ключей</td></tr>
+<tr><td data-label="Раздел">9. Приложения</td><td data-label="Что внутри">акт приёма-передачи, опись имущества, фото</td></tr>
 </tbody>
 </table></div>
 <p>Подробно про обеспечительный платёж, когда он возвращается и как его прописать, я рассказала в отдельной статье <a href="/blog/zalog-pri-arende-kvartiry/">о залоге при аренде квартиры</a>.</p>
@@ -146,11 +146,11 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Срок">Вода, электричество, газ по счётчикам</td><td data-label="Как называется">наниматель</td><td data-label="Регистрация в Росреестре">возмещает по квитанции или по показаниям, дата передачи показаний</td></tr>
-<tr><td data-label="Срок">Отопление и содержание жилья</td><td data-label="Как называется">по договорённости</td><td data-label="Регистрация в Росреестре">включено в плату или возмещается отдельно</td></tr>
-<tr><td data-label="Срок">Взнос на капитальный ремонт</td><td data-label="Как называется">собственник</td><td data-label="Регистрация в Росреестре">это обязанность собственника</td></tr>
-<tr><td data-label="Срок">Интернет, телевидение</td><td data-label="Как называется">наниматель</td><td data-label="Регистрация в Росреестре">договор на нанимателя или возмещение</td></tr>
-<tr><td data-label="Срок">Налог на имущество</td><td data-label="Как называется">собственник</td><td data-label="Регистрация в Росреестре">плательщик собственник, статья 400 НК РФ</td></tr>
+<tr><td data-label="Платёж">Вода, электричество, газ по счётчикам</td><td data-label="Кто платит">наниматель</td><td data-label="Как это прописать">возмещает по квитанции или по показаниям, дата передачи показаний</td></tr>
+<tr><td data-label="Платёж">Отопление и содержание жилья</td><td data-label="Кто платит">по договорённости</td><td data-label="Как это прописать">включено в плату или возмещается отдельно</td></tr>
+<tr><td data-label="Платёж">Взнос на капитальный ремонт</td><td data-label="Кто платит">собственник</td><td data-label="Как это прописать">это обязанность собственника</td></tr>
+<tr><td data-label="Платёж">Интернет, телевидение</td><td data-label="Кто платит">наниматель</td><td data-label="Как это прописать">договор на нанимателя или возмещение</td></tr>
+<tr><td data-label="Платёж">Налог на имущество</td><td data-label="Кто платит">собственник</td><td data-label="Как это прописать">плательщик собственник, статья 400 НК РФ</td></tr>
 </tbody>
 </table></div>
 <p>В договоре стоит записать дату, до которой наниматель передаёт показания, и способ оплаты: напрямую по квитанции или переводом собственнику. Если плата за наём включает коммуналку, напишите это прямо, чтобы при росте тарифов не было спора.</p>
@@ -192,16 +192,16 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Срок">Передать свободную квартиру, пригодную для проживания (статья 676)</td><td data-label="Как называется">Да</td><td data-label="Регистрация в Росреестре"></td></tr>
-<tr><td data-label="Срок">Текущий ремонт</td><td data-label="Как называется"></td><td data-label="Регистрация в Росреестре">Да, если договор не говорит иначе</td></tr>
-<tr><td data-label="Срок">Капитальный ремонт</td><td data-label="Как называется">Да, если договор не говорит иначе</td><td data-label="Регистрация в Росреестре"></td></tr>
-<tr><td data-label="Срок">Плата за наём в срок</td><td data-label="Как называется"></td><td data-label="Регистрация в Росреестре">Да</td></tr>
-<tr><td data-label="Срок">Сохранность квартиры и мебели</td><td data-label="Как называется"></td><td data-label="Регистрация в Росреестре">Да</td></tr>
-<tr><td data-label="Срок">Налог с дохода</td><td data-label="Как называется">Да</td><td data-label="Регистрация в Росреестре"></td></tr>
-<tr><td data-label="Срок">Взнос на капремонт</td><td data-label="Как называется">Да</td><td data-label="Регистрация в Росреестре"></td></tr>
-<tr><td data-label="Срок">Коммунальные платежи</td><td data-label="Как называется">Если договор так установил</td><td data-label="Регистрация в Росреестре">По умолчанию да (статья 678)</td></tr>
-<tr><td data-label="Срок">Сдать квартиру в поднаём</td><td data-label="Как называется"></td><td data-label="Регистрация в Росреестре">В договоре на год и больше только с согласия собственника, в краткосрочном по условиям договора</td></tr>
-<tr><td data-label="Срок">Регистрация ограничения в ЕГРН при договоре на год и больше</td><td data-label="Как называется">По заявлению сторон</td><td data-label="Регистрация в Росреестре">По заявлению сторон</td></tr>
+<tr><td data-label="Вопрос">Передать свободную квартиру, пригодную для проживания (статья 676)</td><td data-label="Собственник (наймодатель)">Да</td><td data-label="Наниматель"></td></tr>
+<tr><td data-label="Вопрос">Текущий ремонт</td><td data-label="Собственник (наймодатель)"></td><td data-label="Наниматель">Да, если договор не говорит иначе</td></tr>
+<tr><td data-label="Вопрос">Капитальный ремонт</td><td data-label="Собственник (наймодатель)">Да, если договор не говорит иначе</td><td data-label="Наниматель"></td></tr>
+<tr><td data-label="Вопрос">Плата за наём в срок</td><td data-label="Собственник (наймодатель)"></td><td data-label="Наниматель">Да</td></tr>
+<tr><td data-label="Вопрос">Сохранность квартиры и мебели</td><td data-label="Собственник (наймодатель)"></td><td data-label="Наниматель">Да</td></tr>
+<tr><td data-label="Вопрос">Налог с дохода</td><td data-label="Собственник (наймодатель)">Да</td><td data-label="Наниматель"></td></tr>
+<tr><td data-label="Вопрос">Взнос на капремонт</td><td data-label="Собственник (наймодатель)">Да</td><td data-label="Наниматель"></td></tr>
+<tr><td data-label="Вопрос">Коммунальные платежи</td><td data-label="Собственник (наймодатель)">Если договор так установил</td><td data-label="Наниматель">По умолчанию да (статья 678)</td></tr>
+<tr><td data-label="Вопрос">Сдать квартиру в поднаём</td><td data-label="Собственник (наймодатель)"></td><td data-label="Наниматель">В договоре на год и больше только с согласия собственника, в краткосрочном по условиям договора</td></tr>
+<tr><td data-label="Вопрос">Регистрация ограничения в ЕГРН при договоре на год и больше</td><td data-label="Собственник (наймодатель)">По заявлению сторон</td><td data-label="Наниматель">По заявлению сторон</td></tr>
 </tbody>
 </table></div>
 <h2>Если сдаёте квартиру с мебелью или комнату</h2>

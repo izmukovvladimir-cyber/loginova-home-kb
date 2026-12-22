@@ -23,7 +23,7 @@ h3{font-weight:700;font-size:21px;line-height:1.3;margin:34px 0 10px}
 p,li,figcaption,td,th{text-wrap:pretty}p{margin:0 0 16px}ul,ol{padding-left:22px;margin:0 0 18px}li{margin:6px 0}
 .meta{font:15px/1.4 Inter,sans-serif;color:var(--muted);margin-bottom:22px}
 img{max-width:100%;height:auto;display:block;border-radius:12px}
-.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
+li.chk{list-style:none;position:relative}li.chk::before{content:"";position:absolute;left:-1.45em;top:.42em;width:.85em;height:.85em;border:2px solid var(--brand);border-radius:4px}.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
 .qa{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--brand);border-radius:12px;padding:18px 22px;margin:22px 0}.qa p{margin:0;font-style:italic}
 .rel,.author{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px 22px 14px;margin:40px 0 0}.rel h2,.author h2{font-size:21px;margin:18px 0 10px}.rel a,.author a{color:var(--brand)}
 a{color:var(--brand);text-underline-offset:3px}strong{font-weight:700}
@@ -106,8 +106,8 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Что проверяю">Дети с правом на льготный приём и дети с закреплённой территории</td><td data-label="Главный вопрос">начало не позднее 1 апреля, окончание 30 июня</td></tr>
-<tr><td data-label="Что проверяю">Все остальные, если остались места</td><td data-label="Главный вопрос">с 6 июля до заполнения мест, но не позднее 5 сентября; государственная или муниципальная школа, закончившая приём всех детей первой группы, начинает приём остальных раньше 6 июля</td></tr>
+<tr><td data-label="Кто подаёт">Дети с правом на льготный приём и дети с закреплённой территории</td><td data-label="Когда">начало не позднее 1 апреля, окончание 30 июня</td></tr>
+<tr><td data-label="Кто подаёт">Все остальные, если остались места</td><td data-label="Когда">с 6 июля до заполнения мест, но не позднее 5 сентября; государственная или муниципальная школа, закончившая приём всех детей первой группы, начинает приём остальных раньше 6 июля</td></tr>
 </tbody>
 </table></div>
 <p>Закреплённую территорию определяет местная власть распорядительным актом. Территория может быть описана списком домов или границами.</p>
@@ -164,10 +164,10 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Что проверяю">Есть ли сад в проекте планировки территории</td><td data-label="Главный вопрос">документы застройщика и сайт города</td></tr>
-<tr><td data-label="Что проверяю">Срок строительства сада</td><td data-label="Главный вопрос">документы застройщика и разрешение на строительство сада</td></tr>
-<tr><td data-label="Что проверяю">Кто будет управлять садом</td><td data-label="Главный вопрос">будет ли он передан городу или станет частным</td></tr>
-<tr><td data-label="Что проверяю">Ближайшие действующие сады</td><td data-label="Главный вопрос">акт о закреплении территорий</td></tr>
+<tr><td data-label="Что смотрю">Есть ли сад в проекте планировки территории</td><td data-label="Где">документы застройщика и сайт города</td></tr>
+<tr><td data-label="Что смотрю">Срок строительства сада</td><td data-label="Где">документы застройщика и разрешение на строительство сада</td></tr>
+<tr><td data-label="Что смотрю">Кто будет управлять садом</td><td data-label="Где">будет ли он передан городу или станет частным</td></tr>
+<tr><td data-label="Что смотрю">Ближайшие действующие сады</td><td data-label="Где">акт о закреплении территорий</td></tr>
 </tbody>
 </table></div>
 <p>Правило о закреплённой территории действует для государственных и муниципальных садов. В частном саду условия приёма устанавливает сам сад, их я смотрю в его документах.</p>
@@ -209,10 +209,10 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Что проверяю">Особо охраняемая природная территория</td><td data-label="Главный вопрос">режим охраны и границы по документам ООПТ</td></tr>
-<tr><td data-label="Что проверяю">Городской парк</td><td data-label="Главный вопрос">вид разрешённого использования и границы участка в НСПД</td></tr>
-<tr><td data-label="Что проверяю">Сквер у дома</td><td data-label="Главный вопрос">статус участка, планы благоустройства</td></tr>
-<tr><td data-label="Что проверяю">Лес или поле на окраине</td><td data-label="Главный вопрос">категорию земель и ограничения, планы застройки</td></tr>
+<tr><td data-label="Что рядом">Особо охраняемая природная территория</td><td data-label="Что проверить">режим охраны и границы по документам ООПТ</td></tr>
+<tr><td data-label="Что рядом">Городской парк</td><td data-label="Что проверить">вид разрешённого использования и границы участка в НСПД</td></tr>
+<tr><td data-label="Что рядом">Сквер у дома</td><td data-label="Что проверить">статус участка, планы благоустройства</td></tr>
+<tr><td data-label="Что рядом">Лес или поле на окраине</td><td data-label="Что проверить">категорию земель и ограничения, планы застройки</td></tr>
 </tbody>
 </table></div>
 <p>Статус самого парка не ограничивает стройку на соседних участках вне его границ. Поэтому я смотрю и участки между домом и парком.</p>
@@ -247,8 +247,8 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Что проверяю">Жилая комната</td><td data-label="Главный вопрос">40 дБА</td><td data-label="Где смотрю">30 дБА</td></tr>
-<tr><td data-label="Что проверяю">Территория у дома</td><td data-label="Главный вопрос">55 дБА</td><td data-label="Где смотрю">45 дБА</td></tr>
+<tr><td data-label="Где меряют">Жилая комната</td><td data-label="День, 7:00-23:00">40 дБА</td><td data-label="Ночь, 23:00-7:00">30 дБА</td></tr>
+<tr><td data-label="Где меряют">Территория у дома</td><td data-label="День, 7:00-23:00">55 дБА</td><td data-label="Ночь, 23:00-7:00">45 дБА</td></tr>
 </tbody>
 </table></div>
 <p>К этим значениям в нормативе есть поправки для отдельных видов шума. Для покупателя главное другое: я слушаю спальню при закрытых окнах в момент, когда проходит поезд, и если шум мешает, это повод торговаться или искать дальше. О том, как сторона окон влияет на тишину, статья <a href="/blog/vidovaya-kvartira/">Окна во двор или на улицу</a>.</p>
@@ -270,11 +270,11 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Что проверяю">Куда выходят окна спален</td><td data-label="Главный вопрос">понять, какие комнаты ближе к источнику шума</td></tr>
-<tr><td data-label="Что проверяю">Окна</td><td data-label="Главный вопрос">закрываются ли створки плотно и как слышно поезд при закрытых окнах</td></tr>
-<tr><td data-label="Что проверяю">Расписание поездов</td><td data-label="Главный вопрос">частота ночью и есть ли грузовые составы</td></tr>
-<tr><td data-label="Что проверяю">Вибрация</td><td data-label="Главный вопрос">дрожит ли посуда, когда проходит состав</td></tr>
-<tr><td data-label="Что проверяю">Экран вдоль путей</td><td data-label="Главный вопрос">есть ли он и на какой высоте</td></tr>
+<tr><td data-label="Что смотрю">Куда выходят окна спален</td><td data-label="Зачем">понять, какие комнаты ближе к источнику шума</td></tr>
+<tr><td data-label="Что смотрю">Окна</td><td data-label="Зачем">закрываются ли створки плотно и как слышно поезд при закрытых окнах</td></tr>
+<tr><td data-label="Что смотрю">Расписание поездов</td><td data-label="Зачем">частота ночью и есть ли грузовые составы</td></tr>
+<tr><td data-label="Что смотрю">Вибрация</td><td data-label="Зачем">дрожит ли посуда, когда проходит состав</td></tr>
+<tr><td data-label="Что смотрю">Экран вдоль путей</td><td data-label="Зачем">есть ли он и на какой высоте</td></tr>
 </tbody>
 </table></div>
 <p>Приложение-шумомер в телефоне даёт только ориентир. Измерение по установленной методике с протоколом делает лаборатория, аккредитованная на измерения шума. О шуме внутри дома статья <a href="/blog/vidovaya-kvartira/">Шумоизоляция в новостройке</a>.</p>
@@ -323,6 +323,6 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </ul>
 <p>Проверено 21 ноября 2026: правила приёма в школу и сад, нормы шума, статус парков.</p>
 <p>Хотите проверить район: <a href="https://t.me/lng_estate?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%9D%D0%B0%D1%82%D0%B0%D0%BB%D0%B8%21%20%D0%AF%20%D1%81%D0%BE%20%D1%81%D1%82%D0%B0%D1%82%D1%8C%D0%B8%20%D0%BF%D1%80%D0%BE%20%D0%B8%D0%BD%D1%84%D1%80%D0%B0%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D1%83%20%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%D0%B0%20%D0%BD%D0%B0%20%D0%B2%D0%B0%D1%88%D0%B5%D0%BC%20%D1%81%D0%B0%D0%B9%D1%82%D0%B5%2C%20%D1%85%D0%BE%D1%87%D1%83%20%D0%BF%D0%BE%D0%B4%D0%BE%D0%B1%D1%80%D0%B0%D1%82%D1%8C%20%D0%BA%D0%B2%D0%B0%D1%80%D1%82%D0%B8%D1%80%D1%83.">подбор квартиры в Telegram</a></p>
-<nav class="rel"><h2>Читайте по теме</h2><ul><li><a href="https://loginova-home.ru/blog/pokupka-kvartiry-v-sankt-peterburge/">Покупка квартиры в Санкт-Петербурге</a></li><li><a href="https://loginova-home.ru/blog/pereezd-v-moskvu/">Переезд в Москву</a></li><li><a href="https://loginova-home.ru/blog/chto-takoe-apartamenty/">Апартаменты</a></li><li><a href="https://loginova-home.ru/blog/v-kakom-rajone-moskvy-kupit-kvartiru/">В каком районе Москвы купить квартиру</a></li></ul></nav>
+<nav class="rel"><h2>Читайте по теме</h2><ul><li><a href="https://loginova-home.ru/blog/pokupka-kvartiry-v-sankt-peterburge/">Покупка квартиры в Санкт-Петербурге в 2026 году</a></li><li><a href="https://loginova-home.ru/blog/pereezd-v-moskvu/">Переезд в Москву</a></li><li><a href="https://loginova-home.ru/blog/chto-takoe-apartamenty/">Апартаменты</a></li><li><a href="https://loginova-home.ru/blog/v-kakom-rajone-moskvy-kupit-kvartiru/">В каком районе Москвы купить квартиру</a></li></ul></nav>
 <aside class="author"><h2>Об авторе</h2><p>Натали Логинова, эксперт по недвижимости. 6 лет помогаю семьям купить и продать жильё в Москве и Петербурге. До недвижимости работала в банке: прошла путь от кассира-операциониста до директора территориального офиса, поэтому ипотеку и расчёты по сделке знаю изнутри. В 2025 году получила диплом коуча.</p><p>Телефон: <a href="tel:+79259237923">8 925 923-79-23</a> · <a href="https://t.me/lng_estate">Telegram</a> · <a href="https://loginova-home.ru/about/">Подробнее обо мне</a></p></aside>
 </div></body></html>

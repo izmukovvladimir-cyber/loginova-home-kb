@@ -23,7 +23,7 @@ h3{font-weight:700;font-size:21px;line-height:1.3;margin:34px 0 10px}
 p,li,figcaption,td,th{text-wrap:pretty}p{margin:0 0 16px}ul,ol{padding-left:22px;margin:0 0 18px}li{margin:6px 0}
 .meta{font:15px/1.4 Inter,sans-serif;color:var(--muted);margin-bottom:22px}
 img{max-width:100%;height:auto;display:block;border-radius:12px}
-.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
+li.chk{list-style:none;position:relative}li.chk::before{content:"";position:absolute;left:-1.45em;top:.42em;width:.85em;height:.85em;border:2px solid var(--brand);border-radius:4px}.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
 .qa{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--brand);border-radius:12px;padding:18px 22px;margin:22px 0}.qa p{margin:0;font-style:italic}
 .rel,.author{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px 22px 14px;margin:40px 0 0}.rel h2,.author h2{font-size:21px;margin:18px 0 10px}.rel a,.author a{color:var(--brand)}
 a{color:var(--brand);text-underline-offset:3px}strong{font-weight:700}
@@ -112,15 +112,15 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="">1. Предмет договора</td><td data-label="Предварительный договор">Обязательство заключить основной договор купли-продажи квартиры, её описание</td></tr>
-<tr><td data-label="">2. Цена и расчёты</td><td data-label="Предварительный договор">Цена, порядок и сроки оплаты, способ расчётов</td></tr>
-<tr><td data-label="">3. Срок</td><td data-label="Предварительный договор">Дата, до которой заключается основной договор</td></tr>
-<tr><td data-label="">4. Задаток</td><td data-label="Предварительный договор">Сумма, порядок возврата, последствия срыва</td></tr>
-<tr><td data-label="">5. Обязанности продавца</td><td data-label="Предварительный договор">Документы, выписка жильцов, снятие обременений, передача ключей</td></tr>
-<tr><td data-label="">6. Обязанности покупателя</td><td data-label="Предварительный договор">Получение одобрения ипотеки, внесение средств</td></tr>
-<tr><td data-label="">7. Ответственность</td><td data-label="Предварительный договор">Что происходит при уклонении любой стороны</td></tr>
-<tr><td data-label="">8. Особые условия</td><td data-label="Предварительный договор">Ипотека, опека, альтернативная сделка, мебель и техника</td></tr>
-<tr><td data-label="">9. Подписи</td><td data-label="Предварительный договор">Все собственники и покупатели</td></tr>
+<tr><td data-label="Раздел">1. Предмет договора</td><td data-label="Что внутри">Обязательство заключить основной договор купли-продажи квартиры, её описание</td></tr>
+<tr><td data-label="Раздел">2. Цена и расчёты</td><td data-label="Что внутри">Цена, порядок и сроки оплаты, способ расчётов</td></tr>
+<tr><td data-label="Раздел">3. Срок</td><td data-label="Что внутри">Дата, до которой заключается основной договор</td></tr>
+<tr><td data-label="Раздел">4. Задаток</td><td data-label="Что внутри">Сумма, порядок возврата, последствия срыва</td></tr>
+<tr><td data-label="Раздел">5. Обязанности продавца</td><td data-label="Что внутри">Документы, выписка жильцов, снятие обременений, передача ключей</td></tr>
+<tr><td data-label="Раздел">6. Обязанности покупателя</td><td data-label="Что внутри">Получение одобрения ипотеки, внесение средств</td></tr>
+<tr><td data-label="Раздел">7. Ответственность</td><td data-label="Что внутри">Что происходит при уклонении любой стороны</td></tr>
+<tr><td data-label="Раздел">8. Особые условия</td><td data-label="Что внутри">Ипотека, опека, альтернативная сделка, мебель и техника</td></tr>
+<tr><td data-label="Раздел">9. Подписи</td><td data-label="Что внутри">Все собственники и покупатели</td></tr>
 </tbody>
 </table></div>
 <p>Это структура, по которой я проверяю каждый договор. Если какого-то раздела нет, я спрашиваю, почему его нет, и чаще всего его стоит добавить до подписи, пока стороны ещё договариваются спокойно. Текст под конкретную сделку лучше собирать с юристом или риелтором, потому что формулировки решают, получите ли вы деньги назад.</p>
@@ -224,14 +224,14 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="">Договор признают незаключённым из-за неполного описания квартиры</td><td data-label="Предварительный договор">Обе стороны</td><td data-label="Основной договор купли-продажи">Описать квартиру по выписке из ЕГРН</td></tr>
-<tr><td data-label="">Не указан срок, договор висит год</td><td data-label="Предварительный договор">Обе стороны</td><td data-label="Основной договор купли-продажи">Указать конкретную дату</td></tr>
-<tr><td data-label="">Банк отказал, начинается спор о задатке</td><td data-label="Предварительный договор">Покупатель</td><td data-label="Основной договор купли-продажи">Условие о возврате при отказе банка</td></tr>
-<tr><td data-label="">Продавец продаёт квартиру другому</td><td data-label="Предварительный договор">Покупатель</td><td data-label="Основной договор купли-продажи">Проверка продавца, короткий срок, двойной задаток</td></tr>
-<tr><td data-label="">Покупатель тянет время</td><td data-label="Предварительный договор">Продавец</td><td data-label="Основной договор купли-продажи">Конкретный срок и задаток</td></tr>
-<tr><td data-label="">Нарушена форма: нужен был нотариус</td><td data-label="Предварительный договор">Обе стороны</td><td data-label="Основной договор купли-продажи">Проверить, требует ли основной договор нотариуса</td></tr>
-<tr><td data-label="">Задаток оформлен как аванс</td><td data-label="Предварительный договор">Обе стороны</td><td data-label="Основной договор купли-продажи">Прямо написать «задаток» и последствия</td></tr>
-<tr><td data-label="">Застройщик подменяет ДДУ предварительным договором</td><td data-label="Предварительный договор">Покупатель</td><td data-label="Основной договор купли-продажи">Покупать по ДДУ с эскроу</td></tr>
+<tr><td data-label="Риск">Договор признают незаключённым из-за неполного описания квартиры</td><td data-label="Для кого">Обе стороны</td><td data-label="Как закрыть">Описать квартиру по выписке из ЕГРН</td></tr>
+<tr><td data-label="Риск">Не указан срок, договор висит год</td><td data-label="Для кого">Обе стороны</td><td data-label="Как закрыть">Указать конкретную дату</td></tr>
+<tr><td data-label="Риск">Банк отказал, начинается спор о задатке</td><td data-label="Для кого">Покупатель</td><td data-label="Как закрыть">Условие о возврате при отказе банка</td></tr>
+<tr><td data-label="Риск">Продавец продаёт квартиру другому</td><td data-label="Для кого">Покупатель</td><td data-label="Как закрыть">Проверка продавца, короткий срок, двойной задаток</td></tr>
+<tr><td data-label="Риск">Покупатель тянет время</td><td data-label="Для кого">Продавец</td><td data-label="Как закрыть">Конкретный срок и задаток</td></tr>
+<tr><td data-label="Риск">Нарушена форма: нужен был нотариус</td><td data-label="Для кого">Обе стороны</td><td data-label="Как закрыть">Проверить, требует ли основной договор нотариуса</td></tr>
+<tr><td data-label="Риск">Задаток оформлен как аванс</td><td data-label="Для кого">Обе стороны</td><td data-label="Как закрыть">Прямо написать «задаток» и последствия</td></tr>
+<tr><td data-label="Риск">Застройщик подменяет ДДУ предварительным договором</td><td data-label="Для кого">Покупатель</td><td data-label="Как закрыть">Покупать по ДДУ с эскроу</td></tr>
 </tbody>
 </table></div>
 <h2>Частые ошибки</h2>

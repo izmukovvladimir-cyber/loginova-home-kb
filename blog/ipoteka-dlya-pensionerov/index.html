@@ -23,7 +23,7 @@ h3{font-weight:700;font-size:21px;line-height:1.3;margin:34px 0 10px}
 p,li,figcaption,td,th{text-wrap:pretty}p{margin:0 0 16px}ul,ol{padding-left:22px;margin:0 0 18px}li{margin:6px 0}
 .meta{font:15px/1.4 Inter,sans-serif;color:var(--muted);margin-bottom:22px}
 img{max-width:100%;height:auto;display:block;border-radius:12px}
-.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
+li.chk{list-style:none;position:relative}li.chk::before{content:"";position:absolute;left:-1.45em;top:.42em;width:.85em;height:.85em;border:2px solid var(--brand);border-radius:4px}.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
 .qa{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--brand);border-radius:12px;padding:18px 22px;margin:22px 0}.qa p{margin:0;font-style:italic}
 .rel,.author{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px 22px 14px;margin:40px 0 0}.rel h2,.author h2{font-size:21px;margin:18px 0 10px}.rel a,.author a{color:var(--brand)}
 a{color:var(--brand);text-underline-offset:3px}strong{font-weight:700}
@@ -99,9 +99,9 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Банк">13 лет (156 месяцев)</td><td data-label="Возраст на дату последнего платежа">около 99 780 ₽</td><td data-label="Где опубликовано">около 199 560 ₽</td></tr>
-<tr><td data-label="Банк">7 лет (84 месяца)</td><td data-label="Возраст на дату последнего платежа">около 126 107 ₽</td><td data-label="Где опубликовано">около 252 214 ₽</td></tr>
-<tr><td data-label="Банк">20 лет (240 месяцев)</td><td data-label="Возраст на дату последнего платежа">около 92 599 ₽</td><td data-label="Где опубликовано">около 185 198 ₽</td></tr>
+<tr><td data-label="Срок">13 лет (156 месяцев)</td><td data-label="Ежемесячный платёж">около 99 780 ₽</td><td data-label="Доход при нагрузке 50%">около 199 560 ₽</td></tr>
+<tr><td data-label="Срок">7 лет (84 месяца)</td><td data-label="Ежемесячный платёж">около 126 107 ₽</td><td data-label="Доход при нагрузке 50%">около 252 214 ₽</td></tr>
+<tr><td data-label="Срок">20 лет (240 месяцев)</td><td data-label="Ежемесячный платёж">около 92 599 ₽</td><td data-label="Доход при нагрузке 50%">около 185 198 ₽</td></tr>
 </tbody>
 </table></div>
 <p>Вывод из примера. Срок 20 лет в 62 года недоступен при лимите 75 лет, а на 13 лет платёж близок к 100 тыс. ₽. Чтобы платёж был посильным, нужно уменьшить сумму кредита за счёт взноса, добавить созаёмщика с доходом или выбрать квартиру дешевле. Формула платежа: сумма × месячная ставка / (1 − (1 + месячная ставка) в степени минус число месяцев).</p>
@@ -121,9 +121,9 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Банк">Родитель заёмщик, ребёнок созаёмщик</td><td data-label="Возраст на дату последнего платежа">по договору купли-продажи, часто родитель</td><td data-label="Где опубликовано">оба, если ответственность солидарная</td><td data-label="Срок">Ребёнок отвечает по долгу, даже если квартира не его</td></tr>
-<tr><td data-label="Банк">Ребёнок заёмщик и покупатель</td><td data-label="Возраст на дату последнего платежа">ребёнок</td><td data-label="Где опубликовано">ребёнок</td><td data-label="Срок">Родитель живёт в квартире ребёнка, договорённость о проживании лучше оформить</td></tr>
-<tr><td data-label="Банк">Ребёнок дарит родителю деньги на взнос</td><td data-label="Возраст на дату последнего платежа">родитель</td><td data-label="Где опубликовано">родитель</td><td data-label="Срок">Денежный подарок между физлицами освобождён от НДФЛ</td></tr>
+<tr><td data-label="Схема">Родитель заёмщик, ребёнок созаёмщик</td><td data-label="Собственник">по договору купли-продажи, часто родитель</td><td data-label="Должник перед банком">оба, если ответственность солидарная</td><td data-label="На что смотреть">Ребёнок отвечает по долгу, даже если квартира не его</td></tr>
+<tr><td data-label="Схема">Ребёнок заёмщик и покупатель</td><td data-label="Собственник">ребёнок</td><td data-label="Должник перед банком">ребёнок</td><td data-label="На что смотреть">Родитель живёт в квартире ребёнка, договорённость о проживании лучше оформить</td></tr>
+<tr><td data-label="Схема">Ребёнок дарит родителю деньги на взнос</td><td data-label="Собственник">родитель</td><td data-label="Должник перед банком">родитель</td><td data-label="На что смотреть">Денежный подарок между физлицами освобождён от НДФЛ</td></tr>
 </tbody>
 </table></div>
 <p>Денежный подарок от одного физического лица другому освобождён от НДФЛ (пункт 18.1 статьи 217 НК РФ), поэтому ребёнок может подарить родителю деньги на взнос без налога. Как оформить, рассказываю в статье <a href="/blog/darenie-deneg-na-pokupku-kvartiry/">деньги от родителей на квартиру</a>.</p>
@@ -139,10 +139,10 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Банк">Что в залоге</td><td data-label="Возраст на дату последнего платежа">Покупаемая квартира, если так в договоре</td><td data-label="Где опубликовано">Квартира, которая у вас уже есть</td></tr>
-<tr><td data-label="Банк">Цель кредита</td><td data-label="Возраст на дату последнего платежа">Покупка жилья</td><td data-label="Где опубликовано">Может быть нецелевым</td></tr>
-<tr><td data-label="Банк">Вычет по процентам</td><td data-label="Возраст на дату последнего платежа">Возможен при целевом кредите на жильё в РФ</td><td data-label="Где опубликовано">Сам по себе залог квартиры права на вычет не даёт: нужен целевой кредит на покупку или строительство жилья либо его рефинансирование</td></tr>
-<tr><td data-label="Банк">Риск</td><td data-label="Возраст на дату последнего платежа">При неплатежах банк может обратить взыскание на заложенную квартиру</td><td data-label="Где опубликовано">Взыскание обращают на ваше нынешнее жильё</td></tr>
+<tr><td data-label="">Что в залоге</td><td data-label="Ипотека на покупку">Покупаемая квартира, если так в договоре</td><td data-label="Кредит под залог своей квартиры">Квартира, которая у вас уже есть</td></tr>
+<tr><td data-label="">Цель кредита</td><td data-label="Ипотека на покупку">Покупка жилья</td><td data-label="Кредит под залог своей квартиры">Может быть нецелевым</td></tr>
+<tr><td data-label="">Вычет по процентам</td><td data-label="Ипотека на покупку">Возможен при целевом кредите на жильё в РФ</td><td data-label="Кредит под залог своей квартиры">Сам по себе залог квартиры права на вычет не даёт: нужен целевой кредит на покупку или строительство жилья либо его рефинансирование</td></tr>
+<tr><td data-label="">Риск</td><td data-label="Ипотека на покупку">При неплатежах банк может обратить взыскание на заложенную квартиру</td><td data-label="Кредит под залог своей квартиры">Взыскание обращают на ваше нынешнее жильё</td></tr>
 </tbody>
 </table></div>
 <p>Если заложенная квартира ваше единственное жильё, помните: залог позволяет банку обратить на неё взыскание через суд даже при единственном жилье (статья 446 ГПК РФ и закон об ипотеке). Поэтому я считаю, хватит ли дохода на платёж при снижении пенсии или потере подработки.</p>

@@ -23,7 +23,7 @@ h3{font-weight:700;font-size:21px;line-height:1.3;margin:34px 0 10px}
 p,li,figcaption,td,th{text-wrap:pretty}p{margin:0 0 16px}ul,ol{padding-left:22px;margin:0 0 18px}li{margin:6px 0}
 .meta{font:15px/1.4 Inter,sans-serif;color:var(--muted);margin-bottom:22px}
 img{max-width:100%;height:auto;display:block;border-radius:12px}
-.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
+li.chk{list-style:none;position:relative}li.chk::before{content:"";position:absolute;left:-1.45em;top:.42em;width:.85em;height:.85em;border:2px solid var(--brand);border-radius:4px}.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
 .qa{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--brand);border-radius:12px;padding:18px 22px;margin:22px 0}.qa p{margin:0;font-style:italic}
 .rel,.author{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px 22px 14px;margin:40px 0 0}.rel h2,.author h2{font-size:21px;margin:18px 0 10px}.rel a,.author a{color:var(--brand)}
 a{color:var(--brand);text-underline-offset:3px}strong{font-weight:700}
@@ -85,10 +85,10 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Параметр">14% годовых, 20 лет</td><td data-label="Что смотреть в предложении банка">99 482 ₽</td><td data-label="Сценарий">23 875 600 ₽</td><td data-label="Ежемесячный платёж">15 875 600 ₽.</td></tr>
-<tr><td data-label="Параметр">14% годовых, 25 лет</td><td data-label="Что смотреть в предложении банка">96 301 ₽</td><td data-label="Сценарий">28 890 265 ₽</td><td data-label="Ежемесячный платёж">20 890 265 ₽.</td></tr>
-<tr><td data-label="Параметр">14% годовых, 30 лет</td><td data-label="Что смотреть в предложении банка">94 790 ₽</td><td data-label="Сценарий">34 124 306 ₽</td><td data-label="Ежемесячный платёж">26 124 306 ₽.</td></tr>
-<tr><td data-label="Параметр">12% годовых, 20 лет</td><td data-label="Что смотреть в предложении банка">88 087 ₽</td><td data-label="Сценарий">21 140 854 ₽</td><td data-label="Ежемесячный платёж">13 140 854 ₽.</td></tr>
+<tr><td data-label="Сценарий">14% годовых, 20 лет</td><td data-label="Ежемесячный платёж">99 482 ₽</td><td data-label="Всего выплатите">23 875 600 ₽</td><td data-label="Переплата по процентам">15 875 600 ₽.</td></tr>
+<tr><td data-label="Сценарий">14% годовых, 25 лет</td><td data-label="Ежемесячный платёж">96 301 ₽</td><td data-label="Всего выплатите">28 890 265 ₽</td><td data-label="Переплата по процентам">20 890 265 ₽.</td></tr>
+<tr><td data-label="Сценарий">14% годовых, 30 лет</td><td data-label="Ежемесячный платёж">94 790 ₽</td><td data-label="Всего выплатите">34 124 306 ₽</td><td data-label="Переплата по процентам">26 124 306 ₽.</td></tr>
+<tr><td data-label="Сценарий">12% годовых, 20 лет</td><td data-label="Ежемесячный платёж">88 087 ₽</td><td data-label="Всего выплатите">21 140 854 ₽</td><td data-label="Переплата по процентам">13 140 854 ₽.</td></tr>
 </tbody>
 </table></div>
 <p>Что я вижу в этой таблице. Растягивание срока с 20 до 30 лет снижает платёж на 4 692 ₽ в месяц, но добавляет к переплате 10 248 706 ₽. Снижение ставки с 14% до 12% при том же сроке уменьшает платёж на 11 395 ₽ в месяц. Именно поэтому я не выбираю срок «чтобы платёж был минимальным», а смотрю на полную стоимость кредита.</p>
@@ -135,13 +135,13 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Параметр">Заёмщик</td><td data-label="Что смотреть в предложении банка">Высокая долговая нагрузка по кредитам и картам.</td><td data-label="Сценарий">Закрываю мелкие кредиты, снижаю лимиты по картам.</td></tr>
-<tr><td data-label="Параметр">Заёмщик</td><td data-label="Что смотреть в предложении банка">Просрочки в кредитной истории.</td><td data-label="Сценарий">Заказываю свою кредитную историю и ищу ошибки.</td></tr>
-<tr><td data-label="Параметр">Заёмщик</td><td data-label="Что смотреть в предложении банка">Доход не подтверждён документами.</td><td data-label="Сценарий">Собираю справки и выписку из Социального фонда заранее.</td></tr>
-<tr><td data-label="Параметр">Квартира</td><td data-label="Что смотреть в предложении банка">Перепланировка вне допустимого перечня банка.</td><td data-label="Сценарий">Сверяю техплан с квартирой до аванса и читаю стандарт банка.</td></tr>
-<tr><td data-label="Параметр">Квартира</td><td data-label="Что смотреть в предложении банка">Состояние дома: аварийность, снос, реновация.</td><td data-label="Сценарий">Проверяю статус дома у банка и в открытых реестрах.</td></tr>
-<tr><td data-label="Параметр">Квартира</td><td data-label="Что смотреть в предложении банка">Прописаны люди с правом пользования.</td><td data-label="Сценарий">Смотрю справку о зарегистрированных и историю приватизации.</td></tr>
-<tr><td data-label="Параметр">Квартира</td><td data-label="Что смотреть в предложении банка">Оценка ниже цены по договору.</td><td data-label="Сценарий">Закладываю в бюджет возможную доплату из своих денег.</td></tr>
+<tr><td data-label="Группа">Заёмщик</td><td data-label="Возможная причина">Высокая долговая нагрузка по кредитам и картам.</td><td data-label="Что делаю до заявки">Закрываю мелкие кредиты, снижаю лимиты по картам.</td></tr>
+<tr><td data-label="Группа">Заёмщик</td><td data-label="Возможная причина">Просрочки в кредитной истории.</td><td data-label="Что делаю до заявки">Заказываю свою кредитную историю и ищу ошибки.</td></tr>
+<tr><td data-label="Группа">Заёмщик</td><td data-label="Возможная причина">Доход не подтверждён документами.</td><td data-label="Что делаю до заявки">Собираю справки и выписку из Социального фонда заранее.</td></tr>
+<tr><td data-label="Группа">Квартира</td><td data-label="Возможная причина">Перепланировка вне допустимого перечня банка.</td><td data-label="Что делаю до заявки">Сверяю техплан с квартирой до аванса и читаю стандарт банка.</td></tr>
+<tr><td data-label="Группа">Квартира</td><td data-label="Возможная причина">Состояние дома: аварийность, снос, реновация.</td><td data-label="Что делаю до заявки">Проверяю статус дома у банка и в открытых реестрах.</td></tr>
+<tr><td data-label="Группа">Квартира</td><td data-label="Возможная причина">Прописаны люди с правом пользования.</td><td data-label="Что делаю до заявки">Смотрю справку о зарегистрированных и историю приватизации.</td></tr>
+<tr><td data-label="Группа">Квартира</td><td data-label="Возможная причина">Оценка ниже цены по договору.</td><td data-label="Что делаю до заявки">Закладываю в бюджет возможную доплату из своих денег.</td></tr>
 </tbody>
 </table></div>
 <p>Если отказ уже пришёл, я сначала выясняю, от кого он: от банка по заёмщику или по объекту. Если вопрос к объекту, может помочь другая квартира, если к заёмщику, меняют параметры заявки.</p>
@@ -155,12 +155,12 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Параметр">Когда заезжаете</td><td data-label="Что смотреть в предложении банка">Сразу после сделки.</td><td data-label="Сценарий">После сдачи дома и ремонта.</td></tr>
-<tr><td data-label="Параметр">Расчёты</td><td data-label="Что смотреть в предложении банка">Аккредитив, ячейка, сервис безопасных расчётов.</td><td data-label="Сценарий">Эскроу-счёт.</td></tr>
-<tr><td data-label="Параметр">Проверка</td><td data-label="Что смотреть в предложении банка">Юридическая история квартиры и продавца.</td><td data-label="Сценарий">Застройщик, проект, сроки.</td></tr>
-<tr><td data-label="Параметр">Требования банка к объекту</td><td data-label="Что смотреть в предложении банка">Дом, перепланировка, прописанные люди.</td><td data-label="Сценарий">Аккредитация проекта в банке.</td></tr>
-<tr><td data-label="Параметр">Аренда на время ожидания</td><td data-label="Что смотреть в предложении банка">Не нужна.</td><td data-label="Сценарий">Нужна, если живёте в съёмной.</td></tr>
-<tr><td data-label="Параметр">Торг</td><td data-label="Что смотреть в предложении банка">Возможен.</td><td data-label="Сценарий">Скидки застройщика, акции.</td></tr>
+<tr><td data-label="Параметр">Когда заезжаете</td><td data-label="Вторичка">Сразу после сделки.</td><td data-label="Новостройка">После сдачи дома и ремонта.</td></tr>
+<tr><td data-label="Параметр">Расчёты</td><td data-label="Вторичка">Аккредитив, ячейка, сервис безопасных расчётов.</td><td data-label="Новостройка">Эскроу-счёт.</td></tr>
+<tr><td data-label="Параметр">Проверка</td><td data-label="Вторичка">Юридическая история квартиры и продавца.</td><td data-label="Новостройка">Застройщик, проект, сроки.</td></tr>
+<tr><td data-label="Параметр">Требования банка к объекту</td><td data-label="Вторичка">Дом, перепланировка, прописанные люди.</td><td data-label="Новостройка">Аккредитация проекта в банке.</td></tr>
+<tr><td data-label="Параметр">Аренда на время ожидания</td><td data-label="Вторичка">Не нужна.</td><td data-label="Новостройка">Нужна, если живёте в съёмной.</td></tr>
+<tr><td data-label="Параметр">Торг</td><td data-label="Вторичка">Возможен.</td><td data-label="Новостройка">Скидки застройщика, акции.</td></tr>
 </tbody>
 </table></div>
 <p>Если семья снимает жильё, вторичка может выигрывать за счёт аренды: год-два аренды на время стройки могут стоить как заметная часть первоначального взноса. Подробное сравнение у меня в статье <a href="/blog/novostrojka-ili-vtorichka/">новостройка или вторичка</a>.</p>

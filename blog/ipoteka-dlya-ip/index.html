@@ -23,7 +23,7 @@ h3{font-weight:700;font-size:21px;line-height:1.3;margin:34px 0 10px}
 p,li,figcaption,td,th{text-wrap:pretty}p{margin:0 0 16px}ul,ol{padding-left:22px;margin:0 0 18px}li{margin:6px 0}
 .meta{font:15px/1.4 Inter,sans-serif;color:var(--muted);margin-bottom:22px}
 img{max-width:100%;height:auto;display:block;border-radius:12px}
-.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
+li.chk{list-style:none;position:relative}li.chk::before{content:"";position:absolute;left:-1.45em;top:.42em;width:.85em;height:.85em;border:2px solid var(--brand);border-radius:4px}.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
 .qa{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--brand);border-radius:12px;padding:18px 22px;margin:22px 0}.qa p{margin:0;font-style:italic}
 .rel,.author{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px 22px 14px;margin:40px 0 0}.rel h2,.author h2{font-size:21px;margin:18px 0 10px}.rel a,.author a{color:var(--brand)}
 a{color:var(--brand);text-underline-offset:3px}strong{font-weight:700}
@@ -79,11 +79,11 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Документ">УСН «доходы»</td><td data-label="Где взять">декларация по УСН, книга учёта</td><td data-label="Зачем банку">доходы, учитываемые при УСН, включая внереализационные.</td></tr>
-<tr><td data-label="Документ">УСН «доходы минус расходы»</td><td data-label="Где взять">декларация по УСН, книга учёта</td><td data-label="Зачем банку">доходы, расходы и налоговая база.</td></tr>
-<tr><td data-label="Документ">ОСНО</td><td data-label="Где взять">декларация 3-НДФЛ, книга учёта</td><td data-label="Зачем банку">доходы, профессиональные вычеты, НДФЛ.</td></tr>
-<tr><td data-label="Документ">Патент</td><td data-label="Где взять">книга учёта доходов</td><td data-label="Зачем банку">доходы по книге, декларацию по патенту не сдают.</td></tr>
-<tr><td data-label="Документ">АУСН</td><td data-label="Где взять">документы, которые принимает конкретный банк</td><td data-label="Зачем банку">декларацию по АУСН не сдают, налог считает ФНС.</td></tr>
+<tr><td data-label="Режим">УСН «доходы»</td><td data-label="Документ о доходе">декларация по УСН, книга учёта</td><td data-label="Что в нём видно">доходы, учитываемые при УСН, включая внереализационные.</td></tr>
+<tr><td data-label="Режим">УСН «доходы минус расходы»</td><td data-label="Документ о доходе">декларация по УСН, книга учёта</td><td data-label="Что в нём видно">доходы, расходы и налоговая база.</td></tr>
+<tr><td data-label="Режим">ОСНО</td><td data-label="Документ о доходе">декларация 3-НДФЛ, книга учёта</td><td data-label="Что в нём видно">доходы, профессиональные вычеты, НДФЛ.</td></tr>
+<tr><td data-label="Режим">Патент</td><td data-label="Документ о доходе">книга учёта доходов</td><td data-label="Что в нём видно">доходы по книге, декларацию по патенту не сдают.</td></tr>
+<tr><td data-label="Режим">АУСН</td><td data-label="Документ о доходе">документы, которые принимает конкретный банк</td><td data-label="Что в нём видно">декларацию по АУСН не сдают, налог считает ФНС.</td></tr>
 </tbody>
 </table></div>
 <p>Сроки отчётности. Декларацию по УСН предприниматель сдаёт не позднее 25 апреля следующего года, с переносом, если день нерабочий: за 2025 год срок пришёлся на 27 апреля 2026 года. Декларацию 3-НДФЛ на общей системе сдают не позднее 30 апреля следующего года. На патенте декларацию по этому режиму не подают. Книгу учёта доходов при этом вести обязательно.</p>
@@ -107,9 +107,9 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Документ">УСН «доходы»</td><td data-label="Где взять">доходы 9 млн ₽</td><td data-label="Зачем банку">до 750 000 ₽, если банк берёт доходы целиком</td><td data-label="Режим">до 375 000 ₽.</td></tr>
-<tr><td data-label="Документ">УСН «доходы минус расходы»</td><td data-label="Где взять">база 1,8 млн ₽</td><td data-label="Зачем банку">150 000 ₽, если банк берёт базу</td><td data-label="Режим">75 000 ₽.</td></tr>
-<tr><td data-label="Документ">ОСНО</td><td data-label="Где взять">доход после вычетов 2,4 млн ₽</td><td data-label="Зачем банку">200 000 ₽</td><td data-label="Режим">100 000 ₽.</td></tr>
+<tr><td data-label="Пример">УСН «доходы»</td><td data-label="Что видно в документах">доходы 9 млн ₽</td><td data-label="Доход для расчёта в месяц">до 750 000 ₽, если банк берёт доходы целиком</td><td data-label="Все платежи при ПДН 50%">до 375 000 ₽.</td></tr>
+<tr><td data-label="Пример">УСН «доходы минус расходы»</td><td data-label="Что видно в документах">база 1,8 млн ₽</td><td data-label="Доход для расчёта в месяц">150 000 ₽, если банк берёт базу</td><td data-label="Все платежи при ПДН 50%">75 000 ₽.</td></tr>
+<tr><td data-label="Пример">ОСНО</td><td data-label="Что видно в документах">доход после вычетов 2,4 млн ₽</td><td data-label="Доход для расчёта в месяц">200 000 ₽</td><td data-label="Все платежи при ПДН 50%">100 000 ₽.</td></tr>
 </tbody>
 </table></div>
 <p>Правый столбец это совокупный месячный платёж по всем кредитам. Если у вас уже есть платежи по кредитам физлица, их вычитают из этой суммы, остаток и есть потолок ипотечного платежа.</p>

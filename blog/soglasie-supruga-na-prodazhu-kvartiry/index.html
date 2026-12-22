@@ -23,7 +23,7 @@ h3{font-weight:700;font-size:21px;line-height:1.3;margin:34px 0 10px}
 p,li,figcaption,td,th{text-wrap:pretty}p{margin:0 0 16px}ul,ol{padding-left:22px;margin:0 0 18px}li{margin:6px 0}
 .meta{font:15px/1.4 Inter,sans-serif;color:var(--muted);margin-bottom:22px}
 img{max-width:100%;height:auto;display:block;border-radius:12px}
-.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
+li.chk{list-style:none;position:relative}li.chk::before{content:"";position:absolute;left:-1.45em;top:.42em;width:.85em;height:.85em;border:2px solid var(--brand);border-radius:4px}.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
 .qa{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--brand);border-radius:12px;padding:18px 22px;margin:22px 0}.qa p{margin:0;font-style:italic}
 .rel,.author{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px 22px 14px;margin:40px 0 0}.rel h2,.author h2{font-size:21px;margin:18px 0 10px}.rel a,.author a{color:var(--brand)}
 a{color:var(--brand);text-underline-offset:3px}strong{font-weight:700}
@@ -101,10 +101,10 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Ситуация">Норма</td><td data-label="Нужно ли согласие">Статья 35 Семейного кодекса</td><td data-label="Что сравниваем">Статья 253 Гражданского кодекса</td></tr>
-<tr><td data-label="Ситуация">Нотариальное согласие</td><td data-label="Нужно ли согласие">Обязательно</td><td data-label="Что сравниваем">Прямого требования статьи 35 нет</td></tr>
-<tr><td data-label="Ситуация">Что доказывают в споре</td><td data-label="Нужно ли согласие">Покупатель знал или должен был знать об отсутствии согласия</td><td data-label="Что сравниваем">Покупатель знал или заведомо должен был знать об отсутствии полномочий</td></tr>
-<tr><td data-label="Ситуация">Что я прошу</td><td data-label="Нужно ли согласие">Нотариальное согласие</td><td data-label="Что сравниваем">Соглашение, решение суда или нотариальное согласие</td></tr>
+<tr><td data-label="Что сравниваем">Норма</td><td data-label="Брак действует">Статья 35 Семейного кодекса</td><td data-label="Брак расторгнут, раздела нет">Статья 253 Гражданского кодекса</td></tr>
+<tr><td data-label="Что сравниваем">Нотариальное согласие</td><td data-label="Брак действует">Обязательно</td><td data-label="Брак расторгнут, раздела нет">Прямого требования статьи 35 нет</td></tr>
+<tr><td data-label="Что сравниваем">Что доказывают в споре</td><td data-label="Брак действует">Покупатель знал или должен был знать об отсутствии согласия</td><td data-label="Брак расторгнут, раздела нет">Покупатель знал или заведомо должен был знать об отсутствии полномочий</td></tr>
+<tr><td data-label="Что сравниваем">Что я прошу</td><td data-label="Брак действует">Нотариальное согласие</td><td data-label="Брак расторгнут, раздела нет">Соглашение, решение суда или нотариальное согласие</td></tr>
 </tbody>
 </table></div>
 <p>Разница важна юристу. Покупателю важнее другое: судебный спор в любом случае отнимает деньги и время, поэтому документ я прошу и после развода.</p>
@@ -156,10 +156,10 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Ситуация">Кто подписывает договор</td><td data-label="Нужно ли согласие">Супруг-собственник сам</td><td data-label="Что сравниваем">Представитель от имени собственника</td></tr>
-<tr><td data-label="Ситуация">Основание</td><td data-label="Нужно ли согласие">Пункт 3 статьи 35 СК РФ</td><td data-label="Что сравниваем">Статьи 185 и 185.1 ГК РФ</td></tr>
-<tr><td data-label="Ситуация">Форма</td><td data-label="Нужно ли согласие">Нотариальная</td><td data-label="Что сравниваем">Нотариальная для сделок с недвижимостью</td></tr>
-<tr><td data-label="Ситуация">Когда нужно</td><td data-label="Нужно ли согласие">Квартира общая, а собственник в ЕГРН один</td><td data-label="Что сравниваем">Собственник не может участвовать в сделке лично</td></tr>
+<tr><td data-label="Что сравниваем">Кто подписывает договор</td><td data-label="Согласие супруга">Супруг-собственник сам</td><td data-label="Доверенность">Представитель от имени собственника</td></tr>
+<tr><td data-label="Что сравниваем">Основание</td><td data-label="Согласие супруга">Пункт 3 статьи 35 СК РФ</td><td data-label="Доверенность">Статьи 185 и 185.1 ГК РФ</td></tr>
+<tr><td data-label="Что сравниваем">Форма</td><td data-label="Согласие супруга">Нотариальная</td><td data-label="Доверенность">Нотариальная для сделок с недвижимостью</td></tr>
+<tr><td data-label="Что сравниваем">Когда нужно</td><td data-label="Согласие супруга">Квартира общая, а собственник в ЕГРН один</td><td data-label="Доверенность">Собственник не может участвовать в сделке лично</td></tr>
 </tbody>
 </table></div>
 <p>Если оба супруга собственники долей и один из них не может прийти на сделку, нужна доверенность на представителя. Если собственник по ЕГРН один, но квартира общая, нужно согласие второго супруга. Бывает, что нужны оба документа сразу.</p>

@@ -23,7 +23,7 @@ h3{font-weight:700;font-size:21px;line-height:1.3;margin:34px 0 10px}
 p,li,figcaption,td,th{text-wrap:pretty}p{margin:0 0 16px}ul,ol{padding-left:22px;margin:0 0 18px}li{margin:6px 0}
 .meta{font:15px/1.4 Inter,sans-serif;color:var(--muted);margin-bottom:22px}
 img{max-width:100%;height:auto;display:block;border-radius:12px}
-.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
+li.chk{list-style:none;position:relative}li.chk::before{content:"";position:absolute;left:-1.45em;top:.42em;width:.85em;height:.85em;border:2px solid var(--brand);border-radius:4px}.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
 .qa{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--brand);border-radius:12px;padding:18px 22px;margin:22px 0}.qa p{margin:0;font-style:italic}
 .rel,.author{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px 22px 14px;margin:40px 0 0}.rel h2,.author h2{font-size:21px;margin:18px 0 10px}.rel a,.author a{color:var(--brand)}
 a{color:var(--brand);text-underline-offset:3px}strong{font-weight:700}
@@ -74,13 +74,13 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Как получили квартиру">Куплена на вторичке</td><td data-label="Без налога после">5 лет</td><td data-label="Как получена квартира">регистрация права в ЕГРН.</td></tr>
-<tr><td data-label="Как получили квартиру">Куплена по ДДУ в новостройке</td><td data-label="Без налога после">5 лет</td><td data-label="Как получена квартира">полная оплата цены по договору.</td></tr>
-<tr><td data-label="Как получили квартиру">Наследство</td><td data-label="Без налога после">3 года</td><td data-label="Как получена квартира">день смерти наследодателя.</td></tr>
-<tr><td data-label="Как получили квартиру">Подарок от члена семьи или близкого родственника</td><td data-label="Без налога после">3 года</td><td data-label="Как получена квартира">регистрация права.</td></tr>
-<tr><td data-label="Как получили квартиру">Приватизация</td><td data-label="Без налога после">3 года</td><td data-label="Как получена квартира">регистрация права.</td></tr>
-<tr><td data-label="Как получили квартиру">Рента с пожизненным содержанием</td><td data-label="Без налога после">3 года</td><td data-label="Как получена квартира">регистрация права.</td></tr>
-<tr><td data-label="Как получили квартиру">Единственное жильё на момент продажи</td><td data-label="Без налога после">3 года</td><td data-label="Как получена квартира">зависит от способа получения, см. строки выше.</td></tr>
+<tr><td data-label="Как получена квартира">Куплена на вторичке</td><td data-label="Минимальный срок">5 лет</td><td data-label="С какой даты считают">регистрация права в ЕГРН.</td></tr>
+<tr><td data-label="Как получена квартира">Куплена по ДДУ в новостройке</td><td data-label="Минимальный срок">5 лет</td><td data-label="С какой даты считают">полная оплата цены по договору.</td></tr>
+<tr><td data-label="Как получена квартира">Наследство</td><td data-label="Минимальный срок">3 года</td><td data-label="С какой даты считают">день смерти наследодателя.</td></tr>
+<tr><td data-label="Как получена квартира">Подарок от члена семьи или близкого родственника</td><td data-label="Минимальный срок">3 года</td><td data-label="С какой даты считают">регистрация права.</td></tr>
+<tr><td data-label="Как получена квартира">Приватизация</td><td data-label="Минимальный срок">3 года</td><td data-label="С какой даты считают">регистрация права.</td></tr>
+<tr><td data-label="Как получена квартира">Рента с пожизненным содержанием</td><td data-label="Минимальный срок">3 года</td><td data-label="С какой даты считают">регистрация права.</td></tr>
+<tr><td data-label="Как получена квартира">Единственное жильё на момент продажи</td><td data-label="Минимальный срок">3 года</td><td data-label="С какой даты считают">зависит от способа получения, см. строки выше.</td></tr>
 </tbody>
 </table></div>
 <p>Два уточнения, которые я проверяю в первую очередь:</p>
@@ -220,9 +220,9 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Как получили квартиру">Декларация по продаже недвижимости не подана в срок</td><td data-label="Без налога после">с 26.06.2026 по Федеральному закону № 201-ФЗ освобождение от штрафа по статье 119, обязанность подать декларацию остаётся.</td></tr>
-<tr><td data-label="Как получили квартиру">Налог не уплачен из-за занижения базы или неверного расчёта</td><td data-label="Без налога после">возможен штраф по статье 122 Налогового кодекса.</td></tr>
-<tr><td data-label="Как получили квартиру">Правильно исчисленный налог уплачен позже срока</td><td data-label="Без налога после">пени за каждый день просрочки по статье 75 Налогового кодекса.</td></tr>
+<tr><td data-label="Нарушение">Декларация по продаже недвижимости не подана в срок</td><td data-label="Последствие по Налоговому кодексу">с 26.06.2026 по Федеральному закону № 201-ФЗ освобождение от штрафа по статье 119, обязанность подать декларацию остаётся.</td></tr>
+<tr><td data-label="Нарушение">Налог не уплачен из-за занижения базы или неверного расчёта</td><td data-label="Последствие по Налоговому кодексу">возможен штраф по статье 122 Налогового кодекса.</td></tr>
+<tr><td data-label="Нарушение">Правильно исчисленный налог уплачен позже срока</td><td data-label="Последствие по Налоговому кодексу">пени за каждый день просрочки по статье 75 Налогового кодекса.</td></tr>
 </tbody>
 </table></div>
 <p>Если налог к уплате ноль, потому что доход перекрыт расходами на покупку, декларацию подают, когда срок владения не вышел и освобождения нет. Если доход от продажи не больше вычета 1 млн ₽ и у вас нет других оснований подавать декларацию, например других доходов, она может не понадобиться. Это я проверяю по итогам года. Этот момент я проверяю под конкретную сделку.</p>

@@ -23,7 +23,7 @@ h3{font-weight:700;font-size:21px;line-height:1.3;margin:34px 0 10px}
 p,li,figcaption,td,th{text-wrap:pretty}p{margin:0 0 16px}ul,ol{padding-left:22px;margin:0 0 18px}li{margin:6px 0}
 .meta{font:15px/1.4 Inter,sans-serif;color:var(--muted);margin-bottom:22px}
 img{max-width:100%;height:auto;display:block;border-radius:12px}
-.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
+li.chk{list-style:none;position:relative}li.chk::before{content:"";position:absolute;left:-1.45em;top:.42em;width:.85em;height:.85em;border:2px solid var(--brand);border-radius:4px}.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
 .qa{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--brand);border-radius:12px;padding:18px 22px;margin:22px 0}.qa p{margin:0;font-style:italic}
 .rel,.author{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px 22px 14px;margin:40px 0 0}.rel h2,.author h2{font-size:21px;margin:18px 0 10px}.rel a,.author a{color:var(--brand)}
 a{color:var(--brand);text-underline-offset:3px}strong{font-weight:700}
@@ -132,12 +132,12 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Что сравниваем">Госпошлина за регистрацию права</td><td data-label="Свободная продажа">Покупатель, потому что право регистрируется на него.</td></tr>
-<tr><td data-label="Что сравниваем">Выписка из ЕГРН и справки о долгах</td><td data-label="Свободная продажа">Продавец, это его документы.</td></tr>
-<tr><td data-label="Что сравниваем">Нотариальное согласие супруга</td><td data-label="Свободная продажа">Продавец.</td></tr>
-<tr><td data-label="Что сравниваем">Оценка квартиры для ипотеки</td><td data-label="Свободная продажа">Покупатель.</td></tr>
-<tr><td data-label="Что сравниваем">Аккредитив или безопасные расчёты</td><td data-label="Свободная продажа">По договорённости, часто пополам.</td></tr>
-<tr><td data-label="Что сравниваем">Нотариальное удостоверение сделки, если оно нужно</td><td data-label="Свободная продажа">По договорённости.</td></tr>
+<tr><td data-label="Расход">Госпошлина за регистрацию права</td><td data-label="Кто обычно платит">Покупатель, потому что право регистрируется на него.</td></tr>
+<tr><td data-label="Расход">Выписка из ЕГРН и справки о долгах</td><td data-label="Кто обычно платит">Продавец, это его документы.</td></tr>
+<tr><td data-label="Расход">Нотариальное согласие супруга</td><td data-label="Кто обычно платит">Продавец.</td></tr>
+<tr><td data-label="Расход">Оценка квартиры для ипотеки</td><td data-label="Кто обычно платит">Покупатель.</td></tr>
+<tr><td data-label="Расход">Аккредитив или безопасные расчёты</td><td data-label="Кто обычно платит">По договорённости, часто пополам.</td></tr>
+<tr><td data-label="Расход">Нотариальное удостоверение сделки, если оно нужно</td><td data-label="Кто обычно платит">По договорённости.</td></tr>
 </tbody>
 </table></div>
 <p>Нотариальная форма обязательна, например, при продаже доли или квартиры, где собственник ребёнок (статьи 42 и 54 закона № 218-ФЗ). Тарифы и госпошлины я пересчитываю для клиента в день сделки по текущим значениям.</p>
@@ -164,10 +164,10 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Что сравниваем">Документы поданы в Росреестр</td><td data-label="Свободная продажа">7 рабочих дней.</td></tr>
-<tr><td data-label="Что сравниваем">Документы поданы через МФЦ</td><td data-label="Свободная продажа">9 рабочих дней.</td></tr>
-<tr><td data-label="Что сравниваем">Нотариально удостоверенная сделка</td><td data-label="Свободная продажа">3 рабочих дня, через МФЦ 5 рабочих дней.</td></tr>
-<tr><td data-label="Что сравниваем">Нотариальная сделка в электронном виде</td><td data-label="Свободная продажа">1 рабочий день.</td></tr>
+<tr><td data-label="Способ подачи">Документы поданы в Росреестр</td><td data-label="Срок регистрации">7 рабочих дней.</td></tr>
+<tr><td data-label="Способ подачи">Документы поданы через МФЦ</td><td data-label="Срок регистрации">9 рабочих дней.</td></tr>
+<tr><td data-label="Способ подачи">Нотариально удостоверенная сделка</td><td data-label="Срок регистрации">3 рабочих дня, через МФЦ 5 рабочих дней.</td></tr>
+<tr><td data-label="Способ подачи">Нотариальная сделка в электронном виде</td><td data-label="Срок регистрации">1 рабочий день.</td></tr>
 </tbody>
 </table></div>
 <p>Срок считается со дня приёма документов. На практике регистрация часто проходит быстрее, но планировать сделку я советую по сроку из закона.</p>
@@ -192,13 +192,13 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Что сравниваем">Продавец</td><td data-label="Свободная продажа">Паспорт, документ-основание собственности, выписка из ЕГРН.</td></tr>
-<tr><td data-label="Что сравниваем">Продавец</td><td data-label="Свободная продажа">Нотариальное согласие супруга, если квартира общая.</td></tr>
-<tr><td data-label="Что сравниваем">Продавец</td><td data-label="Свободная продажа">Выписка из домовой книги или единый жилищный документ.</td></tr>
-<tr><td data-label="Что сравниваем">Продавец</td><td data-label="Свободная продажа">Справка об отсутствии долгов за ЖКУ и капремонт.</td></tr>
-<tr><td data-label="Что сравниваем">Продавец</td><td data-label="Свободная продажа">Разрешение опеки, если среди собственников ребёнок.</td></tr>
-<tr><td data-label="Что сравниваем">Покупатель</td><td data-label="Свободная продажа">Паспорт, документы по ипотеке, если покупка в кредит.</td></tr>
-<tr><td data-label="Что сравниваем">Обе стороны</td><td data-label="Свободная продажа">Договор купли-продажи, документы по расчётам, акт приёма-передачи.</td></tr>
+<tr><td data-label="Чьи документы">Продавец</td><td data-label="Что нужно">Паспорт, документ-основание собственности, выписка из ЕГРН.</td></tr>
+<tr><td data-label="Чьи документы">Продавец</td><td data-label="Что нужно">Нотариальное согласие супруга, если квартира общая.</td></tr>
+<tr><td data-label="Чьи документы">Продавец</td><td data-label="Что нужно">Выписка из домовой книги или единый жилищный документ.</td></tr>
+<tr><td data-label="Чьи документы">Продавец</td><td data-label="Что нужно">Справка об отсутствии долгов за ЖКУ и капремонт.</td></tr>
+<tr><td data-label="Чьи документы">Продавец</td><td data-label="Что нужно">Разрешение опеки, если среди собственников ребёнок.</td></tr>
+<tr><td data-label="Чьи документы">Покупатель</td><td data-label="Что нужно">Паспорт, документы по ипотеке, если покупка в кредит.</td></tr>
+<tr><td data-label="Чьи документы">Обе стороны</td><td data-label="Что нужно">Договор купли-продажи, документы по расчётам, акт приёма-передачи.</td></tr>
 </tbody>
 </table></div>
 <p>Справки из психоневрологического и наркологического диспансеров я прошу у продавца, если есть малейшие сомнения в его состоянии или он пожилой: это защищает сделку от спора о дееспособности.</p>

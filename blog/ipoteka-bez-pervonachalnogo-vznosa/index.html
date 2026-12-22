@@ -23,7 +23,7 @@ h3{font-weight:700;font-size:21px;line-height:1.3;margin:34px 0 10px}
 p,li,figcaption,td,th{text-wrap:pretty}p{margin:0 0 16px}ul,ol{padding-left:22px;margin:0 0 18px}li{margin:6px 0}
 .meta{font:15px/1.4 Inter,sans-serif;color:var(--muted);margin-bottom:22px}
 img{max-width:100%;height:auto;display:block;border-radius:12px}
-.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
+li.chk{list-style:none;position:relative}li.chk::before{content:"";position:absolute;left:-1.45em;top:.42em;width:.85em;height:.85em;border:2px solid var(--brand);border-radius:4px}.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
 .qa{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--brand);border-radius:12px;padding:18px 22px;margin:22px 0}.qa p{margin:0;font-style:italic}
 .rel,.author{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px 22px 14px;margin:40px 0 0}.rel h2,.author h2{font-size:21px;margin:18px 0 10px}.rel a,.author a{color:var(--brand)}
 a{color:var(--brand);text-underline-offset:3px}strong{font-weight:700}
@@ -163,12 +163,12 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Способ">Стабильный доход, платёж до половины дохода, планируете жить долго</td><td data-label="Что вы на самом деле платите">можно рассматривать</td><td data-label="Кому подходит">платёж посилен, есть время погасить долг</td></tr>
-<tr><td data-label="Способ">Снимаете жильё и аренда сопоставима с платежом</td><td data-label="Что вы на самом деле платите">рассматривать с расчётом</td><td data-label="Кому подходит">сравните аренду с платежом и расходами собственника</td></tr>
-<tr><td data-label="Способ">Доход нестабильный, нет подушки</td><td data-label="Что вы на самом деле платите">не советую</td><td data-label="Кому подходит">просрочка возникнет, если к дате платежа не хватит денег</td></tr>
-<tr><td data-label="Способ">Планируете продать через 1-3 года</td><td data-label="Что вы на самом деле платите">не советую</td><td data-label="Кому подходит">остаток долга близок к цене покупки</td></tr>
-<tr><td data-label="Способ">Есть квартира, которую можно продать</td><td data-label="Что вы на самом деле платите">лучше альтернативная сделка</td><td data-label="Кому подходит">взнос из продажи</td></tr>
-<tr><td data-label="Способ">Есть 10-15% своих денег</td><td data-label="Что вы на самом деле платите">сравните с обычной ипотекой</td><td data-label="Кому подходит">кредит меньше, платёж ниже</td></tr>
+<tr><td data-label="Ситуация">Стабильный доход, платёж до половины дохода, планируете жить долго</td><td data-label="Без взноса">можно рассматривать</td><td data-label="Почему">платёж посилен, есть время погасить долг</td></tr>
+<tr><td data-label="Ситуация">Снимаете жильё и аренда сопоставима с платежом</td><td data-label="Без взноса">рассматривать с расчётом</td><td data-label="Почему">сравните аренду с платежом и расходами собственника</td></tr>
+<tr><td data-label="Ситуация">Доход нестабильный, нет подушки</td><td data-label="Без взноса">не советую</td><td data-label="Почему">просрочка возникнет, если к дате платежа не хватит денег</td></tr>
+<tr><td data-label="Ситуация">Планируете продать через 1-3 года</td><td data-label="Без взноса">не советую</td><td data-label="Почему">остаток долга близок к цене покупки</td></tr>
+<tr><td data-label="Ситуация">Есть квартира, которую можно продать</td><td data-label="Без взноса">лучше альтернативная сделка</td><td data-label="Почему">взнос из продажи</td></tr>
+<tr><td data-label="Ситуация">Есть 10-15% своих денег</td><td data-label="Без взноса">сравните с обычной ипотекой</td><td data-label="Почему">кредит меньше, платёж ниже</td></tr>
 </tbody>
 </table></div>
 <h2>Вопросы, которые я задаю менеджеру застройщика</h2>
@@ -237,8 +237,8 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Способ">Без взноса</td><td data-label="Что вы на самом деле платите">20 млн ₽</td><td data-label="Кому подходит">334 204 ₽</td><td data-label="Ситуация">100,3 млн ₽</td><td data-label="Без взноса">около 668,4 тыс. ₽</td></tr>
-<tr><td data-label="Способ">Взнос 20%</td><td data-label="Что вы на самом деле платите">16 млн ₽</td><td data-label="Кому подходит">267 363 ₽</td><td data-label="Ситуация">80,3 млн ₽</td><td data-label="Без взноса">около 534,7 тыс. ₽</td></tr>
+<tr><td data-label="Вариант">Без взноса</td><td data-label="Сумма кредита">20 млн ₽</td><td data-label="Ежемесячный платёж">334 204 ₽</td><td data-label="Проценты за 30 лет">100,3 млн ₽</td><td data-label="Доход при ПДН 50%">около 668,4 тыс. ₽</td></tr>
+<tr><td data-label="Вариант">Взнос 20%</td><td data-label="Сумма кредита">16 млн ₽</td><td data-label="Ежемесячный платёж">267 363 ₽</td><td data-label="Проценты за 30 лет">80,3 млн ₽</td><td data-label="Доход при ПДН 50%">около 534,7 тыс. ₽</td></tr>
 </tbody>
 </table></div>
 <p>Разница в платеже 66 841 ₽ каждый месяц. Доход в таблице посчитан при условии, что других кредитов нет и банк учитывает весь доход. Это расчёт нагрузки, решение об одобрении банк принимает сам. Ставку вашего банка подставьте сами, формула та же.</p>

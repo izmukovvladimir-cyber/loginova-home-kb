@@ -23,7 +23,7 @@ h3{font-weight:700;font-size:21px;line-height:1.3;margin:34px 0 10px}
 p,li,figcaption,td,th{text-wrap:pretty}p{margin:0 0 16px}ul,ol{padding-left:22px;margin:0 0 18px}li{margin:6px 0}
 .meta{font:15px/1.4 Inter,sans-serif;color:var(--muted);margin-bottom:22px}
 img{max-width:100%;height:auto;display:block;border-radius:12px}
-.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
+li.chk{list-style:none;position:relative}li.chk::before{content:"";position:absolute;left:-1.45em;top:.42em;width:.85em;height:.85em;border:2px solid var(--brand);border-radius:4px}.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
 .qa{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--brand);border-radius:12px;padding:18px 22px;margin:22px 0}.qa p{margin:0;font-style:italic}
 .rel,.author{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px 22px 14px;margin:40px 0 0}.rel h2,.author h2{font-size:21px;margin:18px 0 10px}.rel a,.author a{color:var(--brand)}
 a{color:var(--brand);text-underline-offset:3px}strong{font-weight:700}
@@ -113,11 +113,11 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Изменение">Технический паспорт</td><td data-label="Как выглядит на плане">БТИ</td><td data-label="Можно ли узаконить">Перепланировка, проверка планировки, техническое описание</td><td data-label="Документ">Нет</td></tr>
-<tr><td data-label="Изменение">Технический план</td><td data-label="Как выглядит на плане">Кадастровый инженер</td><td data-label="Можно ли узаконить">Постановка на кадастровый учёт, изменение характеристик в ЕГРН</td><td data-label="Документ">Нет для обычной продажи, нужен при изменении объекта</td></tr>
-<tr><td data-label="Изменение">Поэтажный план</td><td data-label="Как выглядит на плане">БТИ</td><td data-label="Можно ли узаконить">План квартиры в доме, часть техпаспорта</td><td data-label="Документ">Нет, но часто просят банк и покупатель</td></tr>
-<tr><td data-label="Изменение">Экспликация</td><td data-label="Как выглядит на плане">БТИ</td><td data-label="Можно ли узаконить">Таблица площадей помещений, часть техпаспорта</td><td data-label="Документ">Нет, но часто просят вместе с планом</td></tr>
-<tr><td data-label="Изменение">Выписка из ЕГРН</td><td data-label="Как выглядит на плане">Росреестр</td><td data-label="Можно ли узаконить">Права, обременения, характеристики</td><td data-label="Документ">Да, фактически на каждой сделке</td></tr>
+<tr><td data-label="Документ">Технический паспорт</td><td data-label="Кто готовит">БТИ</td><td data-label="Для чего">Перепланировка, проверка планировки, техническое описание</td><td data-label="Обязателен для сделки">Нет</td></tr>
+<tr><td data-label="Документ">Технический план</td><td data-label="Кто готовит">Кадастровый инженер</td><td data-label="Для чего">Постановка на кадастровый учёт, изменение характеристик в ЕГРН</td><td data-label="Обязателен для сделки">Нет для обычной продажи, нужен при изменении объекта</td></tr>
+<tr><td data-label="Документ">Поэтажный план</td><td data-label="Кто готовит">БТИ</td><td data-label="Для чего">План квартиры в доме, часть техпаспорта</td><td data-label="Обязателен для сделки">Нет, но часто просят банк и покупатель</td></tr>
+<tr><td data-label="Документ">Экспликация</td><td data-label="Кто готовит">БТИ</td><td data-label="Для чего">Таблица площадей помещений, часть техпаспорта</td><td data-label="Обязателен для сделки">Нет, но часто просят вместе с планом</td></tr>
+<tr><td data-label="Документ">Выписка из ЕГРН</td><td data-label="Кто готовит">Росреестр</td><td data-label="Для чего">Права, обременения, характеристики</td><td data-label="Обязателен для сделки">Да, фактически на каждой сделке</td></tr>
 </tbody>
 </table></div>
 <p>Поэтажный план и экспликацию часто заказывают без полного техпаспорта, это быстрее и проще. Подробно о них в статье <a href="/blog/poetazhnyj-plan-i-eksplikaciya/">поэтажный план и экспликация</a>. Про ЕГРН в статье <a href="/blog/vypiska-iz-egrn/">выписка из ЕГРН</a>.</p>
@@ -257,13 +257,13 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 <p>Когда я покупаю для клиента, я прошу у продавца план и сверяю его на показе. Если продавец не может показать никакой план, это вопрос, который нужно закрыть до аванса.</p>
 <h2>Мой чек-лист по техпаспорту</h2>
 <ul>
-<li>[ ] Знаю, где лежит техпаспорт или поэтажный план на квартиру</li>
-<li>[ ] Сверила план с реальной планировкой</li>
-<li>[ ] Проверила, совпадает ли площадь с выпиской из ЕГРН</li>
-<li>[ ] Узнала, были ли перепланировки и узаконены ли они</li>
-<li>[ ] Заказала новый поэтажный план и экспликацию, если документ старый</li>
-<li>[ ] Перед перепланировкой получила актуальный техпаспорт</li>
-<li>[ ] Сохранила документы для будущей продажи</li>
+<li class="chk">Знаю, где лежит техпаспорт или поэтажный план на квартиру</li>
+<li class="chk">Сверила план с реальной планировкой</li>
+<li class="chk">Проверила, совпадает ли площадь с выпиской из ЕГРН</li>
+<li class="chk">Узнала, были ли перепланировки и узаконены ли они</li>
+<li class="chk">Заказала новый поэтажный план и экспликацию, если документ старый</li>
+<li class="chk">Перед перепланировкой получила актуальный техпаспорт</li>
+<li class="chk">Сохранила документы для будущей продажи</li>
 </ul>
 <section class="cta"><h2>Разбор вашей ситуации с квартирой</h2>
 <p>Я, Натали Логинова, посмотрю ваш техпаспорт или поэтажный план и скажу, есть ли расхождения, которые помешают продаже или ипотеке. Посчитаю, как они влияют на цену. Если вы продаёте квартиру, подготовлю документы и проведу сделку. Если покупаете, подберу варианты и проверю планировку до аванса.</p>

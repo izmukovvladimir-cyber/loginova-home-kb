@@ -23,7 +23,7 @@ h3{font-weight:700;font-size:21px;line-height:1.3;margin:34px 0 10px}
 p,li,figcaption,td,th{text-wrap:pretty}p{margin:0 0 16px}ul,ol{padding-left:22px;margin:0 0 18px}li{margin:6px 0}
 .meta{font:15px/1.4 Inter,sans-serif;color:var(--muted);margin-bottom:22px}
 img{max-width:100%;height:auto;display:block;border-radius:12px}
-.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
+li.chk{list-style:none;position:relative}li.chk::before{content:"";position:absolute;left:-1.45em;top:.42em;width:.85em;height:.85em;border:2px solid var(--brand);border-radius:4px}.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
 .qa{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--brand);border-radius:12px;padding:18px 22px;margin:22px 0}.qa p{margin:0;font-style:italic}
 .rel,.author{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px 22px 14px;margin:40px 0 0}.rel h2,.author h2{font-size:21px;margin:18px 0 10px}.rel a,.author a{color:var(--brand)}
 a{color:var(--brand);text-underline-offset:3px}strong{font-weight:700}
@@ -83,11 +83,11 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="">1-599</td><td data-label="Кредитная история">Низкий: стоит открыть отчёт и искать причину</td></tr>
-<tr><td data-label="">600-699</td><td data-label="Кредитная история">Ниже среднего: по моему опыту у банков возникают вопросы</td></tr>
-<tr><td data-label="">700-799</td><td data-label="Кредитная история">Средний и хороший уровень</td></tr>
-<tr><td data-label="">800-899</td><td data-label="Кредитная история">Хороший рейтинг</td></tr>
-<tr><td data-label="">900-999</td><td data-label="Кредитная история">Отличный рейтинг</td></tr>
+<tr><td data-label="Баллы">1-599</td><td data-label="Как это обычно выглядит для банка">Низкий: стоит открыть отчёт и искать причину</td></tr>
+<tr><td data-label="Баллы">600-699</td><td data-label="Как это обычно выглядит для банка">Ниже среднего: по моему опыту у банков возникают вопросы</td></tr>
+<tr><td data-label="Баллы">700-799</td><td data-label="Как это обычно выглядит для банка">Средний и хороший уровень</td></tr>
+<tr><td data-label="Баллы">800-899</td><td data-label="Как это обычно выглядит для банка">Хороший рейтинг</td></tr>
+<tr><td data-label="Баллы">900-999</td><td data-label="Как это обычно выглядит для банка">Отличный рейтинг</td></tr>
 </tbody>
 </table></div>
 <p>Это мой ориентир. Правило у каждого банка своё: он строит свою скоринговую модель, и рейтинг бюро для него одна из десятков переменных. Цветовые зоны в личном кабинете у бюро тоже разные, поэтому сравнивайте балл с расшифровкой именно того бюро, где его смотрите.</p>
@@ -154,8 +154,8 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="">20%</td><td data-label="Кредитная история">около 201 тыс ₽</td><td data-label="Кредитный рейтинг">около 48,4 млн ₽</td></tr>
-<tr><td data-label="">21%</td><td data-label="Кредитная история">около 211 тыс ₽</td><td data-label="Кредитный рейтинг">около 51,3 млн ₽</td></tr>
+<tr><td data-label="Ставка">20%</td><td data-label="Платёж в месяц">около 201 тыс ₽</td><td data-label="Переплата за 25 лет">около 48,4 млн ₽</td></tr>
+<tr><td data-label="Ставка">21%</td><td data-label="Платёж в месяц">около 211 тыс ₽</td><td data-label="Переплата за 25 лет">около 51,3 млн ₽</td></tr>
 </tbody>
 </table></div>
 <p>Разница в один процентный пункт стоит около 10 тыс ₽ в месяц и около 3 млн ₽ за весь срок. Цифры условные, ставки в банках меняются каждый месяц, но порядок разницы такой.</p>

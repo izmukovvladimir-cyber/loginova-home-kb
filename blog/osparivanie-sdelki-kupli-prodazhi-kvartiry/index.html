@@ -23,7 +23,7 @@ h3{font-weight:700;font-size:21px;line-height:1.3;margin:34px 0 10px}
 p,li,figcaption,td,th{text-wrap:pretty}p{margin:0 0 16px}ul,ol{padding-left:22px;margin:0 0 18px}li{margin:6px 0}
 .meta{font:15px/1.4 Inter,sans-serif;color:var(--muted);margin-bottom:22px}
 img{max-width:100%;height:auto;display:block;border-radius:12px}
-.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
+li.chk{list-style:none;position:relative}li.chk::before{content:"";position:absolute;left:-1.45em;top:.42em;width:.85em;height:.85em;border:2px solid var(--brand);border-radius:4px}.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
 .qa{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--brand);border-radius:12px;padding:18px 22px;margin:22px 0}.qa p{margin:0;font-style:italic}
 .rel,.author{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px 22px 14px;margin:40px 0 0}.rel h2,.author h2{font-size:21px;margin:18px 0 10px}.rel a,.author a{color:var(--brand)}
 a{color:var(--brand);text-underline-offset:3px}strong{font-weight:700}
@@ -105,12 +105,12 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="">Без согласия супруга</td><td data-label="Оспоримая сделка">1 год</td><td data-label="Ничтожная сделка">Когда супруг узнал или должен был узнать</td></tr>
-<tr><td data-label="">Обман, заблуждение, продавец не понимал своих действий</td><td data-label="Оспоримая сделка">1 год</td><td data-label="Ничтожная сделка">Когда истец узнал об обстоятельствах</td></tr>
-<tr><td data-label="">Насилие, угроза</td><td data-label="Оспоримая сделка">1 год</td><td data-label="Ничтожная сделка">Когда насилие или угроза прекратились</td></tr>
-<tr><td data-label="">Мнимая, притворная, ничтожная сделка</td><td data-label="Оспоримая сделка">3 года (до 10 лет для третьих лиц)</td><td data-label="Ничтожная сделка">С начала исполнения или когда узнал</td></tr>
-<tr><td data-label="">Преимущественное право в долевой собственности</td><td data-label="Оспоримая сделка">3 месяца</td><td data-label="Ничтожная сделка">Когда сособственник узнал или должен был узнать</td></tr>
-<tr><td data-label="">Банкротство продавца</td><td data-label="Оспоримая сделка">Сделки за 3 года до банкротства</td><td data-label="Ничтожная сделка">Срок для управляющего отдельный, с момента, когда он узнал</td></tr>
+<tr><td data-label="Основание">Без согласия супруга</td><td data-label="Срок">1 год</td><td data-label="С какого момента">Когда супруг узнал или должен был узнать</td></tr>
+<tr><td data-label="Основание">Обман, заблуждение, продавец не понимал своих действий</td><td data-label="Срок">1 год</td><td data-label="С какого момента">Когда истец узнал об обстоятельствах</td></tr>
+<tr><td data-label="Основание">Насилие, угроза</td><td data-label="Срок">1 год</td><td data-label="С какого момента">Когда насилие или угроза прекратились</td></tr>
+<tr><td data-label="Основание">Мнимая, притворная, ничтожная сделка</td><td data-label="Срок">3 года (до 10 лет для третьих лиц)</td><td data-label="С какого момента">С начала исполнения или когда узнал</td></tr>
+<tr><td data-label="Основание">Преимущественное право в долевой собственности</td><td data-label="Срок">3 месяца</td><td data-label="С какого момента">Когда сособственник узнал или должен был узнать</td></tr>
+<tr><td data-label="Основание">Банкротство продавца</td><td data-label="Срок">Сделки за 3 года до банкротства</td><td data-label="С какого момента">Срок для управляющего отдельный, с момента, когда он узнал</td></tr>
 </tbody>
 </table></div>
 <h2>Могут ли наследники оспорить договор купли-продажи квартиры</h2>
@@ -166,9 +166,9 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="">Ребёнок в числе собственников</td><td data-label="Оспоримая сделка">Выписка из ЕГРН</td><td data-label="Ничтожная сделка">Разрешение опеки на продажу</td></tr>
-<tr><td data-label="">Маткапитал при покупке</td><td data-label="Оспоримая сделка">Договор основания, справка Социального фонда об использовании маткапитала</td><td data-label="Ничтожная сделка">Документы о выделении долей детям</td></tr>
-<tr><td data-label="">Дети зарегистрированы</td><td data-label="Оспоримая сделка">Выписка из домовой книги (в Москве единый жилищный документ), её получает собственник</td><td data-label="Ничтожная сделка">Подтверждение новой регистрации детей</td></tr>
+<tr><td data-label="Ситуация">Ребёнок в числе собственников</td><td data-label="Что проверить">Выписка из ЕГРН</td><td data-label="Что попросить у продавца">Разрешение опеки на продажу</td></tr>
+<tr><td data-label="Ситуация">Маткапитал при покупке</td><td data-label="Что проверить">Договор основания, справка Социального фонда об использовании маткапитала</td><td data-label="Что попросить у продавца">Документы о выделении долей детям</td></tr>
+<tr><td data-label="Ситуация">Дети зарегистрированы</td><td data-label="Что проверить">Выписка из домовой книги (в Москве единый жилищный документ), её получает собственник</td><td data-label="Что попросить у продавца">Подтверждение новой регистрации детей</td></tr>
 </tbody>
 </table></div>
 <p>Подробно о детских долях и маткапитале я рассказываю в гиде <a href="https://loginova-home.ru/guide-dolya-rebenka/">доля ребёнка в квартире</a>.</p>

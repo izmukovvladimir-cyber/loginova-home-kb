@@ -23,7 +23,7 @@ h3{font-weight:700;font-size:21px;line-height:1.3;margin:34px 0 10px}
 p,li,figcaption,td,th{text-wrap:pretty}p{margin:0 0 16px}ul,ol{padding-left:22px;margin:0 0 18px}li{margin:6px 0}
 .meta{font:15px/1.4 Inter,sans-serif;color:var(--muted);margin-bottom:22px}
 img{max-width:100%;height:auto;display:block;border-radius:12px}
-.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
+li.chk{list-style:none;position:relative}li.chk::before{content:"";position:absolute;left:-1.45em;top:.42em;width:.85em;height:.85em;border:2px solid var(--brand);border-radius:4px}.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
 .qa{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--brand);border-radius:12px;padding:18px 22px;margin:22px 0}.qa p{margin:0;font-style:italic}
 .rel,.author{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px 22px 14px;margin:40px 0 0}.rel h2,.author h2{font-size:21px;margin:18px 0 10px}.rel a,.author a{color:var(--brand)}
 a{color:var(--brand);text-underline-offset:3px}strong{font-weight:700}
@@ -115,11 +115,11 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Тип жилья">Вид объекта</td><td data-label="Стены с соседями">Выписка из ЕГРН</td><td data-label="Земля">Жилой дом или квартира, назначение жилое</td></tr>
-<tr><td data-label="Тип жилья">Земля под секцией</td><td data-label="Стены с соседями">Выписка из ЕГРН на участок</td><td data-label="Земля">Отдельный участок у продавца или доля в общей земле, понятная вам</td></tr>
-<tr><td data-label="Тип жилья">Категория и вид использования земли</td><td data-label="Стены с соседями">Выписка из ЕГРН на участок</td><td data-label="Земля">Земли населённых пунктов, вид использования допускает блокированную или жилую застройку</td></tr>
-<tr><td data-label="Тип жилья">Собственник участка</td><td data-label="Стены с соседями">Выписка из ЕГРН</td><td data-label="Земля">Продавец или собственники квартир дома</td></tr>
-<tr><td data-label="Тип жилья">Обременения</td><td data-label="Стены с соседями">Выписка из ЕГРН</td><td data-label="Земля">Нет арестов и залогов, кроме ипотеки, которая закрывается в сделке</td></tr>
+<tr><td data-label="Что проверяем">Вид объекта</td><td data-label="Где смотреть">Выписка из ЕГРН</td><td data-label="Хороший ответ">Жилой дом или квартира, назначение жилое</td></tr>
+<tr><td data-label="Что проверяем">Земля под секцией</td><td data-label="Где смотреть">Выписка из ЕГРН на участок</td><td data-label="Хороший ответ">Отдельный участок у продавца или доля в общей земле, понятная вам</td></tr>
+<tr><td data-label="Что проверяем">Категория и вид использования земли</td><td data-label="Где смотреть">Выписка из ЕГРН на участок</td><td data-label="Хороший ответ">Земли населённых пунктов, вид использования допускает блокированную или жилую застройку</td></tr>
+<tr><td data-label="Что проверяем">Собственник участка</td><td data-label="Где смотреть">Выписка из ЕГРН</td><td data-label="Хороший ответ">Продавец или собственники квартир дома</td></tr>
+<tr><td data-label="Что проверяем">Обременения</td><td data-label="Где смотреть">Выписка из ЕГРН</td><td data-label="Хороший ответ">Нет арестов и залогов, кроме ипотеки, которая закрывается в сделке</td></tr>
 </tbody>
 </table></div>
 <h2>Земля под таунхаусом: на что смотреть</h2>
@@ -249,14 +249,14 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </ul>
 <h2>Мой чек-лист перед покупкой таунхауса</h2>
 <ul>
-<li>[ ] Проверила по выписке вид объекта и назначение «жилое»</li>
-<li>[ ] Проверила участок: категорию, вид использования, собственника</li>
-<li>[ ] Узнала, кто управляет посёлком и сколько стоит обслуживание</li>
-<li>[ ] Послушала слышимость через стены вечером</li>
-<li>[ ] Проверила коммуникации и договоры с поставщиками</li>
-<li>[ ] Проехала до посёлка в час пик</li>
-<li>[ ] Посчитала годовые расходы на владение</li>
-<li>[ ] Уточнила у банка, даст ли он ипотеку на этот объект</li>
+<li class="chk">Проверила по выписке вид объекта и назначение «жилое»</li>
+<li class="chk">Проверила участок: категорию, вид использования, собственника</li>
+<li class="chk">Узнала, кто управляет посёлком и сколько стоит обслуживание</li>
+<li class="chk">Послушала слышимость через стены вечером</li>
+<li class="chk">Проверила коммуникации и договоры с поставщиками</li>
+<li class="chk">Проехала до посёлка в час пик</li>
+<li class="chk">Посчитала годовые расходы на владение</li>
+<li class="chk">Уточнила у банка, даст ли он ипотеку на этот объект</li>
 </ul>
 <section class="cta"><h2>Разбор вашей ситуации: таунхаус или квартира</h2>
 <p>Я, Натали Логинова, помогу понять, подходит ли вашей семье таунхаус или разумнее квартира бизнес-класса в городе. Посчитаю бюджет владения, проверю документы на секцию и участок, подскажу, даст ли банк ипотеку на конкретный объект. Подбираю варианты под ваши маршруты и бюджет.</p>

@@ -23,7 +23,7 @@ h3{font-weight:700;font-size:21px;line-height:1.3;margin:34px 0 10px}
 p,li,figcaption,td,th{text-wrap:pretty}p{margin:0 0 16px}ul,ol{padding-left:22px;margin:0 0 18px}li{margin:6px 0}
 .meta{font:15px/1.4 Inter,sans-serif;color:var(--muted);margin-bottom:22px}
 img{max-width:100%;height:auto;display:block;border-radius:12px}
-.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
+li.chk{list-style:none;position:relative}li.chk::before{content:"";position:absolute;left:-1.45em;top:.42em;width:.85em;height:.85em;border:2px solid var(--brand);border-radius:4px}.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
 .qa{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--brand);border-radius:12px;padding:18px 22px;margin:22px 0}.qa p{margin:0;font-style:italic}
 .rel,.author{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px 22px 14px;margin:40px 0 0}.rel h2,.author h2{font-size:21px;margin:18px 0 10px}.rel a,.author a{color:var(--brand)}
 a{color:var(--brand);text-underline-offset:3px}strong{font-weight:700}
@@ -85,9 +85,9 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Кто подарил">Член семьи или близкий родственник</td><td data-label="Налог для одаряемого">0, декларацию не подают</td></tr>
-<tr><td data-label="Кто подарил">Налоговый резидент, не родственник</td><td data-label="Налог для одаряемого">13% с дохода до 2,4 млн ₽ за год, 15% с превышения</td></tr>
-<tr><td data-label="Кто подарил">Нерезидент</td><td data-label="Налог для одаряемого">30%</td></tr>
+<tr><td data-label="Кто получил квартиру">Член семьи или близкий родственник</td><td data-label="Ставка НДФЛ">0, декларацию не подают</td></tr>
+<tr><td data-label="Кто получил квартиру">Налоговый резидент, не родственник</td><td data-label="Ставка НДФЛ">13% с дохода до 2,4 млн ₽ за год, 15% с превышения</td></tr>
+<tr><td data-label="Кто получил квартиру">Нерезидент</td><td data-label="Ставка НДФЛ">30%</td></tr>
 </tbody>
 </table></div>
 <p>Порог 2,4 млн рублей считается по сумме доходов этой отдельной группы за год: подаренное имущество, продажа имущества. Зарплата в эту группу не входит.</p>
@@ -179,12 +179,12 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Кто подарил">Когда переходит право</td><td data-label="Налог для одаряемого">При регистрации</td><td data-label="Нужна ли декларация">После смерти и принятия наследства</td><td data-label="Кто получил квартиру">При регистрации</td></tr>
-<tr><td data-label="Кто подарил">Налог для близких</td><td data-label="Налог для одаряемого">Нет</td><td data-label="Нужна ли декларация">Нет</td><td data-label="Кто получил квартиру">Возможен у продавца, если срок владения не прошёл</td></tr>
-<tr><td data-label="Кто подарил">Налог для дальних</td><td data-label="Налог для одаряемого">13% и 15%</td><td data-label="Нужна ли декларация">Нет</td><td data-label="Кто получил квартиру">Возможен у продавца</td></tr>
-<tr><td data-label="Кто подарил">Вычет у получателя</td><td data-label="Налог для одаряемого">Нет</td><td data-label="Нужна ли декларация">Нет</td><td data-label="Кто получил квартиру">Да</td></tr>
-<tr><td data-label="Кто подарил">Срок владения для продажи без налога</td><td data-label="Налог для одаряемого">3 года для близких, 5 для остальных</td><td data-label="Нужна ли декларация">3 года со дня открытия наследства</td><td data-label="Кто получил квартиру">Обычно 5 лет</td></tr>
-<tr><td data-label="Кто подарил">Можно ли передумать</td><td data-label="Налог для одаряемого">Сложно</td><td data-label="Нужна ли декларация">Да, в любой момент</td><td data-label="Кто получил квартиру">По соглашению сторон или по суду</td></tr>
+<tr><td data-label="">Когда переходит право</td><td data-label="Дарение">При регистрации</td><td data-label="Завещание">После смерти и принятия наследства</td><td data-label="Купля-продажа">При регистрации</td></tr>
+<tr><td data-label="">Налог для близких</td><td data-label="Дарение">Нет</td><td data-label="Завещание">Нет</td><td data-label="Купля-продажа">Возможен у продавца, если срок владения не прошёл</td></tr>
+<tr><td data-label="">Налог для дальних</td><td data-label="Дарение">13% и 15%</td><td data-label="Завещание">Нет</td><td data-label="Купля-продажа">Возможен у продавца</td></tr>
+<tr><td data-label="">Вычет у получателя</td><td data-label="Дарение">Нет</td><td data-label="Завещание">Нет</td><td data-label="Купля-продажа">Да</td></tr>
+<tr><td data-label="">Срок владения для продажи без налога</td><td data-label="Дарение">3 года для близких, 5 для остальных</td><td data-label="Завещание">3 года со дня открытия наследства</td><td data-label="Купля-продажа">Обычно 5 лет</td></tr>
+<tr><td data-label="">Можно ли передумать</td><td data-label="Дарение">Сложно</td><td data-label="Завещание">Да, в любой момент</td><td data-label="Купля-продажа">По соглашению сторон или по суду</td></tr>
 </tbody>
 </table></div>
 <p>Как я выбираю схему с клиентами:</p>

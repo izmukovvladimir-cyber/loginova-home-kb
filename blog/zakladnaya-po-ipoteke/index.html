@@ -23,7 +23,7 @@ h3{font-weight:700;font-size:21px;line-height:1.3;margin:34px 0 10px}
 p,li,figcaption,td,th{text-wrap:pretty}p{margin:0 0 16px}ul,ol{padding-left:22px;margin:0 0 18px}li{margin:6px 0}
 .meta{font:15px/1.4 Inter,sans-serif;color:var(--muted);margin-bottom:22px}
 img{max-width:100%;height:auto;display:block;border-radius:12px}
-.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
+li.chk{list-style:none;position:relative}li.chk::before{content:"";position:absolute;left:-1.45em;top:.42em;width:.85em;height:.85em;border:2px solid var(--brand);border-radius:4px}.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
 .qa{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--brand);border-radius:12px;padding:18px 22px;margin:22px 0}.qa p{margin:0;font-style:italic}
 .rel,.author{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px 22px 14px;margin:40px 0 0}.rel h2,.author h2{font-size:21px;margin:18px 0 10px}.rel a,.author a{color:var(--brand)}
 a{color:var(--brand);text-underline-offset:3px}strong{font-weight:700}
@@ -122,11 +122,11 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="">Как выглядит</td><td data-label="Кредитный договор">Документ на бумаге с подписями</td><td data-label="Договор ипотеки">Электронный документ с усиленными электронными подписями</td></tr>
-<tr><td data-label="">Где хранится</td><td data-label="Кредитный договор">В банке, иногда в депозитарии</td><td data-label="Договор ипотеки">Только в депозитарии</td></tr>
-<tr><td data-label="">Как передают</td><td data-label="Кредитный договор">Передаточная надпись и передача бумаги</td><td data-label="Договор ипотеки">Запись по счёту депо</td></tr>
-<tr><td data-label="">Риск потери</td><td data-label="Кредитный договор">Есть, тогда нужен дубликат</td><td data-label="Договор ипотеки">Нет, учёт ведёт депозитарий</td></tr>
-<tr><td data-label="">Что получаете после погашения</td><td data-label="Кредитный договор">Бумагу с отметкой об исполнении</td><td data-label="Договор ипотеки">Ничего на руки, запись погашают по заявлению владельца закладной</td></tr>
+<tr><td data-label="">Как выглядит</td><td data-label="Бумажная">Документ на бумаге с подписями</td><td data-label="Электронная">Электронный документ с усиленными электронными подписями</td></tr>
+<tr><td data-label="">Где хранится</td><td data-label="Бумажная">В банке, иногда в депозитарии</td><td data-label="Электронная">Только в депозитарии</td></tr>
+<tr><td data-label="">Как передают</td><td data-label="Бумажная">Передаточная надпись и передача бумаги</td><td data-label="Электронная">Запись по счёту депо</td></tr>
+<tr><td data-label="">Риск потери</td><td data-label="Бумажная">Есть, тогда нужен дубликат</td><td data-label="Электронная">Нет, учёт ведёт депозитарий</td></tr>
+<tr><td data-label="">Что получаете после погашения</td><td data-label="Бумажная">Бумагу с отметкой об исполнении</td><td data-label="Электронная">Ничего на руки, запись погашают по заявлению владельца закладной</td></tr>
 </tbody>
 </table></div>
 <p>Для заёмщика электронная закладная удобнее: её нельзя потерять, а после погашения ипотеки не нужно ничего забирать из банка.</p>
@@ -172,10 +172,10 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="">1-й</td><td data-label="Кредитный договор">Банк А выдал ипотеку, оформил электронную закладную</td><td data-label="Договор ипотеки">Ничего, платежи в банк А</td></tr>
-<tr><td data-label="">3-й</td><td data-label="Кредитный договор">Банк А продал закладную ипотечному агенту, обслуживание оставил за собой</td><td data-label="Договор ипотеки">Ничего, платежи по-прежнему в банк А</td></tr>
-<tr><td data-label="">7-й</td><td data-label="Кредитный договор">Закладная перешла к банку Б вместе с обслуживанием</td><td data-label="Договор ипотеки">Пришло уведомление, новые реквизиты</td></tr>
-<tr><td data-label="">12-й</td><td data-label="Кредитный договор">Заёмщик досрочно погасил ипотеку в банке Б</td><td data-label="Договор ипотеки">Банк Б подал заявление в Росреестр, запись об ипотеке погашена</td></tr>
+<tr><td data-label="Год">1-й</td><td data-label="Что произошло">Банк А выдал ипотеку, оформил электронную закладную</td><td data-label="Что изменилось для заёмщика">Ничего, платежи в банк А</td></tr>
+<tr><td data-label="Год">3-й</td><td data-label="Что произошло">Банк А продал закладную ипотечному агенту, обслуживание оставил за собой</td><td data-label="Что изменилось для заёмщика">Ничего, платежи по-прежнему в банк А</td></tr>
+<tr><td data-label="Год">7-й</td><td data-label="Что произошло">Закладная перешла к банку Б вместе с обслуживанием</td><td data-label="Что изменилось для заёмщика">Пришло уведомление, новые реквизиты</td></tr>
+<tr><td data-label="Год">12-й</td><td data-label="Что произошло">Заёмщик досрочно погасил ипотеку в банке Б</td><td data-label="Что изменилось для заёмщика">Банк Б подал заявление в Росреестр, запись об ипотеке погашена</td></tr>
 </tbody>
 </table></div>
 <p>Ставка, график и сумма за все эти годы не менялись.</p>
@@ -257,14 +257,14 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 <p>Когда клиент продаёт квартиру в ипотеке, проверяю, где сейчас закладная и кто её владелец. От этого зависит, кто подаёт заявление о погашении записи об ипотеке и какие документы понадобятся.</p>
 <h2>Мой чек-лист по закладной</h2>
 <ul>
-<li>[ ] Проверила, есть ли закладная в кредитном договоре</li>
-<li>[ ] Знаю, бумажная она или электронная</li>
-<li>[ ] Сверила данные закладной с паспортом и документами на квартиру</li>
-<li>[ ] Сохранила уведомление, если закладную передали другому владельцу</li>
-<li>[ ] Платежи вношу только по проверенным реквизитам</li>
-<li>[ ] После погашения получила справку о закрытии кредита</li>
-<li>[ ] Забрала бумажную закладную с отметкой об исполнении</li>
-<li>[ ] Проверила по выписке из ЕГРН, что обременение снято</li>
+<li class="chk">Проверила, есть ли закладная в кредитном договоре</li>
+<li class="chk">Знаю, бумажная она или электронная</li>
+<li class="chk">Сверила данные закладной с паспортом и документами на квартиру</li>
+<li class="chk">Сохранила уведомление, если закладную передали другому владельцу</li>
+<li class="chk">Платежи вношу только по проверенным реквизитам</li>
+<li class="chk">После погашения получила справку о закрытии кредита</li>
+<li class="chk">Забрала бумажную закладную с отметкой об исполнении</li>
+<li class="chk">Проверила по выписке из ЕГРН, что обременение снято</li>
 </ul>
 <section class="cta"><h2>Разбор вашей ситуации с ипотекой</h2>
 <p>Я, Натали Логинова, посмотрю ваш кредитный договор и закладную, подскажу, что делать при продаже закладной, рефинансировании или продаже квартиры в ипотеке. Посчитаю, выгодно ли сейчас менять банк. Если вы продаёте или покупаете квартиру, подберу варианты и проведу сделку с погашением ипотеки.</p>

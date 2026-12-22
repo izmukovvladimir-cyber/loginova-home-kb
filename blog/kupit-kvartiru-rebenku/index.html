@@ -23,7 +23,7 @@ h3{font-weight:700;font-size:21px;line-height:1.3;margin:34px 0 10px}
 p,li,figcaption,td,th{text-wrap:pretty}p{margin:0 0 16px}ul,ol{padding-left:22px;margin:0 0 18px}li{margin:6px 0}
 .meta{font:15px/1.4 Inter,sans-serif;color:var(--muted);margin-bottom:22px}
 img{max-width:100%;height:auto;display:block;border-radius:12px}
-.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
+li.chk{list-style:none;position:relative}li.chk::before{content:"";position:absolute;left:-1.45em;top:.42em;width:.85em;height:.85em;border:2px solid var(--brand);border-radius:4px}.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
 .qa{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--brand);border-radius:12px;padding:18px 22px;margin:22px 0}.qa p{margin:0;font-style:italic}
 .rel,.author{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px 22px 14px;margin:40px 0 0}.rel h2,.author h2{font-size:21px;margin:18px 0 10px}.rel a,.author a{color:var(--brand)}
 a{color:var(--brand);text-underline-offset:3px}strong{font-weight:700}
@@ -78,9 +78,9 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Способ">Основной за покупку</td></tr>
-<tr><td data-label="Способ">По процентам за первый год при этом графике</td></tr>
-<tr><td data-label="Способ">По процентам за весь срок, максимум</td></tr>
+<tr><td data-label="Вычет">Основной за покупку</td><td data-label="База">2 млн ₽</td><td data-label="Возврат НДФЛ 13%">260 тыс. ₽</td></tr>
+<tr><td data-label="Вычет">По процентам за первый год при этом графике</td><td data-label="База">около 596 тыс. ₽</td><td data-label="Возврат НДФЛ 13%">около 77 тыс. ₽</td></tr>
+<tr><td data-label="Вычет">По процентам за весь срок, максимум</td><td data-label="База">3 млн ₽</td><td data-label="Возврат НДФЛ 13%">390 тыс. ₽</td></tr>
 </tbody>
 </table></div>
 <p>Для вычета по процентам берут фактически уплаченные проценты по графику, они уменьшаются вместе с остатком долга. В этом примере собственных расходов хватает, и вся база основного вычета 2 млн ₽ используется на одной квартире. Если покупка дешевле, остаток базы можно перенести на другую квартиру, при условии что право на вычет возникло по правилам с 1 января 2014 года. Сумму, которую не успели вернуть за год, заявляют в следующие годы. Вычет по процентам предоставляется только по одному объекту, поэтому выбирать квартиру для него стоит обдуманно.</p>
@@ -143,9 +143,9 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Способ">до 14 лет</td><td data-label="Кто собственник">родители от имени ребёнка</td><td data-label="Когда подходит">статья 28 ГК РФ</td></tr>
-<tr><td data-label="Способ">от 14 до 18 лет</td><td data-label="Кто собственник">сам ребёнок с письменного согласия родителей</td><td data-label="Когда подходит">статья 26 ГК РФ</td></tr>
-<tr><td data-label="Способ">с 18 лет</td><td data-label="Кто собственник">ребёнок сам</td><td data-label="Когда подходит">статья 21 ГК РФ</td></tr>
+<tr><td data-label="Возраст ребёнка">до 14 лет</td><td data-label="Кто подписывает договор">родители от имени ребёнка</td><td data-label="Основание">статья 28 ГК РФ</td></tr>
+<tr><td data-label="Возраст ребёнка">от 14 до 18 лет</td><td data-label="Кто подписывает договор">сам ребёнок с письменного согласия родителей</td><td data-label="Основание">статья 26 ГК РФ</td></tr>
+<tr><td data-label="Возраст ребёнка">с 18 лет</td><td data-label="Кто подписывает договор">ребёнок сам</td><td data-label="Основание">статья 21 ГК РФ</td></tr>
 </tbody>
 </table></div>
 <p>Что важно знать заранее:</p>
@@ -192,12 +192,12 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Способ">Ипотека</td><td data-label="Кто собственник">на родителя, без созаёмщика</td><td data-label="Когда подходит">ребёнок заёмщик и родитель созаёмщик, или ребёнок залогодатель по кредиту родителя</td></tr>
-<tr><td data-label="Способ">Вычет за покупку</td><td data-label="Кто собственник">у родителя, до 260 тыс. ₽</td><td data-label="Когда подходит">у ребёнка, когда появится доход с НДФЛ</td></tr>
-<tr><td data-label="Способ">Вычет по процентам</td><td data-label="Кто собственник">у родителя</td><td data-label="Когда подходит">у ребёнка, если он сам платит</td></tr>
-<tr><td data-label="Способ">Защита при разводе ребёнка</td><td data-label="Кто собственник">подаренная квартира по общему правилу не делится</td><td data-label="Когда подходит">зависит от брака на дату покупки, от того, кому подарены деньги, и от документов о платежах</td></tr>
-<tr><td data-label="Способ">Опека</td><td data-label="Кто собственник">не нужна</td><td data-label="Когда подходит">не нужна, ребёнку 18</td></tr>
-<tr><td data-label="Способ">Продажа без налога</td><td data-label="Кто собственник">через три года после дарения</td><td data-label="Когда подходит">через пять лет после покупки, через три года, если это единственное жильё</td></tr>
+<tr><td data-label="Показатель">Ипотека</td><td data-label="На родителя, потом дарение">на родителя, без созаёмщика</td><td data-label="Сразу на ребёнка после 18">ребёнок заёмщик и родитель созаёмщик, или ребёнок залогодатель по кредиту родителя</td></tr>
+<tr><td data-label="Показатель">Вычет за покупку</td><td data-label="На родителя, потом дарение">у родителя, до 260 тыс. ₽</td><td data-label="Сразу на ребёнка после 18">у ребёнка, когда появится доход с НДФЛ</td></tr>
+<tr><td data-label="Показатель">Вычет по процентам</td><td data-label="На родителя, потом дарение">у родителя</td><td data-label="Сразу на ребёнка после 18">у ребёнка, если он сам платит</td></tr>
+<tr><td data-label="Показатель">Защита при разводе ребёнка</td><td data-label="На родителя, потом дарение">подаренная квартира по общему правилу не делится</td><td data-label="Сразу на ребёнка после 18">зависит от брака на дату покупки, от того, кому подарены деньги, и от документов о платежах</td></tr>
+<tr><td data-label="Показатель">Опека</td><td data-label="На родителя, потом дарение">не нужна</td><td data-label="Сразу на ребёнка после 18">не нужна, ребёнку 18</td></tr>
+<tr><td data-label="Показатель">Продажа без налога</td><td data-label="На родителя, потом дарение">через три года после дарения</td><td data-label="Сразу на ребёнка после 18">через пять лет после покупки, через три года, если это единственное жильё</td></tr>
 </tbody>
 </table></div>
 <p>В этом примере для семьи удобнее первый вариант: вычет получает работающий родитель сейчас, а квартира переходит ребёнку подарком и защищена от раздела.</p>

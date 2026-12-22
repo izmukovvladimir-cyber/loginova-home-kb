@@ -23,7 +23,7 @@ h3{font-weight:700;font-size:21px;line-height:1.3;margin:34px 0 10px}
 p,li,figcaption,td,th{text-wrap:pretty}p{margin:0 0 16px}ul,ol{padding-left:22px;margin:0 0 18px}li{margin:6px 0}
 .meta{font:15px/1.4 Inter,sans-serif;color:var(--muted);margin-bottom:22px}
 img{max-width:100%;height:auto;display:block;border-radius:12px}
-.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
+li.chk{list-style:none;position:relative}li.chk::before{content:"";position:absolute;left:-1.45em;top:.42em;width:.85em;height:.85em;border:2px solid var(--brand);border-radius:4px}.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
 .qa{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--brand);border-radius:12px;padding:18px 22px;margin:22px 0}.qa p{margin:0;font-style:italic}
 .rel,.author{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px 22px 14px;margin:40px 0 0}.rel h2,.author h2{font-size:21px;margin:18px 0 10px}.rel a,.author a{color:var(--brand)}
 a{color:var(--brand);text-underline-offset:3px}strong{font-weight:700}
@@ -113,11 +113,11 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Источник и дата">Цена</td><td data-label="Что считали">ниже готовой</td><td data-label="Цена за м²">выше</td></tr>
-<tr><td data-label="Источник и дата">Оплата</td><td data-label="Что считали">часто рассрочка застройщика</td><td data-label="Цена за м²">обычно вся сумма сразу</td></tr>
-<tr><td data-label="Источник и дата">Риск</td><td data-label="Что считали">срыв сроков, заморозка стройки</td><td data-label="Цена за м²">проверяемая квартира и соседи</td></tr>
-<tr><td data-label="Источник и дата">Право собственности</td><td data-label="Что считали">регистрируют после сдачи или по условиям договора</td><td data-label="Цена за м²">регистрируют сразу после сделки</td></tr>
-<tr><td data-label="Источник и дата">Отделка</td><td data-label="Что считали">white frame, black frame или «под ключ»</td><td data-label="Цена за м²">видно на месте</td></tr>
+<tr><td data-label="Что сравниваю">Цена</td><td data-label="Новостройка на стадии стройки">ниже готовой</td><td data-label="Готовый дом">выше</td></tr>
+<tr><td data-label="Что сравниваю">Оплата</td><td data-label="Новостройка на стадии стройки">часто рассрочка застройщика</td><td data-label="Готовый дом">обычно вся сумма сразу</td></tr>
+<tr><td data-label="Что сравниваю">Риск</td><td data-label="Новостройка на стадии стройки">срыв сроков, заморозка стройки</td><td data-label="Готовый дом">проверяемая квартира и соседи</td></tr>
+<tr><td data-label="Что сравниваю">Право собственности</td><td data-label="Новостройка на стадии стройки">регистрируют после сдачи или по условиям договора</td><td data-label="Готовый дом">регистрируют сразу после сделки</td></tr>
+<tr><td data-label="Что сравниваю">Отделка</td><td data-label="Новостройка на стадии стройки">white frame, black frame или «под ключ»</td><td data-label="Готовый дом">видно на месте</td></tr>
 </tbody>
 </table></div>
 <p>Что значат грузинские термины отделки, которые встречаются в объявлениях:</p>
@@ -210,11 +210,11 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Источник и дата">Право и суд</td><td data-label="Что считали">грузинские</td><td data-label="Цена за м²">российские</td><td data-label="Что сравниваю">турецкие</td></tr>
-<tr><td data-label="Источник и дата">Защита покупателя новостройки</td><td data-label="Что считали">договор с застройщиком</td><td data-label="Цена за м²">эскроу по 214-ФЗ</td><td data-label="Что сравниваю">договор с застройщиком</td></tr>
-<tr><td data-label="Источник и дата">Вид на жительство</td><td data-label="Что считали">за недвижимость дороже 150 000 $ по оценке</td><td data-label="Цена за м²">не нужен</td><td data-label="Что сравниваю">по правилам Турции</td></tr>
-<tr><td data-label="Источник и дата">Налоги при продаже</td><td data-label="Что считали">Грузия и Россия для резидента</td><td data-label="Цена за м²">Россия</td><td data-label="Что сравниваю">Турция и Россия для резидента</td></tr>
-<tr><td data-label="Источник и дата">Перевод денег</td><td data-label="Что считали">валютный контроль</td><td data-label="Цена за м²">внутри страны</td><td data-label="Что сравниваю">валютный контроль</td></tr>
+<tr><td data-label="Вопрос">Право и суд</td><td data-label="Батуми">грузинские</td><td data-label="Сочи">российские</td><td data-label="Турция">турецкие</td></tr>
+<tr><td data-label="Вопрос">Защита покупателя новостройки</td><td data-label="Батуми">договор с застройщиком</td><td data-label="Сочи">эскроу по 214-ФЗ</td><td data-label="Турция">договор с застройщиком</td></tr>
+<tr><td data-label="Вопрос">Вид на жительство</td><td data-label="Батуми">за недвижимость дороже 150 000 $ по оценке</td><td data-label="Сочи">не нужен</td><td data-label="Турция">по правилам Турции</td></tr>
+<tr><td data-label="Вопрос">Налоги при продаже</td><td data-label="Батуми">Грузия и Россия для резидента</td><td data-label="Сочи">Россия</td><td data-label="Турция">Турция и Россия для резидента</td></tr>
+<tr><td data-label="Вопрос">Перевод денег</td><td data-label="Батуми">валютный контроль</td><td data-label="Сочи">внутри страны</td><td data-label="Турция">валютный контроль</td></tr>
 </tbody>
 </table></div>
 <p>Сочи проще юридически: российский договор, эскроу, привычные налоги. Батуми даёт другую страну, море и простую регистрацию, но требует больше проверки самому. Подробно о каждом направлении в статьях <a href="/blog/kupit-kvartiru-v-sochi/">Купить квартиру в Сочи</a> и <a href="/blog/nedvizhimost-v-turcii-dlya-russkih/">Недвижимость в Турции для русских</a>.</p>

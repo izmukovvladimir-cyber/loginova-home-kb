@@ -23,7 +23,7 @@ h3{font-weight:700;font-size:21px;line-height:1.3;margin:34px 0 10px}
 p,li,figcaption,td,th{text-wrap:pretty}p{margin:0 0 16px}ul,ol{padding-left:22px;margin:0 0 18px}li{margin:6px 0}
 .meta{font:15px/1.4 Inter,sans-serif;color:var(--muted);margin-bottom:22px}
 img{max-width:100%;height:auto;display:block;border-radius:12px}
-.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
+li.chk{list-style:none;position:relative}li.chk::before{content:"";position:absolute;left:-1.45em;top:.42em;width:.85em;height:.85em;border:2px solid var(--brand);border-radius:4px}.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
 .qa{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--brand);border-radius:12px;padding:18px 22px;margin:22px 0}.qa p{margin:0;font-style:italic}
 .rel,.author{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px 22px 14px;margin:40px 0 0}.rel h2,.author h2{font-size:21px;margin:18px 0 10px}.rel a,.author a{color:var(--brand)}
 a{color:var(--brand);text-underline-offset:3px}strong{font-weight:700}
@@ -139,15 +139,15 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Ставка">Паспорт заёмщика и созаёмщиков</td><td data-label="Ежемесячный платёж">у вас</td></tr>
-<tr><td data-label="Ставка">Справка о доходах или выписка по зарплатному счёту</td><td data-label="Ежемесячный платёж">работодатель, банк, Госуслуги</td></tr>
-<tr><td data-label="Ставка">Копия трудовой книжки или сведения о трудовой деятельности</td><td data-label="Ежемесячный платёж">работодатель, Госуслуги</td></tr>
-<tr><td data-label="Ставка">Кредитный договор текущей ипотеки</td><td data-label="Ежемесячный платёж">у вас или в старом банке</td></tr>
-<tr><td data-label="Ставка">Справка об остатке долга и об отсутствии просрочек</td><td data-label="Ежемесячный платёж">старый банк</td></tr>
-<tr><td data-label="Ставка">Выписка из ЕГРН на квартиру</td><td data-label="Ежемесячный платёж">Госуслуги, МФЦ</td></tr>
-<tr><td data-label="Ставка">Договор, по которому купили квартиру</td><td data-label="Ежемесячный платёж">у вас</td></tr>
-<tr><td data-label="Ставка">Отчёт об оценке</td><td data-label="Ежемесячный платёж">оценочная компания по направлению банка</td></tr>
-<tr><td data-label="Ставка">Свидетельство о браке, брачный договор, если есть</td><td data-label="Ежемесячный платёж">у вас</td></tr>
+<tr><td data-label="Документ">Паспорт заёмщика и созаёмщиков</td><td data-label="Где взять">у вас</td></tr>
+<tr><td data-label="Документ">Справка о доходах или выписка по зарплатному счёту</td><td data-label="Где взять">работодатель, банк, Госуслуги</td></tr>
+<tr><td data-label="Документ">Копия трудовой книжки или сведения о трудовой деятельности</td><td data-label="Где взять">работодатель, Госуслуги</td></tr>
+<tr><td data-label="Документ">Кредитный договор текущей ипотеки</td><td data-label="Где взять">у вас или в старом банке</td></tr>
+<tr><td data-label="Документ">Справка об остатке долга и об отсутствии просрочек</td><td data-label="Где взять">старый банк</td></tr>
+<tr><td data-label="Документ">Выписка из ЕГРН на квартиру</td><td data-label="Где взять">Госуслуги, МФЦ</td></tr>
+<tr><td data-label="Документ">Договор, по которому купили квартиру</td><td data-label="Где взять">у вас</td></tr>
+<tr><td data-label="Документ">Отчёт об оценке</td><td data-label="Где взять">оценочная компания по направлению банка</td></tr>
+<tr><td data-label="Документ">Свидетельство о браке, брачный договор, если есть</td><td data-label="Где взять">у вас</td></tr>
 </tbody>
 </table></div>
 <p>Если в покупке участвовал материнский капитал или квартира оформлена в долях на детей, обязательно скажите об этом банку на старте. Это не всегда препятствие, но влияет на список документов.</p>
@@ -238,15 +238,15 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </ol>
 <h2>Мой чек-лист перед рефинансированием ипотеки</h2>
 <ul>
-<li>[ ] Знаю точный остаток долга, ставку и оставшийся срок</li>
-<li>[ ] Подала заявление о снижении ставки в свой банк</li>
-<li>[ ] Сравнила 2-3 банка по ставке, надбавке и страховке</li>
-<li>[ ] Посчитала окупаемость с учётом всех расходов</li>
-<li>[ ] Проверила условия льготной программы, если она у меня есть</li>
-<li>[ ] Уведомила старый банк о досрочном погашении в срок по договору</li>
-<li>[ ] Сохранила справки об уплаченных процентах из старого банка</li>
-<li>[ ] Проверила, что старый залог снят, а новый зарегистрирован</li>
-<li>[ ] Отправила новому банку подтверждение регистрации и получила новую ставку</li>
+<li class="chk">Знаю точный остаток долга, ставку и оставшийся срок</li>
+<li class="chk">Подала заявление о снижении ставки в свой банк</li>
+<li class="chk">Сравнила 2-3 банка по ставке, надбавке и страховке</li>
+<li class="chk">Посчитала окупаемость с учётом всех расходов</li>
+<li class="chk">Проверила условия льготной программы, если она у меня есть</li>
+<li class="chk">Уведомила старый банк о досрочном погашении в срок по договору</li>
+<li class="chk">Сохранила справки об уплаченных процентах из старого банка</li>
+<li class="chk">Проверила, что старый залог снят, а новый зарегистрирован</li>
+<li class="chk">Отправила новому банку подтверждение регистрации и получила новую ставку</li>
 </ul>
 <section class="cta"><h2>Разбор вашей ситуации с ипотекой</h2>
 <p>Я, Натали Логинова, посчитаю ваш кредит: стоит ли рефинансировать сейчас, сколько вы сэкономите за весь срок и через сколько месяцев окупятся расходы. Подскажу, что выбрать, уменьшение платежа или сокращение срока. Если вы думаете о продаже или покупке квартиры, подберу варианты с ипотекой под ваш бюджет.</p>

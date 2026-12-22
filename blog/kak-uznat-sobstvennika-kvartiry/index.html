@@ -23,7 +23,7 @@ h3{font-weight:700;font-size:21px;line-height:1.3;margin:34px 0 10px}
 p,li,figcaption,td,th{text-wrap:pretty}p{margin:0 0 16px}ul,ol{padding-left:22px;margin:0 0 18px}li{margin:6px 0}
 .meta{font:15px/1.4 Inter,sans-serif;color:var(--muted);margin-bottom:22px}
 img{max-width:100%;height:auto;display:block;border-radius:12px}
-.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
+li.chk{list-style:none;position:relative}li.chk::before{content:"";position:absolute;left:-1.45em;top:.42em;width:.85em;height:.85em;border:2px solid var(--brand);border-radius:4px}.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
 .qa{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--brand);border-radius:12px;padding:18px 22px;margin:22px 0}.qa p{margin:0;font-style:italic}
 .rel,.author{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px 22px 14px;margin:40px 0 0}.rel h2,.author h2{font-size:21px;margin:18px 0 10px}.rel a,.author a{color:var(--brand)}
 a{color:var(--brand);text-underline-offset:3px}strong{font-weight:700}
@@ -83,9 +83,9 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Что видно в выписке">Об основных характеристиках и зарегистрированных правах</td><td data-label="Зачем это покупателю">580 ₽.</td><td data-label="Вид выписки">920 ₽.</td></tr>
-<tr><td data-label="Что видно в выписке">Об объекте недвижимости</td><td data-label="Зачем это покупателю">700 ₽.</td><td data-label="Вид выписки">1 740 ₽.</td></tr>
-<tr><td data-label="Что видно в выписке">О переходе прав на объект недвижимости</td><td data-label="Зачем это покупателю">580 ₽.</td><td data-label="Вид выписки">920 ₽.</td></tr>
+<tr><td data-label="Вид выписки">Об основных характеристиках и зарегистрированных правах</td><td data-label="Электронная">580 ₽.</td><td data-label="Бумажная">920 ₽.</td></tr>
+<tr><td data-label="Вид выписки">Об объекте недвижимости</td><td data-label="Электронная">700 ₽.</td><td data-label="Бумажная">1 740 ₽.</td></tr>
+<tr><td data-label="Вид выписки">О переходе прав на объект недвижимости</td><td data-label="Электронная">580 ₽.</td><td data-label="Бумажная">920 ₽.</td></tr>
 </tbody>
 </table></div>
 <p>Для проверки квартиры перед покупкой обычно хватает выписки об основных характеристиках и зарегистрированных правах. Выписка о переходе прав показывает цепочку прежних владельцев, её я заказываю для истории квартиры.</p>
@@ -204,12 +204,12 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Что видно в выписке">Выписка ЕГРН, заказанная собственником</td><td data-label="Зачем это покупателю">Сам собственник, затем показывает её покупателю.</td><td data-label="Вид выписки">Да.</td></tr>
-<tr><td data-label="Что видно в выписке">Выписка ЕГРН, заказанная посторонним</td><td data-label="Зачем это покупателю">Любой.</td><td data-label="Вид выписки">Только при записи о согласии собственника.</td></tr>
-<tr><td data-label="Что видно в выписке">Выписка для сособственника или супруга</td><td data-label="Зачем это покупателю">Сособственник, супруг.</td><td data-label="Вид выписки">Да.</td></tr>
-<tr><td data-label="Что видно в выписке">Истребование судом</td><td data-label="Зачем это покупателю">Истец по ходатайству в деле.</td><td data-label="Вид выписки">Суд получает данные.</td></tr>
-<tr><td data-label="Что видно в выписке">Реестр собственников в доме</td><td data-label="Зачем это покупателю">Инициатор общего собрания.</td><td data-label="Вид выписки">Да, для проведения собрания.</td></tr>
-<tr><td data-label="Что видно в выписке">Реестр наследственных дел</td><td data-label="Зачем это покупателю">Любой, по ФИО и дате смерти наследодателя.</td><td data-label="Вид выписки">Только факт наследственного дела.</td></tr>
+<tr><td data-label="Способ">Выписка ЕГРН, заказанная собственником</td><td data-label="Кто может">Сам собственник, затем показывает её покупателю.</td><td data-label="Будет ли ФИО собственника">Да.</td></tr>
+<tr><td data-label="Способ">Выписка ЕГРН, заказанная посторонним</td><td data-label="Кто может">Любой.</td><td data-label="Будет ли ФИО собственника">Только при записи о согласии собственника.</td></tr>
+<tr><td data-label="Способ">Выписка для сособственника или супруга</td><td data-label="Кто может">Сособственник, супруг.</td><td data-label="Будет ли ФИО собственника">Да.</td></tr>
+<tr><td data-label="Способ">Истребование судом</td><td data-label="Кто может">Истец по ходатайству в деле.</td><td data-label="Будет ли ФИО собственника">Суд получает данные.</td></tr>
+<tr><td data-label="Способ">Реестр собственников в доме</td><td data-label="Кто может">Инициатор общего собрания.</td><td data-label="Будет ли ФИО собственника">Да, для проведения собрания.</td></tr>
+<tr><td data-label="Способ">Реестр наследственных дел</td><td data-label="Кто может">Любой, по ФИО и дате смерти наследодателя.</td><td data-label="Будет ли ФИО собственника">Только факт наследственного дела.</td></tr>
 </tbody>
 </table></div>
 <h2>Сколько ждать выписку ЕГРН</h2>

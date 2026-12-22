@@ -23,7 +23,7 @@ h3{font-weight:700;font-size:21px;line-height:1.3;margin:34px 0 10px}
 p,li,figcaption,td,th{text-wrap:pretty}p{margin:0 0 16px}ul,ol{padding-left:22px;margin:0 0 18px}li{margin:6px 0}
 .meta{font:15px/1.4 Inter,sans-serif;color:var(--muted);margin-bottom:22px}
 img{max-width:100%;height:auto;display:block;border-radius:12px}
-.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
+li.chk{list-style:none;position:relative}li.chk::before{content:"";position:absolute;left:-1.45em;top:.42em;width:.85em;height:.85em;border:2px solid var(--brand);border-radius:4px}.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
 .qa{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--brand);border-radius:12px;padding:18px 22px;margin:22px 0}.qa p{margin:0;font-style:italic}
 .rel,.author{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px 22px 14px;margin:40px 0 0}.rel h2,.author h2{font-size:21px;margin:18px 0 10px}.rel a,.author a{color:var(--brand)}
 a{color:var(--brand);text-underline-offset:3px}strong{font-weight:700}
@@ -121,9 +121,9 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Формат">Приведённая площадь</td><td data-label="Что это">150 + 60 × 0,3</td><td data-label="Терраса">168 м²</td></tr>
-<tr><td data-label="Формат">Цена за приведённый метр</td><td data-label="Что это">210 млн ₽ / 168 м²</td><td data-label="Терраса">1 250 000 ₽</td></tr>
-<tr><td data-label="Формат">Цена за метр квартиры без террасы</td><td data-label="Что это">210 млн ₽ / 150 м²</td><td data-label="Терраса">1 400 000 ₽</td></tr>
+<tr><td data-label="Что считаю">Приведённая площадь</td><td data-label="Расчёт">150 + 60 × 0,3</td><td data-label="Результат">168 м²</td></tr>
+<tr><td data-label="Что считаю">Цена за приведённый метр</td><td data-label="Расчёт">210 млн ₽ / 168 м²</td><td data-label="Результат">1 250 000 ₽</td></tr>
+<tr><td data-label="Что считаю">Цена за метр квартиры без террасы</td><td data-label="Расчёт">210 млн ₽ / 150 м²</td><td data-label="Результат">1 400 000 ₽</td></tr>
 </tbody>
 </table></div>
 <p>Цифры здесь для примера. Смысл в том, что одна и та же квартира даёт три разные цены метра, и сравнивать пентхаус с соседними квартирами нужно по одной базе. Я сравниваю по площади квартиры из выписки или договора, а террасу оцениваю отдельно: сколько она добавляет к цене и сколько стоит её содержание.</p>
@@ -173,12 +173,12 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Формат">Цену метра квартиры без террасы</td><td data-label="Что это">Терраса по коэффициенту делает метр квартиры дороже, чем в прайсе</td></tr>
-<tr><td data-label="Формат">Высоту потолков</td><td data-label="Что это">Лишние полметра дают объём и свет, но увеличивают расходы на климат</td></tr>
-<tr><td data-label="Формат">Вид</td><td data-label="Что это">Его можно потерять, если рядом свободный участок</td></tr>
-<tr><td data-label="Формат">Террасу</td><td data-label="Что это">Своя по документам или общая крыша, площадь и устройство</td></tr>
-<tr><td data-label="Формат">Расходы на содержание</td><td data-label="Что это">Уборка, климат, налог при большой кадастровой стоимости</td></tr>
-<tr><td data-label="Формат">Число пентхаусов в доме</td><td data-label="Что это">Если их много, уникальность и цена при перепродаже ниже</td></tr>
+<tr><td data-label="Что сравниваю">Цену метра квартиры без террасы</td><td data-label="Почему это важно">Терраса по коэффициенту делает метр квартиры дороже, чем в прайсе</td></tr>
+<tr><td data-label="Что сравниваю">Высоту потолков</td><td data-label="Почему это важно">Лишние полметра дают объём и свет, но увеличивают расходы на климат</td></tr>
+<tr><td data-label="Что сравниваю">Вид</td><td data-label="Почему это важно">Его можно потерять, если рядом свободный участок</td></tr>
+<tr><td data-label="Что сравниваю">Террасу</td><td data-label="Почему это важно">Своя по документам или общая крыша, площадь и устройство</td></tr>
+<tr><td data-label="Что сравниваю">Расходы на содержание</td><td data-label="Почему это важно">Уборка, климат, налог при большой кадастровой стоимости</td></tr>
+<tr><td data-label="Что сравниваю">Число пентхаусов в доме</td><td data-label="Почему это важно">Если их много, уникальность и цена при перепродаже ниже</td></tr>
 </tbody>
 </table></div>
 <p>Если доплата объясняется только словом «пентхаус» в прайсе, а террасы нет, потолки как во всём доме и вид может закрыть соседняя стройка, я советую клиенту квартиру ниже. Как я вообще отличаю настоящий бизнес-класс от названия, разбирала в статье <a href="/blog/kvartira-biznes-klassa/">квартира бизнес-класса</a>.</p>

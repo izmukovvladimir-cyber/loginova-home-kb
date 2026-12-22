@@ -23,7 +23,7 @@ h3{font-weight:700;font-size:21px;line-height:1.3;margin:34px 0 10px}
 p,li,figcaption,td,th{text-wrap:pretty}p{margin:0 0 16px}ul,ol{padding-left:22px;margin:0 0 18px}li{margin:6px 0}
 .meta{font:15px/1.4 Inter,sans-serif;color:var(--muted);margin-bottom:22px}
 img{max-width:100%;height:auto;display:block;border-radius:12px}
-.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
+li.chk{list-style:none;position:relative}li.chk::before{content:"";position:absolute;left:-1.45em;top:.42em;width:.85em;height:.85em;border:2px solid var(--brand);border-radius:4px}.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
 .qa{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--brand);border-radius:12px;padding:18px 22px;margin:22px 0}.qa p{margin:0;font-style:italic}
 .rel,.author{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px 22px 14px;margin:40px 0 0}.rel h2,.author h2{font-size:21px;margin:18px 0 10px}.rel a,.author a{color:var(--brand)}
 a{color:var(--brand);text-underline-offset:3px}strong{font-weight:700}
@@ -82,10 +82,10 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Шаг">Время до работы и школы</td><td data-label="Что делаем">Карта с пробками в час пик, метро и МЦД</td></tr>
-<tr><td data-label="Шаг">Класс дома</td><td data-label="Что делаем">Лифты, высота потолков, окна, прошлые проекты</td></tr>
-<tr><td data-label="Шаг">Ликвидность</td><td data-label="Что делаем">Сколько похожих квартир продаётся в доме и как долго</td></tr>
-<tr><td data-label="Шаг">Что построят рядом</td><td data-label="Что делаем">Градостроительные планы, проекты комплексного развития</td></tr>
+<tr><td data-label="Что важно">Время до работы и школы</td><td data-label="Где смотреть">Карта с пробками в час пик, метро и МЦД</td></tr>
+<tr><td data-label="Что важно">Класс дома</td><td data-label="Где смотреть">Лифты, высота потолков, окна, прошлые проекты</td></tr>
+<tr><td data-label="Что важно">Ликвидность</td><td data-label="Где смотреть">Сколько похожих квартир продаётся в доме и как долго</td></tr>
+<tr><td data-label="Что важно">Что построят рядом</td><td data-label="Где смотреть">Градостроительные планы, проекты комплексного развития</td></tr>
 </tbody>
 </table></div>
 <p><strong>Новая Москва это Москва.</strong> Территории, присоединённые к Москве с 1 июля 2012 года, юридически входят в город. Для покупателя это значит московскую регистрацию и московские правила. По времени в дороге такие районы часто ближе к области, это нужно проверять по своему маршруту. Сравнение в статье <a href="/blog/kvartira-v-moskve-ili-podmoskove/">Квартира в Москве или Подмосковье</a>, а разбор по округам в статье <a href="/blog/v-kakom-rajone-moskvy-kupit-kvartiru/">В каком районе Москвы купить квартиру</a>.</p>
@@ -101,11 +101,11 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Шаг">Договор</td><td data-label="Что делаем">ДДУ или уступка по ДДУ в строящемся доме, купля-продажа в готовом</td><td data-label="Что на выходе">Купля-продажа</td></tr>
-<tr><td data-label="Шаг">Деньги</td><td data-label="Что делаем">По ДДУ на эскроу до ввода дома</td><td data-label="Что на выходе">Продавцу после регистрации</td></tr>
-<tr><td data-label="Шаг">Когда въехать</td><td data-label="Что делаем">После ввода и передачи</td><td data-label="Что на выходе">После регистрации и акта</td></tr>
-<tr><td data-label="Шаг">Главный риск</td><td data-label="Что делаем">Перенос сроков, недостатки</td><td data-label="Что на выходе">История квартиры и продавец</td></tr>
-<tr><td data-label="Шаг">Ремонт</td><td data-label="Что делаем">Часто нужен</td><td data-label="Что на выходе">Можно въехать сразу</td></tr>
+<tr><td data-label="">Договор</td><td data-label="Новостройка">ДДУ или уступка по ДДУ в строящемся доме, купля-продажа в готовом</td><td data-label="Вторичка">Купля-продажа</td></tr>
+<tr><td data-label="">Деньги</td><td data-label="Новостройка">По ДДУ на эскроу до ввода дома</td><td data-label="Вторичка">Продавцу после регистрации</td></tr>
+<tr><td data-label="">Когда въехать</td><td data-label="Новостройка">После ввода и передачи</td><td data-label="Вторичка">После регистрации и акта</td></tr>
+<tr><td data-label="">Главный риск</td><td data-label="Новостройка">Перенос сроков, недостатки</td><td data-label="Вторичка">История квартиры и продавец</td></tr>
+<tr><td data-label="">Ремонт</td><td data-label="Новостройка">Часто нужен</td><td data-label="Вторичка">Можно въехать сразу</td></tr>
 </tbody>
 </table></div>
 <p>Подробное сравнение в статье <a href="/blog/novostrojka-ili-vtorichka/">Новостройка или вторичка</a>, а как выбрать проект, в статье <a href="/blog/kak-vybrat-kvartiru-v-novostrojke/">Как выбрать квартиру в новостройке</a>.</p>
@@ -161,13 +161,13 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Шаг">Паспорт</td><td data-label="Что делаем">Всегда</td><td data-label="Что на выходе">Свой</td></tr>
-<tr><td data-label="Шаг">Нотариальное согласие супруга на покупку</td><td data-label="Что делаем">Если покупка в ипотеку и банк просит</td><td data-label="Что на выходе">Нотариус</td></tr>
-<tr><td data-label="Шаг">Одобрение банка и кредитный договор</td><td data-label="Что делаем">При ипотеке</td><td data-label="Что на выходе">Банк</td></tr>
-<tr><td data-label="Шаг">Отчёт об оценке квартиры</td><td data-label="Что делаем">При ипотеке</td><td data-label="Что на выходе">Оценщик из списка банка</td></tr>
-<tr><td data-label="Шаг">Договор страхования</td><td data-label="Что делаем">При ипотеке, страхование залога по условиям договора</td><td data-label="Что на выходе">Страховая компания</td></tr>
-<tr><td data-label="Шаг">Документы для аккредитива или безопасных расчётов</td><td data-label="Что делаем">При безналичной оплате</td><td data-label="Что на выходе">Банк</td></tr>
-<tr><td data-label="Шаг">Электронная подпись</td><td data-label="Что делаем">При удалённой сделке</td><td data-label="Что на выходе">Удостоверяющий центр</td></tr>
+<tr><td data-label="Документ">Паспорт</td><td data-label="Когда нужен">Всегда</td><td data-label="Где взять">Свой</td></tr>
+<tr><td data-label="Документ">Нотариальное согласие супруга на покупку</td><td data-label="Когда нужен">Если покупка в ипотеку и банк просит</td><td data-label="Где взять">Нотариус</td></tr>
+<tr><td data-label="Документ">Одобрение банка и кредитный договор</td><td data-label="Когда нужен">При ипотеке</td><td data-label="Где взять">Банк</td></tr>
+<tr><td data-label="Документ">Отчёт об оценке квартиры</td><td data-label="Когда нужен">При ипотеке</td><td data-label="Где взять">Оценщик из списка банка</td></tr>
+<tr><td data-label="Документ">Договор страхования</td><td data-label="Когда нужен">При ипотеке, страхование залога по условиям договора</td><td data-label="Где взять">Страховая компания</td></tr>
+<tr><td data-label="Документ">Документы для аккредитива или безопасных расчётов</td><td data-label="Когда нужен">При безналичной оплате</td><td data-label="Где взять">Банк</td></tr>
+<tr><td data-label="Документ">Электронная подпись</td><td data-label="Когда нужен">При удалённой сделке</td><td data-label="Где взять">Удостоверяющий центр</td></tr>
 </tbody>
 </table></div>
 <p>Страхование заложенной квартиры от утраты и повреждения ведут по условиям договора об ипотеке, а если договор иного не предусматривает, залогодатель страхует её за свой счёт (статья 31 закона № 102-ФЗ «Об ипотеке»). Страховку жизни и титула банк может предложить, но без вашего согласия навязать её не вправе. Подробно в статье <a href="/blog/strahovanie-ipoteki/">Страхование ипотеки</a>.</p>

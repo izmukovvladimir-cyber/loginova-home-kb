@@ -23,7 +23,7 @@ h3{font-weight:700;font-size:21px;line-height:1.3;margin:34px 0 10px}
 p,li,figcaption,td,th{text-wrap:pretty}p{margin:0 0 16px}ul,ol{padding-left:22px;margin:0 0 18px}li{margin:6px 0}
 .meta{font:15px/1.4 Inter,sans-serif;color:var(--muted);margin-bottom:22px}
 img{max-width:100%;height:auto;display:block;border-radius:12px}
-.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
+li.chk{list-style:none;position:relative}li.chk::before{content:"";position:absolute;left:-1.45em;top:.42em;width:.85em;height:.85em;border:2px solid var(--brand);border-radius:4px}.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
 .qa{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--brand);border-radius:12px;padding:18px 22px;margin:22px 0}.qa p{margin:0;font-style:italic}
 .rel,.author{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px 22px 14px;margin:40px 0 0}.rel h2,.author h2{font-size:21px;margin:18px 0 10px}.rel a,.author a{color:var(--brand)}
 a{color:var(--brand);text-underline-offset:3px}strong{font-weight:700}
@@ -59,16 +59,16 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Округ">Центральный (ЦАО)</td></tr>
-<tr><td data-label="Округ">Западный (ЗАО)</td></tr>
-<tr><td data-label="Округ">Северный (САО)</td></tr>
-<tr><td data-label="Округ">Северо-Западный (СЗАО)</td></tr>
-<tr><td data-label="Округ">Юго-Западный (ЮЗАО)</td></tr>
-<tr><td data-label="Округ">Южный (ЮАО)</td></tr>
-<tr><td data-label="Округ">Северо-Восточный (СВАО)</td></tr>
-<tr><td data-label="Округ">Восточный (ВАО)</td></tr>
-<tr><td data-label="Округ">Юго-Восточный (ЮВАО)</td></tr>
-<tr><td data-label="Округ">Зеленоградский (ЗелАО)</td></tr>
+<tr><td data-label="Округ">Центральный (ЦАО)</td><td data-label="Средняя цена 1 м² на вторичке, тыс. ₽">569,6</td><td data-label="Изменение за квартал">−1,4%</td></tr>
+<tr><td data-label="Округ">Западный (ЗАО)</td><td data-label="Средняя цена 1 м² на вторичке, тыс. ₽">353,8</td><td data-label="Изменение за квартал">+0,7%</td></tr>
+<tr><td data-label="Округ">Северный (САО)</td><td data-label="Средняя цена 1 м² на вторичке, тыс. ₽">314,0</td><td data-label="Изменение за квартал">+0,6%</td></tr>
+<tr><td data-label="Округ">Северо-Западный (СЗАО)</td><td data-label="Средняя цена 1 м² на вторичке, тыс. ₽">311,7</td><td data-label="Изменение за квартал">+0,9%</td></tr>
+<tr><td data-label="Округ">Юго-Западный (ЮЗАО)</td><td data-label="Средняя цена 1 м² на вторичке, тыс. ₽">307,5</td><td data-label="Изменение за квартал">+0,6%</td></tr>
+<tr><td data-label="Округ">Южный (ЮАО)</td><td data-label="Средняя цена 1 м² на вторичке, тыс. ₽">292,0</td><td data-label="Изменение за квартал">+1,0%</td></tr>
+<tr><td data-label="Округ">Северо-Восточный (СВАО)</td><td data-label="Средняя цена 1 м² на вторичке, тыс. ₽">281,7</td><td data-label="Изменение за квартал">+0,5%</td></tr>
+<tr><td data-label="Округ">Восточный (ВАО)</td><td data-label="Средняя цена 1 м² на вторичке, тыс. ₽">264,3</td><td data-label="Изменение за квартал">+0,5%</td></tr>
+<tr><td data-label="Округ">Юго-Восточный (ЮВАО)</td><td data-label="Средняя цена 1 м² на вторичке, тыс. ₽">262,5</td><td data-label="Изменение за квартал">+0,8%</td></tr>
+<tr><td data-label="Округ">Зеленоградский (ЗелАО)</td><td data-label="Средняя цена 1 м² на вторичке, тыс. ₽">219,3</td><td data-label="Изменение за квартал">+0,2%</td></tr>
 </tbody>
 </table></div>
 <p>Разброс между округами большой: метр на вторичке в Центре в среднем в 2,6 раза дороже, чем в Зеленограде (569,6 против 219,3 тыс. ₽). Между соседними округами разница меньше: Северный и Северо-Западный почти равны, 314,0 и 311,7 тыс. ₽, а Восточный и Юго-Восточный стоят около 263-264 тыс. ₽. Если бюджет не позволяет нужную площадь в одном округе, я смотрю соседний с похожей дорогой до работы.</p>
@@ -88,9 +88,9 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Округ">Где смотрю площадь</td><td data-label="Что сравниваю">ДДУ</td><td data-label="Новостройка">выписка из ЕГРН</td></tr>
-<tr><td data-label="Округ">Балкон и лоджия</td><td data-label="Что сравниваю">входят с коэффициентом, если в ДДУ приведённая площадь</td><td data-label="Новостройка">не входят</td></tr>
-<tr><td data-label="Округ">Что делаю</td><td data-label="Что сравниваю">приведённую площадь пересчитываю без балконов, общую беру как есть</td><td data-label="Новостройка">беру как есть</td></tr>
+<tr><td data-label="Что сравниваю">Где смотрю площадь</td><td data-label="Новостройка">ДДУ</td><td data-label="Вторичка">выписка из ЕГРН</td></tr>
+<tr><td data-label="Что сравниваю">Балкон и лоджия</td><td data-label="Новостройка">входят с коэффициентом, если в ДДУ приведённая площадь</td><td data-label="Вторичка">не входят</td></tr>
+<tr><td data-label="Что сравниваю">Что делаю</td><td data-label="Новостройка">приведённую площадь пересчитываю без балконов, общую беру как есть</td><td data-label="Вторичка">беру как есть</td></tr>
 </tbody>
 </table></div>
 <p>Подробно про это в статье <a href="/blog/kak-vybrat-planirovku-kvartiry/">Лоджия и балкон в площади квартиры</a>.</p>
@@ -118,9 +118,9 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Округ">Однокомнатная, 19 этаж</td></tr>
-<tr><td data-label="Округ">Двухкомнатная, 26 этаж</td></tr>
-<tr><td data-label="Округ">Трёхкомнатная, 9 этаж</td></tr>
+<tr><td data-label="Квартира">Однокомнатная, 19 этаж</td><td data-label="Площадь">41,6 м²</td><td data-label="Цена после скидки">22 864 839 ₽</td><td data-label="Цена метра">549 636 ₽</td></tr>
+<tr><td data-label="Квартира">Двухкомнатная, 26 этаж</td><td data-label="Площадь">49,9 м²</td><td data-label="Цена после скидки">26 667 591 ₽</td><td data-label="Цена метра">534 421 ₽</td></tr>
+<tr><td data-label="Квартира">Трёхкомнатная, 9 этаж</td><td data-label="Площадь">65,9 м²</td><td data-label="Цена после скидки">30 971 588 ₽</td><td data-label="Цена метра">469 979 ₽</td></tr>
 </tbody>
 </table></div>
 <p>Скидка у всех трёх квартир одинаковая, 33%. А метр в трёхкомнатной оказался на 79 657 ₽ дешевле, чем в однокомнатной из этого же пула. Если бы клиент смотрел только на процент скидки, он бы этой разницы не увидел.</p>
@@ -182,10 +182,10 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Округ">Цена метра</td><td data-label="Что сравниваю">сравнить квартиры между собой</td></tr>
-<tr><td data-label="Округ">Итоговая цена с ремонтом</td><td data-label="Что сравниваю">понять, сколько нужно денег всего</td></tr>
-<tr><td data-label="Округ">Ежемесячный платёж</td><td data-label="Что сравниваю">понять, потянет ли семья</td></tr>
-<tr><td data-label="Округ">Переплата за срок</td><td data-label="Что сравниваю">понять, сколько стоит кредит</td></tr>
+<tr><td data-label="Что считаю">Цена метра</td><td data-label="Зачем">сравнить квартиры между собой</td></tr>
+<tr><td data-label="Что считаю">Итоговая цена с ремонтом</td><td data-label="Зачем">понять, сколько нужно денег всего</td></tr>
+<tr><td data-label="Что считаю">Ежемесячный платёж</td><td data-label="Зачем">понять, потянет ли семья</td></tr>
+<tr><td data-label="Что считаю">Переплата за срок</td><td data-label="Зачем">понять, сколько стоит кредит</td></tr>
 </tbody>
 </table></div>
 <p>Как банк считает переплату, разобрала в статье <a href="/blog/pereplata-po-ipoteke/">Переплата по ипотеке</a>.</p>
@@ -209,10 +209,10 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Округ">Сравнивать по проценту скидки</td><td data-label="Что сравниваю">процент считается от прайса застройщика</td><td data-label="Новостройка">считать цену метра до и после</td></tr>
-<tr><td data-label="Округ">Брать площадь из разных документов</td><td data-label="Что сравниваю">балкон в знаменателе снижает расчётную цену метра</td><td data-label="Новостройка">пересчитать на площадь без балконов</td></tr>
-<tr><td data-label="Округ">Сравнивать студию и трёхкомнатную</td><td data-label="Что сравниваю">разные форматы, разная цена метра</td><td data-label="Новостройка">сравнивать квартиры одного формата</td></tr>
-<tr><td data-label="Округ">Смотреть только на среднюю цену округа</td><td data-label="Что сравниваю">внутри округа дома очень разные</td><td data-label="Новостройка">сравнивать с соседями по дому и кварталу</td></tr>
+<tr><td data-label="Ошибка">Сравнивать по проценту скидки</td><td data-label="Чем опасна">процент считается от прайса застройщика</td><td data-label="Как избежать">считать цену метра до и после</td></tr>
+<tr><td data-label="Ошибка">Брать площадь из разных документов</td><td data-label="Чем опасна">балкон в знаменателе снижает расчётную цену метра</td><td data-label="Как избежать">пересчитать на площадь без балконов</td></tr>
+<tr><td data-label="Ошибка">Сравнивать студию и трёхкомнатную</td><td data-label="Чем опасна">разные форматы, разная цена метра</td><td data-label="Как избежать">сравнивать квартиры одного формата</td></tr>
+<tr><td data-label="Ошибка">Смотреть только на среднюю цену округа</td><td data-label="Чем опасна">внутри округа дома очень разные</td><td data-label="Как избежать">сравнивать с соседями по дому и кварталу</td></tr>
 </tbody>
 </table></div>
 <section class="cta"><h2>Разбор вашей ситуации: посчитаю квартиры по цене метра</h2>

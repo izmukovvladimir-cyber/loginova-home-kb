@@ -23,7 +23,7 @@ h3{font-weight:700;font-size:21px;line-height:1.3;margin:34px 0 10px}
 p,li,figcaption,td,th{text-wrap:pretty}p{margin:0 0 16px}ul,ol{padding-left:22px;margin:0 0 18px}li{margin:6px 0}
 .meta{font:15px/1.4 Inter,sans-serif;color:var(--muted);margin-bottom:22px}
 img{max-width:100%;height:auto;display:block;border-radius:12px}
-.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
+li.chk{list-style:none;position:relative}li.chk::before{content:"";position:absolute;left:-1.45em;top:.42em;width:.85em;height:.85em;border:2px solid var(--brand);border-radius:4px}.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
 .qa{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--brand);border-radius:12px;padding:18px 22px;margin:22px 0}.qa p{margin:0;font-style:italic}
 .rel,.author{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px 22px 14px;margin:40px 0 0}.rel h2,.author h2{font-size:21px;margin:18px 0 10px}.rel a,.author a{color:var(--brand)}
 a{color:var(--brand);text-underline-offset:3px}strong{font-weight:700}
@@ -83,8 +83,8 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Что сравниваем">Москва</td><td data-label="Постоянная рента">25 342 ₽</td><td data-label="Пожизненная рента">25 342 ₽</td><td data-label="Пожизненное содержание с иждивением">50 684 ₽</td></tr>
-<tr><td data-label="Что сравниваем">Если в регионе нет своей величины</td><td data-label="Постоянная рента">18 939 ₽</td><td data-label="Пожизненная рента">18 939 ₽</td><td data-label="Пожизненное содержание с иждивением">37 878 ₽</td></tr>
+<tr><td data-label="Где квартира">Москва</td><td data-label="Минимум на душу, 2026">25 342 ₽</td><td data-label="Пожизненная рента, минимум в месяц">25 342 ₽</td><td data-label="Содержание с иждивением, минимум в месяц">50 684 ₽</td></tr>
+<tr><td data-label="Где квартира">Если в регионе нет своей величины</td><td data-label="Минимум на душу, 2026">18 939 ₽</td><td data-label="Пожизненная рента, минимум в месяц">18 939 ₽</td><td data-label="Содержание с иждивением, минимум в месяц">37 878 ₽</td></tr>
 </tbody>
 </table></div>
 <p>Московская величина установлена постановлением Правительства Москвы от 11.11.2025 № 2665-ПП. Для квартиры в другом регионе берите местный показатель: общероссийская цифра применяется, когда регионального минимума нет.</p>
@@ -136,11 +136,11 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Что сравниваем">Когда меняется собственник</td><td data-label="Постоянная рента">При регистрации</td><td data-label="Пожизненная рента">При регистрации</td><td data-label="Пожизненное содержание с иждивением">Завещание само право не передаёт; принятое наследство принадлежит наследнику со дня смерти наследодателя</td></tr>
-<tr><td data-label="Что сравниваем">Есть ли встречная обязанность при жизни</td><td data-label="Постоянная рента">Да, платежи или содержание</td><td data-label="Пожизненная рента">Нет</td><td data-label="Пожизненное содержание с иждивением">Нет</td></tr>
-<tr><td data-label="Что сравниваем">Можно ли передумать</td><td data-label="Постоянная рента">Расторжение по закону, часто через суд</td><td data-label="Пожизненная рента">Отмена по основаниям статьи 578</td><td data-label="Пожизненное содержание с иждивением">Да, в любое время</td></tr>
-<tr><td data-label="Что сравниваем">Нотариус</td><td data-label="Постоянная рента">Обязателен</td><td data-label="Пожизненная рента">Для договора между гражданами обязателен с 13 января 2025 года</td><td data-label="Пожизненное содержание с иждивением">Обязателен, кроме случаев, названных законом</td></tr>
-<tr><td data-label="Что сравниваем">Обязательная доля наследников</td><td data-label="Постоянная рента">Квартира в наследство уже не входит</td><td data-label="Пожизненная рента">Не входит</td><td data-label="Пожизненное содержание с иждивением">Действует для лиц, названных в статье 1149</td></tr>
+<tr><td data-label="Вопрос">Когда меняется собственник</td><td data-label="Рента">При регистрации</td><td data-label="Дарственная">При регистрации</td><td data-label="Завещание">Завещание само право не передаёт; принятое наследство принадлежит наследнику со дня смерти наследодателя</td></tr>
+<tr><td data-label="Вопрос">Есть ли встречная обязанность при жизни</td><td data-label="Рента">Да, платежи или содержание</td><td data-label="Дарственная">Нет</td><td data-label="Завещание">Нет</td></tr>
+<tr><td data-label="Вопрос">Можно ли передумать</td><td data-label="Рента">Расторжение по закону, часто через суд</td><td data-label="Дарственная">Отмена по основаниям статьи 578</td><td data-label="Завещание">Да, в любое время</td></tr>
+<tr><td data-label="Вопрос">Нотариус</td><td data-label="Рента">Обязателен</td><td data-label="Дарственная">Для договора между гражданами обязателен с 13 января 2025 года</td><td data-label="Завещание">Обязателен, кроме случаев, названных законом</td></tr>
+<tr><td data-label="Вопрос">Обязательная доля наследников</td><td data-label="Рента">Квартира в наследство уже не входит</td><td data-label="Дарственная">Не входит</td><td data-label="Завещание">Действует для лиц, названных в статье 1149</td></tr>
 </tbody>
 </table></div>
 <p>Дарственная под встречное условие «буду ухаживать» не подходит: дарение безвозмездно (статья 572). Если уход это часть договорённости, для неё есть рента. Если важно оставаться хозяином до конца, спокойнее завещание, о нём я рассказала в статье <a href="/blog/zaveshchanie-na-kvartiru/">Завещание на квартиру</a>. Про подарок и налоги есть материал <a href="/blog/darenie-kvartiry-nalog/">Дарение квартиры</a>.</p>

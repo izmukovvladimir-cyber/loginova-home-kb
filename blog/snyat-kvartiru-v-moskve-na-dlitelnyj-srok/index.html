@@ -23,7 +23,7 @@ h3{font-weight:700;font-size:21px;line-height:1.3;margin:34px 0 10px}
 p,li,figcaption,td,th{text-wrap:pretty}p{margin:0 0 16px}ul,ol{padding-left:22px;margin:0 0 18px}li{margin:6px 0}
 .meta{font:15px/1.4 Inter,sans-serif;color:var(--muted);margin-bottom:22px}
 img{max-width:100%;height:auto;display:block;border-radius:12px}
-.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
+li.chk{list-style:none;position:relative}li.chk::before{content:"";position:absolute;left:-1.45em;top:.42em;width:.85em;height:.85em;border:2px solid var(--brand);border-radius:4px}.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
 .qa{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--brand);border-radius:12px;padding:18px 22px;margin:22px 0}.qa p{margin:0;font-style:italic}
 .rel,.author{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px 22px 14px;margin:40px 0 0}.rel h2,.author h2{font-size:21px;margin:18px 0 10px}.rel a,.author a{color:var(--brand)}
 a{color:var(--brand);text-underline-offset:3px}strong{font-weight:700}
@@ -76,11 +76,11 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Показатель">Плата за первый месяц</td><td data-label="Значение">107 000 ₽</td><td data-label="Источник">платится при подписании</td></tr>
-<tr><td data-label="Показатель">Обеспечительный платёж</td><td data-label="Значение">107 000 ₽</td><td data-label="Источник">возвращается по условиям договора</td></tr>
-<tr><td data-label="Показатель">Комиссия агента</td><td data-label="Значение">53 500 ₽</td><td data-label="Источник">в примере 50% месячной платы, размер оговаривают заранее</td></tr>
-<tr><td data-label="Показатель">Переезд и мелкие покупки</td><td data-label="Значение">20 000-40 000 ₽</td><td data-label="Источник">грузчики, шторы, бытовые мелочи</td></tr>
-<tr><td data-label="Показатель">Итого на въезд</td><td data-label="Значение">287 500-307 500 ₽</td><td data-label="Источник">без учёта коммунальных платежей</td></tr>
+<tr><td data-label="Статья">Плата за первый месяц</td><td data-label="Сумма в примере">107 000 ₽</td><td data-label="Комментарий">платится при подписании</td></tr>
+<tr><td data-label="Статья">Обеспечительный платёж</td><td data-label="Сумма в примере">107 000 ₽</td><td data-label="Комментарий">возвращается по условиям договора</td></tr>
+<tr><td data-label="Статья">Комиссия агента</td><td data-label="Сумма в примере">53 500 ₽</td><td data-label="Комментарий">в примере 50% месячной платы, размер оговаривают заранее</td></tr>
+<tr><td data-label="Статья">Переезд и мелкие покупки</td><td data-label="Сумма в примере">20 000-40 000 ₽</td><td data-label="Комментарий">грузчики, шторы, бытовые мелочи</td></tr>
+<tr><td data-label="Статья">Итого на въезд</td><td data-label="Сумма в примере">287 500-307 500 ₽</td><td data-label="Комментарий">без учёта коммунальных платежей</td></tr>
 </tbody>
 </table></div>
 <p>Цифры условные, размер залога и комиссии у каждой квартиры свой. Иногда собственник соглашается разбить обеспечительный платёж на две-три части, это тоже вопрос договорённости.</p>
@@ -132,13 +132,13 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Показатель">Срок</td><td data-label="Значение">до года это краткосрочный наём, от года до пяти обычный</td><td data-label="Источник">статья 683 ГК РФ</td></tr>
-<tr><td data-label="Показатель">Кто живёт</td><td data-label="Значение">все, кто будет постоянно жить с вами, указаны в договоре</td><td data-label="Источник">статья 677 ГК РФ</td></tr>
-<tr><td data-label="Показатель">Плата</td><td data-label="Значение">сумма, дата, способ оплаты, условия повышения</td><td data-label="Источник">статья 682 ГК РФ</td></tr>
-<tr><td data-label="Показатель">Коммунальные платежи</td><td data-label="Значение">кто платит какие услуги</td><td data-label="Источник">статья 678 ГК РФ</td></tr>
-<tr><td data-label="Показатель">Ремонт</td><td data-label="Значение">текущий на нанимателе, капитальный на собственнике, если договор не установил иное</td><td data-label="Источник">статья 681 ГК РФ</td></tr>
-<tr><td data-label="Показатель">Залог</td><td data-label="Значение">сумма и случаи, когда её удерживают</td><td data-label="Источник">статья 381.1 ГК РФ</td></tr>
-<tr><td data-label="Показатель">Расторжение</td><td data-label="Значение">как и за сколько предупреждать</td><td data-label="Источник">статья 687 ГК РФ</td></tr>
+<tr><td data-label="Пункт">Срок</td><td data-label="Что проверить">до года это краткосрочный наём, от года до пяти обычный</td><td data-label="Норма закона">статья 683 ГК РФ</td></tr>
+<tr><td data-label="Пункт">Кто живёт</td><td data-label="Что проверить">все, кто будет постоянно жить с вами, указаны в договоре</td><td data-label="Норма закона">статья 677 ГК РФ</td></tr>
+<tr><td data-label="Пункт">Плата</td><td data-label="Что проверить">сумма, дата, способ оплаты, условия повышения</td><td data-label="Норма закона">статья 682 ГК РФ</td></tr>
+<tr><td data-label="Пункт">Коммунальные платежи</td><td data-label="Что проверить">кто платит какие услуги</td><td data-label="Норма закона">статья 678 ГК РФ</td></tr>
+<tr><td data-label="Пункт">Ремонт</td><td data-label="Что проверить">текущий на нанимателе, капитальный на собственнике, если договор не установил иное</td><td data-label="Норма закона">статья 681 ГК РФ</td></tr>
+<tr><td data-label="Пункт">Залог</td><td data-label="Что проверить">сумма и случаи, когда её удерживают</td><td data-label="Норма закона">статья 381.1 ГК РФ</td></tr>
+<tr><td data-label="Пункт">Расторжение</td><td data-label="Что проверить">как и за сколько предупреждать</td><td data-label="Норма закона">статья 687 ГК РФ</td></tr>
 </tbody>
 </table></div>
 <p><strong>Повышение платы.</strong> Одностороннее изменение платы не допускается, кроме случаев, предусмотренных законом или договором (статья 682 ГК РФ). Если в договоре есть пункт о повышении, запишите конкретные условия: не чаще раза в год и не больше заранее названного процента.</p>
@@ -190,9 +190,9 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Показатель">Всё включено</td><td data-label="Значение">одна сумма в месяц</td><td data-label="Источник">цена обычно выше, уточните лимит по счётчикам</td></tr>
-<tr><td data-label="Показатель">По счётчикам</td><td data-label="Значение">собственник платит квитанцию, жилец возмещает воду и свет</td><td data-label="Источник">фото показаний при въезде и каждый месяц</td></tr>
-<tr><td data-label="Показатель">Вся квитанция</td><td data-label="Значение">жилец платит всё, включая содержание дома</td><td data-label="Источник">взносы на капремонт по закону платит собственник, это стоит обсудить</td></tr>
+<tr><td data-label="Схема">Всё включено</td><td data-label="Как выглядит">одна сумма в месяц</td><td data-label="На что смотреть">цена обычно выше, уточните лимит по счётчикам</td></tr>
+<tr><td data-label="Схема">По счётчикам</td><td data-label="Как выглядит">собственник платит квитанцию, жилец возмещает воду и свет</td><td data-label="На что смотреть">фото показаний при въезде и каждый месяц</td></tr>
+<tr><td data-label="Схема">Вся квитанция</td><td data-label="Как выглядит">жилец платит всё, включая содержание дома</td><td data-label="На что смотреть">взносы на капремонт по закону платит собственник, это стоит обсудить</td></tr>
 </tbody>
 </table></div>
 <p>Взносы на капитальный ремонт и налог на имущество это расходы собственника по закону. Если в договоре написано, что вы платите всю квитанцию, уточните, входит ли туда капремонт, и решите это до подписания.</p>

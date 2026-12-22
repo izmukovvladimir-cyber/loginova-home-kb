@@ -23,7 +23,7 @@ h3{font-weight:700;font-size:21px;line-height:1.3;margin:34px 0 10px}
 p,li,figcaption,td,th{text-wrap:pretty}p{margin:0 0 16px}ul,ol{padding-left:22px;margin:0 0 18px}li{margin:6px 0}
 .meta{font:15px/1.4 Inter,sans-serif;color:var(--muted);margin-bottom:22px}
 img{max-width:100%;height:auto;display:block;border-radius:12px}
-.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
+li.chk{list-style:none;position:relative}li.chk::before{content:"";position:absolute;left:-1.45em;top:.42em;width:.85em;height:.85em;border:2px solid var(--brand);border-radius:4px}.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
 .qa{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--brand);border-radius:12px;padding:18px 22px;margin:22px 0}.qa p{margin:0;font-style:italic}
 .rel,.author{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px 22px 14px;margin:40px 0 0}.rel h2,.author h2{font-size:21px;margin:18px 0 10px}.rel a,.author a{color:var(--brand)}
 a{color:var(--brand);text-underline-offset:3px}strong{font-weight:700}
@@ -111,10 +111,10 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Вычет">НДФЛ за год (150 000 × 12 × 13%)</td><td data-label="Лимит расходов">234 000 ₽.</td><td data-label="Возврат при ставке 13%">234 000 ₽.</td></tr>
-<tr><td data-label="Вычет">Вычет за покупку, расходы</td><td data-label="Лимит расходов">2 000 000 ₽.</td><td data-label="Возврат при ставке 13%">2 000 000 ₽.</td></tr>
-<tr><td data-label="Вычет">Возврат в первый год</td><td data-label="Лимит расходов">234 000 ₽.</td><td data-label="Возврат при ставке 13%">234 000 ₽.</td></tr>
-<tr><td data-label="Вычет">Остаток к возврату на следующий год</td><td data-label="Лимит расходов">26 000 ₽.</td><td data-label="Возврат при ставке 13%">26 000 ₽.</td></tr>
+<tr><td data-label="Показатель">НДФЛ за год (150 000 × 12 × 13%)</td><td data-label="Супруг 1">234 000 ₽.</td><td data-label="Супруг 2">234 000 ₽.</td></tr>
+<tr><td data-label="Показатель">Вычет за покупку, расходы</td><td data-label="Супруг 1">2 000 000 ₽.</td><td data-label="Супруг 2">2 000 000 ₽.</td></tr>
+<tr><td data-label="Показатель">Возврат в первый год</td><td data-label="Супруг 1">234 000 ₽.</td><td data-label="Супруг 2">234 000 ₽.</td></tr>
+<tr><td data-label="Показатель">Остаток к возврату на следующий год</td><td data-label="Супруг 1">26 000 ₽.</td><td data-label="Супруг 2">26 000 ₽.</td></tr>
 </tbody>
 </table></div>
 <p>Итого за покупку семья вернёт 520 000 ₽ за два года, если в следующем году у каждого будет НДФЛ не меньше 26 000 ₽. Вычет по процентам считают отдельно по сумме фактически уплаченных процентов: из суммы кредита её посчитать нельзя, нужна справка банка.</p>
@@ -159,11 +159,11 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Вычет">Готовая квартира</td><td data-label="Лимит расходов">Договор купли-продажи, документы об оплате. Выписку ЕГРН налоговая получает сама, её можно приложить по желанию.</td></tr>
-<tr><td data-label="Вычет">Новостройка по ДДУ</td><td data-label="Лимит расходов">Договор участия в долевом строительстве, передаточный акт, документы об оплате.</td></tr>
-<tr><td data-label="Вычет">Ипотека</td><td data-label="Лимит расходов">Кредитный договор, справка банка об уплаченных процентах, документы об оплате процентов.</td></tr>
-<tr><td data-label="Вычет">Супруги</td><td data-label="Лимит расходов">Заявление о распределении расходов, свидетельство о браке.</td></tr>
-<tr><td data-label="Вычет">Квартира на ребёнка</td><td data-label="Лимит расходов">Свидетельство о рождении ребёнка, документы о покупке и оплате.</td></tr>
+<tr><td data-label="Ситуация">Готовая квартира</td><td data-label="Документы">Договор купли-продажи, документы об оплате. Выписку ЕГРН налоговая получает сама, её можно приложить по желанию.</td></tr>
+<tr><td data-label="Ситуация">Новостройка по ДДУ</td><td data-label="Документы">Договор участия в долевом строительстве, передаточный акт, документы об оплате.</td></tr>
+<tr><td data-label="Ситуация">Ипотека</td><td data-label="Документы">Кредитный договор, справка банка об уплаченных процентах, документы об оплате процентов.</td></tr>
+<tr><td data-label="Ситуация">Супруги</td><td data-label="Документы">Заявление о распределении расходов, свидетельство о браке.</td></tr>
+<tr><td data-label="Ситуация">Квартира на ребёнка</td><td data-label="Документы">Свидетельство о рождении ребёнка, документы о покупке и оплате.</td></tr>
 </tbody>
 </table></div>
 <p>В упрощённом порядке документы не прикладывают: налоговая получает сведения от банка.</p>

@@ -23,7 +23,7 @@ h3{font-weight:700;font-size:21px;line-height:1.3;margin:34px 0 10px}
 p,li,figcaption,td,th{text-wrap:pretty}p{margin:0 0 16px}ul,ol{padding-left:22px;margin:0 0 18px}li{margin:6px 0}
 .meta{font:15px/1.4 Inter,sans-serif;color:var(--muted);margin-bottom:22px}
 img{max-width:100%;height:auto;display:block;border-radius:12px}
-.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
+li.chk{list-style:none;position:relative}li.chk::before{content:"";position:absolute;left:-1.45em;top:.42em;width:.85em;height:.85em;border:2px solid var(--brand);border-radius:4px}.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
 .qa{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--brand);border-radius:12px;padding:18px 22px;margin:22px 0}.qa p{margin:0;font-style:italic}
 .rel,.author{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px 22px 14px;margin:40px 0 0}.rel h2,.author h2{font-size:21px;margin:18px 0 10px}.rel a,.author a{color:var(--brand)}
 a{color:var(--brand);text-underline-offset:3px}strong{font-weight:700}
@@ -104,9 +104,9 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Срок просрочки">Самостоятельная продажа с согласия банка</td><td data-label="Что обычно происходит">14,5 млн ₽ (с торгом)</td><td data-label="Что можно сделать">Около 0,3 млн ₽ на сделку</td><td data-label="Сценарий">Около 5,2 млн ₽</td></tr>
-<tr><td data-label="Срок просрочки">Торги с первой попытки</td><td data-label="Что обычно происходит">12 млн ₽ (80% от 15)</td><td data-label="Что можно сделать">Исполнительный сбор и расходы торгов</td><td data-label="Сценарий">3 млн ₽ до этих расходов</td></tr>
-<tr><td data-label="Срок просрочки">Повторные торги</td><td data-label="Что обычно происходит">10,2 млн ₽ (минус 15%)</td><td data-label="Что можно сделать">Те же</td><td data-label="Сценарий">1,2 млн ₽ до этих расходов</td></tr>
+<tr><td data-label="Сценарий">Самостоятельная продажа с согласия банка</td><td data-label="Цена продажи">14,5 млн ₽ (с торгом)</td><td data-label="Расходы">Около 0,3 млн ₽ на сделку</td><td data-label="Остаётся семье">Около 5,2 млн ₽</td></tr>
+<tr><td data-label="Сценарий">Торги с первой попытки</td><td data-label="Цена продажи">12 млн ₽ (80% от 15)</td><td data-label="Расходы">Исполнительный сбор и расходы торгов</td><td data-label="Остаётся семье">3 млн ₽ до этих расходов</td></tr>
+<tr><td data-label="Сценарий">Повторные торги</td><td data-label="Цена продажи">10,2 млн ₽ (минус 15%)</td><td data-label="Расходы">Те же</td><td data-label="Остаётся семье">1,2 млн ₽ до этих расходов</td></tr>
 </tbody>
 </table></div>
 <p>Цифры условные, но порядок разницы реальный: самостоятельная продажа сохраняет семье миллионы.</p>
@@ -138,10 +138,10 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Срок просрочки">Доход после потери работы</td><td data-label="Что обычно происходит">180 000 ₽</td></tr>
-<tr><td data-label="Срок просрочки">Расходы на жизнь</td><td data-label="Что обычно происходит">150 000 ₽</td></tr>
-<tr><td data-label="Срок просрочки">Ипотека</td><td data-label="Что обычно происходит">120 000 ₽</td></tr>
-<tr><td data-label="Срок просрочки">Дефицит</td><td data-label="Что обычно происходит">90 000 ₽</td></tr>
+<tr><td data-label="Статья">Доход после потери работы</td><td data-label="В месяц">180 000 ₽</td></tr>
+<tr><td data-label="Статья">Расходы на жизнь</td><td data-label="В месяц">150 000 ₽</td></tr>
+<tr><td data-label="Статья">Ипотека</td><td data-label="В месяц">120 000 ₽</td></tr>
+<tr><td data-label="Статья">Дефицит</td><td data-label="В месяц">90 000 ₽</td></tr>
 </tbody>
 </table></div>
 <p>Накоплений хватит примерно на 6-7 месяцев. Если подать на ипотечные каникулы и на время перестать платить по ипотеке, дефицита не будет. Накопления останутся на случай, если поиск работы затянется. Если ждать, пока деньги кончатся, к седьмому месяцу семья подойдёт без запаса и с риском просрочки. Поэтому считать и идти в банк нужно в первую неделю.</p>
@@ -208,14 +208,14 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 <p>Третий сценарий почти всегда самый дорогой. Первый и второй сравниваются по деньгам и по тому, насколько реально восстановить доход.</p>
 <h2>Мой чек-лист, если платить ипотеку стало трудно</h2>
 <ul>
-<li>[ ] Посчитала, сколько месяцев смогу платить из накоплений</li>
-<li>[ ] Перечитала договор ипотеки и страхования</li>
-<li>[ ] Позвонила в банк до первой просрочки</li>
-<li>[ ] Собрала документы о причине: справки, больничный, приказ о сокращении</li>
-<li>[ ] Узнала, подхожу ли под ипотечные каникулы</li>
-<li>[ ] Попросила у банка варианты реструктуризации</li>
-<li>[ ] Узнала рыночную цену квартиры и остаток долга</li>
-<li>[ ] Посчитала сценарий продажи с согласия банка</li>
+<li class="chk">Посчитала, сколько месяцев смогу платить из накоплений</li>
+<li class="chk">Перечитала договор ипотеки и страхования</li>
+<li class="chk">Позвонила в банк до первой просрочки</li>
+<li class="chk">Собрала документы о причине: справки, больничный, приказ о сокращении</li>
+<li class="chk">Узнала, подхожу ли под ипотечные каникулы</li>
+<li class="chk">Попросила у банка варианты реструктуризации</li>
+<li class="chk">Узнала рыночную цену квартиры и остаток долга</li>
+<li class="chk">Посчитала сценарий продажи с согласия банка</li>
 </ul>
 <section class="cta"><h2>Разбор вашей ситуации с ипотекой</h2>
 <p>Я, Натали Логинова, посчитаю ваши сценарии: продолжать платить с каникулами или реструктуризацией, продать квартиру с согласия банка или рефинансировать. Скажу, сколько останется семье в каждом варианте и как разговаривать с банком. Если решите продавать, подберу покупателя и проведу сделку с погашением ипотеки, а потом подберу новое жильё под ваш бюджет.</p>

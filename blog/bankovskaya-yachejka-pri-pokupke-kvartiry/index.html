@@ -23,7 +23,7 @@ h3{font-weight:700;font-size:21px;line-height:1.3;margin:34px 0 10px}
 p,li,figcaption,td,th{text-wrap:pretty}p{margin:0 0 16px}ul,ol{padding-left:22px;margin:0 0 18px}li{margin:6px 0}
 .meta{font:15px/1.4 Inter,sans-serif;color:var(--muted);margin-bottom:22px}
 img{max-width:100%;height:auto;display:block;border-radius:12px}
-.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
+li.chk{list-style:none;position:relative}li.chk::before{content:"";position:absolute;left:-1.45em;top:.42em;width:.85em;height:.85em;border:2px solid var(--brand);border-radius:4px}.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
 .qa{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--brand);border-radius:12px;padding:18px 22px;margin:22px 0}.qa p{margin:0;font-style:italic}
 .rel,.author{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px 22px 14px;margin:40px 0 0}.rel h2,.author h2{font-size:21px;margin:18px 0 10px}.rel a,.author a{color:var(--brand)}
 a{color:var(--brand);text-underline-offset:3px}strong{font-weight:700}
@@ -90,9 +90,9 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Условие">Аренда сейфа на срок сделки</td><td data-label="Как писать">Тариф банка зависит от размера сейфа и срока, у ряда банков пакет для сделки стоит несколько тысяч рублей</td><td data-label="Что оплачивается">По договорённости сторон</td></tr>
-<tr><td data-label="Условие">Пересчёт и проверка подлинности купюр</td><td data-label="Как писать">В одних банках входит в пакет для сделки, в других оплачивается отдельно</td><td data-label="Что оплачивается">По договорённости сторон</td></tr>
-<tr><td data-label="Условие">Снятие крупной суммы наличными</td><td data-label="Как писать">Условия зависят от банка и вида счёта</td><td data-label="Что оплачивается">Покупатель</td></tr>
+<tr><td data-label="Что оплачивается">Аренда сейфа на срок сделки</td><td data-label="Как бывает">Тариф банка зависит от размера сейфа и срока, у ряда банков пакет для сделки стоит несколько тысяч рублей</td><td data-label="Кто платит">По договорённости сторон</td></tr>
+<tr><td data-label="Что оплачивается">Пересчёт и проверка подлинности купюр</td><td data-label="Как бывает">В одних банках входит в пакет для сделки, в других оплачивается отдельно</td><td data-label="Кто платит">По договорённости сторон</td></tr>
+<tr><td data-label="Что оплачивается">Снятие крупной суммы наличными</td><td data-label="Как бывает">Условия зависят от банка и вида счёта</td><td data-label="Кто платит">Покупатель</td></tr>
 </tbody>
 </table></div>
 <p>Точные тарифы смотрите на сайте банка в разделе для сделок с недвижимостью. Аккредитив в ряде банков тоже стоит несколько тысяч рублей, поэтому при сравнении смотрите ещё и на то, какие документы останутся у вас после сделки.</p>
@@ -150,12 +150,12 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Условие">Где деньги</td><td data-label="Как писать">В сейфе, банк не проверяет содержимое</td><td data-label="Что оплачивается">Зарезервированы в банке</td><td data-label="Как бывает">На счёте банка или оператора сервиса</td></tr>
-<tr><td data-label="Условие">Кто проверяет условие</td><td data-label="Как писать">Сотрудник банка по документу из договора</td><td data-label="Что оплачивается">Банк по документам из условий аккредитива</td><td data-label="Как бывает">Банк или сервис по своим правилам</td></tr>
-<tr><td data-label="Условие">Наличные</td><td data-label="Как писать">Да</td><td data-label="Что оплачивается">Нет</td><td data-label="Как бывает">Нет</td></tr>
-<tr><td data-label="Условие">Чем подтверждается оплата</td><td data-label="Как писать">Расписка продавца и выписки покупателя о снятии</td><td data-label="Что оплачивается">Банковские документы</td><td data-label="Как бывает">Банковские документы</td></tr>
-<tr><td data-label="Условие">Фальшивые купюры</td><td data-label="Как писать">Возможны, если не проверили подлинность</td><td data-label="Что оплачивается">Исключены</td><td data-label="Как бывает">Исключены</td></tr>
-<tr><td data-label="Условие">Визиты в банк</td><td data-label="Как писать">Обычно закладка и выемка в отделении</td><td data-label="Что оплачивается">Зависит от банка, бывает онлайн</td><td data-label="Как бывает">Зависит от сервиса, часто онлайн</td></tr>
+<tr><td data-label="">Где деньги</td><td data-label="Банковская ячейка">В сейфе, банк не проверяет содержимое</td><td data-label="Аккредитив">Зарезервированы в банке</td><td data-label="Сервис безопасных расчётов">На счёте банка или оператора сервиса</td></tr>
+<tr><td data-label="">Кто проверяет условие</td><td data-label="Банковская ячейка">Сотрудник банка по документу из договора</td><td data-label="Аккредитив">Банк по документам из условий аккредитива</td><td data-label="Сервис безопасных расчётов">Банк или сервис по своим правилам</td></tr>
+<tr><td data-label="">Наличные</td><td data-label="Банковская ячейка">Да</td><td data-label="Аккредитив">Нет</td><td data-label="Сервис безопасных расчётов">Нет</td></tr>
+<tr><td data-label="">Чем подтверждается оплата</td><td data-label="Банковская ячейка">Расписка продавца и выписки покупателя о снятии</td><td data-label="Аккредитив">Банковские документы</td><td data-label="Сервис безопасных расчётов">Банковские документы</td></tr>
+<tr><td data-label="">Фальшивые купюры</td><td data-label="Банковская ячейка">Возможны, если не проверили подлинность</td><td data-label="Аккредитив">Исключены</td><td data-label="Сервис безопасных расчётов">Исключены</td></tr>
+<tr><td data-label="">Визиты в банк</td><td data-label="Банковская ячейка">Обычно закладка и выемка в отделении</td><td data-label="Аккредитив">Зависит от банка, бывает онлайн</td><td data-label="Сервис безопасных расчётов">Зависит от сервиса, часто онлайн</td></tr>
 </tbody>
 </table></div>
 <p>Если у покупателя деньги на счёте или в ипотеке, я выбираю аккредитив или сервис безопасных расчётов: деньги не покидают банк, и по ним остаётся выписка. Ячейку оставляю для сделок, где покупатель платит наличными и не хочет класть их на счёт. Как устроен аккредитив, в статье <a href="/blog/akkreditiv-pri-pokupke-kvartiry/">аккредитив при покупке квартиры</a>, про сервис безопасных расчётов в материале <a href="/blog/servis-bezopasnyh-raschetov/">сервис безопасных расчётов</a>.</p>

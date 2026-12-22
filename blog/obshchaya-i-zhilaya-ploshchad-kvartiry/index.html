@@ -23,7 +23,7 @@ h3{font-weight:700;font-size:21px;line-height:1.3;margin:34px 0 10px}
 p,li,figcaption,td,th{text-wrap:pretty}p{margin:0 0 16px}ul,ol{padding-left:22px;margin:0 0 18px}li{margin:6px 0}
 .meta{font:15px/1.4 Inter,sans-serif;color:var(--muted);margin-bottom:22px}
 img{max-width:100%;height:auto;display:block;border-radius:12px}
-.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
+li.chk{list-style:none;position:relative}li.chk::before{content:"";position:absolute;left:-1.45em;top:.42em;width:.85em;height:.85em;border:2px solid var(--brand);border-radius:4px}.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
 .qa{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--brand);border-radius:12px;padding:18px 22px;margin:22px 0}.qa p{margin:0;font-style:italic}
 .rel,.author{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px 22px 14px;margin:40px 0 0}.rel h2,.author h2{font-size:21px;margin:18px 0 10px}.rel a,.author a{color:var(--brand)}
 a{color:var(--brand);text-underline-offset:3px}strong{font-weight:700}
@@ -120,12 +120,12 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Помещение">Выписка из ЕГРН</td><td data-label="Общая площадь">есть</td><td data-label="Жилая площадь">нет</td><td data-label="Документ">нет</td></tr>
-<tr><td data-label="Помещение">Технический план</td><td data-label="Общая площадь">есть</td><td data-label="Жилая площадь">если комнаты выделены</td><td data-label="Документ">проверять в документе</td></tr>
-<tr><td data-label="Помещение">Технический паспорт БТИ</td><td data-label="Общая площадь">есть</td><td data-label="Жилая площадь">есть</td><td data-label="Документ">отдельной строкой</td></tr>
-<tr><td data-label="Помещение">ДДУ</td><td data-label="Общая площадь">общая или приведённая</td><td data-label="Жилая площадь">смотреть в договоре</td><td data-label="Документ">если входит в формулу цены</td></tr>
-<tr><td data-label="Помещение">Акт приёма-передачи</td><td data-label="Общая площадь">по обмерам</td><td data-label="Жилая площадь">смотреть в акте</td><td data-label="Документ">смотреть в акте</td></tr>
-<tr><td data-label="Помещение">Объявление</td><td data-label="Общая площадь">как напишет продавец</td><td data-label="Жилая площадь">как напишет продавец</td><td data-label="Документ">как напишет продавец</td></tr>
+<tr><td data-label="Документ">Выписка из ЕГРН</td><td data-label="Общая площадь">есть</td><td data-label="Жилая площадь">нет</td><td data-label="Балкон и лоджия">нет</td></tr>
+<tr><td data-label="Документ">Технический план</td><td data-label="Общая площадь">есть</td><td data-label="Жилая площадь">если комнаты выделены</td><td data-label="Балкон и лоджия">проверять в документе</td></tr>
+<tr><td data-label="Документ">Технический паспорт БТИ</td><td data-label="Общая площадь">есть</td><td data-label="Жилая площадь">есть</td><td data-label="Балкон и лоджия">отдельной строкой</td></tr>
+<tr><td data-label="Документ">ДДУ</td><td data-label="Общая площадь">общая или приведённая</td><td data-label="Жилая площадь">смотреть в договоре</td><td data-label="Балкон и лоджия">если входит в формулу цены</td></tr>
+<tr><td data-label="Документ">Акт приёма-передачи</td><td data-label="Общая площадь">по обмерам</td><td data-label="Жилая площадь">смотреть в акте</td><td data-label="Балкон и лоджия">смотреть в акте</td></tr>
+<tr><td data-label="Документ">Объявление</td><td data-label="Общая площадь">как напишет продавец</td><td data-label="Жилая площадь">как напишет продавец</td><td data-label="Балкон и лоджия">как напишет продавец</td></tr>
 </tbody>
 </table></div>
 <p>Объявление стоит последним, и это мой честный рейтинг доверия. В объявлении к площади могут прибавить террасу или лоджию, указать площадь по проекту. Что именно сложили, уточняйте у продавца. Цифра для решения о покупке берётся только из документов.</p>

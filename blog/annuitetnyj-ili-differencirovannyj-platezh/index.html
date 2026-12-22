@@ -23,7 +23,7 @@ h3{font-weight:700;font-size:21px;line-height:1.3;margin:34px 0 10px}
 p,li,figcaption,td,th{text-wrap:pretty}p{margin:0 0 16px}ul,ol{padding-left:22px;margin:0 0 18px}li{margin:6px 0}
 .meta{font:15px/1.4 Inter,sans-serif;color:var(--muted);margin-bottom:22px}
 img{max-width:100%;height:auto;display:block;border-radius:12px}
-.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
+li.chk{list-style:none;position:relative}li.chk::before{content:"";position:absolute;left:-1.45em;top:.42em;width:.85em;height:.85em;border:2px solid var(--brand);border-radius:4px}.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
 .qa{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--brand);border-radius:12px;padding:18px 22px;margin:22px 0}.qa p{margin:0;font-style:italic}
 .rel,.author{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px 22px 14px;margin:40px 0 0}.rel h2,.author h2{font-size:21px;margin:18px 0 10px}.rel a,.author a{color:var(--brand)}
 a{color:var(--brand);text-underline-offset:3px}strong{font-weight:700}
@@ -62,10 +62,10 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="">Первый платёж</td></tr>
-<tr><td data-label="">Последний платёж</td></tr>
-<tr><td data-label="">Проценты за 20 лет</td></tr>
-<tr><td data-label="">Экономия дифференцированного</td></tr>
+<tr><td data-label="">Первый платёж</td><td data-label="Аннуитет, 6%">71 643 ₽</td><td data-label="Дифференцированный, 6%">91 667 ₽</td><td data-label="Аннуитет, 18%">154 331 ₽</td><td data-label="Дифференцированный, 18%">191 667 ₽</td></tr>
+<tr><td data-label="">Последний платёж</td><td data-label="Аннуитет, 6%">71 643 ₽</td><td data-label="Дифференцированный, 6%">41 875 ₽</td><td data-label="Аннуитет, 18%">154 331 ₽</td><td data-label="Дифференцированный, 18%">42 292 ₽</td></tr>
+<tr><td data-label="">Проценты за 20 лет</td><td data-label="Аннуитет, 6%">7,19 млн ₽</td><td data-label="Дифференцированный, 6%">6,03 млн ₽</td><td data-label="Аннуитет, 18%">27,04 млн ₽</td><td data-label="Дифференцированный, 18%">18,08 млн ₽</td></tr>
+<tr><td data-label="">Экономия дифференцированного</td><td data-label="Аннуитет, 6%"></td><td data-label="Дифференцированный, 6%">1,17 млн ₽</td><td data-label="Аннуитет, 18%"></td><td data-label="Дифференцированный, 18%">8,96 млн ₽</td></tr>
 </tbody>
 </table></div>
 <p>Что видно из таблицы:</p>
@@ -91,10 +91,10 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="">Заплачено всего</td></tr>
-<tr><td data-label="">Из них проценты</td></tr>
-<tr><td data-label="">Из них основной долг</td></tr>
-<tr><td data-label="">Остаток долга</td></tr>
+<tr><td data-label="За первые 5 лет">Заплачено всего</td><td data-label="Аннуитет 6%">4,30 млн ₽</td><td data-label="Дифференцированный 6%">5,13 млн ₽</td><td data-label="Аннуитет 18%">9,26 млн ₽</td><td data-label="Дифференцированный 18%">10,39 млн ₽</td></tr>
+<tr><td data-label="За первые 5 лет">Из них проценты</td><td data-label="Аннуитет 6%">2,79 млн ₽</td><td data-label="Дифференцированный 6%">2,63 млн ₽</td><td data-label="Аннуитет 18%">8,84 млн ₽</td><td data-label="Дифференцированный 18%">7,89 млн ₽</td></tr>
+<tr><td data-label="За первые 5 лет">Из них основной долг</td><td data-label="Аннуитет 6%">1,51 млн ₽</td><td data-label="Дифференцированный 6%">2,50 млн ₽</td><td data-label="Аннуитет 18%">0,42 млн ₽</td><td data-label="Дифференцированный 18%">2,50 млн ₽</td></tr>
+<tr><td data-label="За первые 5 лет">Остаток долга</td><td data-label="Аннуитет 6%">8,49 млн ₽</td><td data-label="Дифференцированный 6%">7,50 млн ₽</td><td data-label="Аннуитет 18%">9,58 млн ₽</td><td data-label="Дифференцированный 18%">7,50 млн ₽</td></tr>
 </tbody>
 </table></div>
 <p>При ставке 18% и аннуитете через пять лет остаётся 95,83% первоначального долга. За те же пять лет дифференцированная схема снижает долг до 7,5 млн ₽ при любой ставке, потому что основной долг гасится равными частями.</p>
@@ -112,9 +112,9 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="">15 лет</td></tr>
-<tr><td data-label="">20 лет</td></tr>
-<tr><td data-label="">25 лет</td></tr>
+<tr><td data-label="Срок">15 лет</td><td data-label="Аннуитет 6%: платёж / проценты">84 386 ₽ / 5,19</td><td data-label="Дифференцированный 6%: первый платёж / проценты">105 556 ₽ / 4,53</td><td data-label="Аннуитет 18%: платёж / проценты">161 042 ₽ / 18,99</td><td data-label="Дифференцированный 18%: первый платёж / проценты">205 556 ₽ / 13,57</td></tr>
+<tr><td data-label="Срок">20 лет</td><td data-label="Аннуитет 6%: платёж / проценты">71 643 ₽ / 7,19</td><td data-label="Дифференцированный 6%: первый платёж / проценты">91 667 ₽ / 6,03</td><td data-label="Аннуитет 18%: платёж / проценты">154 331 ₽ / 27,04</td><td data-label="Дифференцированный 18%: первый платёж / проценты">191 667 ₽ / 18,08</td></tr>
+<tr><td data-label="Срок">25 лет</td><td data-label="Аннуитет 6%: платёж / проценты">64 430 ₽ / 9,33</td><td data-label="Дифференцированный 6%: первый платёж / проценты">83 333 ₽ / 7,53</td><td data-label="Аннуитет 18%: платёж / проценты">151 743 ₽ / 35,52</td><td data-label="Дифференцированный 18%: первый платёж / проценты">183 333 ₽ / 22,57</td></tr>
 </tbody>
 </table></div>
 <p>Обратите внимание на ставку 18%. Удлинение срока с 15 до 25 лет снижает аннуитетный платёж всего на 9 299 ₽, с 161 042 ₽ до 151 743 ₽, а проценты за весь срок вырастают на 16,53 млн ₽. При высокой ставке длинный срок почти не облегчает платёж и очень дорого стоит. При ставке 6% та же операция снижает платёж на 19 956 ₽.</p>
@@ -166,8 +166,8 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="">Уменьшить срок</td><td data-label="За первые 5 лет">Платёж прежний, кредит закрывается за 187 месяцев вместо 240</td><td data-label="Срок">7,73 млн ₽</td></tr>
-<tr><td data-label="">Уменьшить платёж</td><td data-label="За первые 5 лет">Срок прежний, платёж 146 518 ₽ вместо 154 331 ₽</td><td data-label="Срок">1,19 млн ₽</td></tr>
+<tr><td data-label="Вариант">Уменьшить срок</td><td data-label="Что меняется">Платёж прежний, кредит закрывается за 187 месяцев вместо 240</td><td data-label="Экономия на процентах">7,73 млн ₽</td></tr>
+<tr><td data-label="Вариант">Уменьшить платёж</td><td data-label="Что меняется">Срок прежний, платёж 146 518 ₽ вместо 154 331 ₽</td><td data-label="Экономия на процентах">1,19 млн ₽</td></tr>
 </tbody>
 </table></div>
 <p>Те же 500 000 ₽ при ставке 6% экономят 0,90 млн ₽ при сокращении срока (кредит закрывается за 221 месяц) и 0,32 млн ₽ при снижении платежа до 67 852 ₽.</p>

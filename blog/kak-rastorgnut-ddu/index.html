@@ -23,7 +23,7 @@ h3{font-weight:700;font-size:21px;line-height:1.3;margin:34px 0 10px}
 p,li,figcaption,td,th{text-wrap:pretty}p{margin:0 0 16px}ul,ol{padding-left:22px;margin:0 0 18px}li{margin:6px 0}
 .meta{font:15px/1.4 Inter,sans-serif;color:var(--muted);margin-bottom:22px}
 img{max-width:100%;height:auto;display:block;border-radius:12px}
-.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
+li.chk{list-style:none;position:relative}li.chk::before{content:"";position:absolute;left:-1.45em;top:.42em;width:.85em;height:.85em;border:2px solid var(--brand);border-radius:4px}.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
 .qa{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--brand);border-radius:12px;padding:18px 22px;margin:22px 0}.qa p{margin:0;font-style:italic}
 .rel,.author{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px 22px 14px;margin:40px 0 0}.rel h2,.author h2{font-size:21px;margin:18px 0 10px}.rel a,.author a{color:var(--brand)}
 a{color:var(--brand);text-underline-offset:3px}strong{font-weight:700}
@@ -112,10 +112,10 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Способ">Без эскроу, односторонний отказ</td><td data-label="Когда подходит">Застройщик</td><td data-label="Что важно">20 рабочих дней</td><td data-label="Ситуация">Да, за пользование деньгами</td></tr>
-<tr><td data-label="Способ">Без эскроу, расторжение по суду</td><td data-label="Когда подходит">Застройщик</td><td data-label="Что важно">10 рабочих дней</td><td data-label="Ситуация">Да</td></tr>
-<tr><td data-label="Способ">Эскроу</td><td data-label="Когда подходит">Банк со счёта эскроу</td><td data-label="Что важно">После погашения записи в ЕГРН</td><td data-label="Ситуация">С застройщика при нарушениях</td></tr>
-<tr><td data-label="Способ">Соглашение сторон</td><td data-label="Когда подходит">По условиям соглашения</td><td data-label="Что важно">По соглашению</td><td data-label="Ситуация">По соглашению</td></tr>
+<tr><td data-label="Ситуация">Без эскроу, односторонний отказ</td><td data-label="Кто возвращает деньги">Застройщик</td><td data-label="Срок">20 рабочих дней</td><td data-label="Проценты">Да, за пользование деньгами</td></tr>
+<tr><td data-label="Ситуация">Без эскроу, расторжение по суду</td><td data-label="Кто возвращает деньги">Застройщик</td><td data-label="Срок">10 рабочих дней</td><td data-label="Проценты">Да</td></tr>
+<tr><td data-label="Ситуация">Эскроу</td><td data-label="Кто возвращает деньги">Банк со счёта эскроу</td><td data-label="Срок">После погашения записи в ЕГРН</td><td data-label="Проценты">С застройщика при нарушениях</td></tr>
+<tr><td data-label="Ситуация">Соглашение сторон</td><td data-label="Кто возвращает деньги">По условиям соглашения</td><td data-label="Срок">По соглашению</td><td data-label="Проценты">По соглашению</td></tr>
 </tbody>
 </table></div>
 <p>Правительство уже несколько раз вводило мораторий на начисление неустойки и процентов по ДДУ. Перед расчётом суммы проверьте, действует ли такой мораторий на дату вашего требования.</p>
@@ -190,11 +190,11 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Способ">Сбор доказательств и уведомление</td><td data-label="Когда подходит">Несколько дней</td><td data-label="Что важно">Насколько очевидно нарушение</td></tr>
-<tr><td data-label="Способ">Погашение записи о ДДУ в ЕГРН</td><td data-label="Когда подходит">Обычно несколько рабочих дней</td><td data-label="Что важно">Кто и как подаёт документы</td></tr>
-<tr><td data-label="Способ">Возврат денег с эскроу</td><td data-label="Когда подходит">После погашения записи</td><td data-label="Что важно">Условия договора эскроу</td></tr>
-<tr><td data-label="Способ">Возврат денег без эскроу</td><td data-label="Когда подходит">20 рабочих дней после отказа</td><td data-label="Что важно">Добросовестность застройщика</td></tr>
-<tr><td data-label="Способ">Суд, если застройщик спорит</td><td data-label="Когда подходит">Несколько месяцев</td><td data-label="Что важно">Нагрузка суда, позиция сторон</td></tr>
+<tr><td data-label="Этап">Сбор доказательств и уведомление</td><td data-label="Ориентир">Несколько дней</td><td data-label="От чего зависит">Насколько очевидно нарушение</td></tr>
+<tr><td data-label="Этап">Погашение записи о ДДУ в ЕГРН</td><td data-label="Ориентир">Обычно несколько рабочих дней</td><td data-label="От чего зависит">Кто и как подаёт документы</td></tr>
+<tr><td data-label="Этап">Возврат денег с эскроу</td><td data-label="Ориентир">После погашения записи</td><td data-label="От чего зависит">Условия договора эскроу</td></tr>
+<tr><td data-label="Этап">Возврат денег без эскроу</td><td data-label="Ориентир">20 рабочих дней после отказа</td><td data-label="От чего зависит">Добросовестность застройщика</td></tr>
+<tr><td data-label="Этап">Суд, если застройщик спорит</td><td data-label="Ориентир">Несколько месяцев</td><td data-label="От чего зависит">Нагрузка суда, позиция сторон</td></tr>
 </tbody>
 </table></div>
 <p>Это мои ориентиры по сделкам. Сроки по закону в таблице отмечены отдельно, остальное зависит от участников.</p>
@@ -213,11 +213,11 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Способ">Сколько получите</td><td data-label="Когда подходит">Сумму по договору, иногда с процентами</td><td data-label="Что важно">Рыночную цену прав на сегодня</td></tr>
-<tr><td data-label="Способ">Нужно согласие застройщика</td><td data-label="Когда подходит">Да, если нет нарушений</td><td data-label="Что важно">Если этого требует договор</td></tr>
-<tr><td data-label="Способ">Сколько по времени</td><td data-label="Когда подходит">От нескольких недель</td><td data-label="Что важно">Пока ищете покупателя</td></tr>
-<tr><td data-label="Способ">Налог</td><td data-label="Когда подходит">Обычно нет, если получаете ту же сумму</td><td data-label="Что важно">Возможен с разницы между ценой уступки и расходами</td></tr>
-<tr><td data-label="Способ">Ипотека</td><td data-label="Когда подходит">Гасят из возвращённых денег</td><td data-label="Что важно">Нужно согласие банка, покупатель гасит или переоформляет</td></tr>
+<tr><td data-label="">Сколько получите</td><td data-label="Расторжение">Сумму по договору, иногда с процентами</td><td data-label="Переуступка">Рыночную цену прав на сегодня</td></tr>
+<tr><td data-label="">Нужно согласие застройщика</td><td data-label="Расторжение">Да, если нет нарушений</td><td data-label="Переуступка">Если этого требует договор</td></tr>
+<tr><td data-label="">Сколько по времени</td><td data-label="Расторжение">От нескольких недель</td><td data-label="Переуступка">Пока ищете покупателя</td></tr>
+<tr><td data-label="">Налог</td><td data-label="Расторжение">Обычно нет, если получаете ту же сумму</td><td data-label="Переуступка">Возможен с разницы между ценой уступки и расходами</td></tr>
+<tr><td data-label="">Ипотека</td><td data-label="Расторжение">Гасят из возвращённых денег</td><td data-label="Переуступка">Нужно согласие банка, покупатель гасит или переоформляет</td></tr>
 </tbody>
 </table></div>
 <p>Я сравниваю оба варианта в рублях: сколько вернётся на руки при расторжении и сколько при переуступке с учётом налога, комиссии и срока.</p>

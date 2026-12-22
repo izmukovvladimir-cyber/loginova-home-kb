@@ -23,7 +23,7 @@ h3{font-weight:700;font-size:21px;line-height:1.3;margin:34px 0 10px}
 p,li,figcaption,td,th{text-wrap:pretty}p{margin:0 0 16px}ul,ol{padding-left:22px;margin:0 0 18px}li{margin:6px 0}
 .meta{font:15px/1.4 Inter,sans-serif;color:var(--muted);margin-bottom:22px}
 img{max-width:100%;height:auto;display:block;border-radius:12px}
-.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
+li.chk{list-style:none;position:relative}li.chk::before{content:"";position:absolute;left:-1.45em;top:.42em;width:.85em;height:.85em;border:2px solid var(--brand);border-radius:4px}.cover{margin:6px 0 26px}figure{margin:26px 0}figcaption{font:15px/1.5 Inter,sans-serif;color:var(--muted);margin-top:10px}
 .qa{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--brand);border-radius:12px;padding:18px 22px;margin:22px 0}.qa p{margin:0;font-style:italic}
 .rel,.author{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px 22px 14px;margin:40px 0 0}.rel h2,.author h2{font-size:21px;margin:18px 0 10px}.rel a,.author a{color:var(--brand)}
 a{color:var(--brand);text-underline-offset:3px}strong{font-weight:700}
@@ -88,10 +88,10 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Кто накладывает">Что запрещено</td><td data-label="Основание">Регистрация перехода права, ипотеки и других прав.</td><td data-label="Когда бывает">Распоряжение имуществом, при необходимости пользование.</td></tr>
-<tr><td data-label="Кто накладывает">Кто накладывает</td><td data-label="Основание">Пристав, суд.</td><td data-label="Когда бывает">Пристав, суд, суд по ходатайству следствия.</td></tr>
-<tr><td data-label="Кто накладывает">Опись имущества</td><td data-label="Основание">Нет.</td><td data-label="Когда бывает">Может составляться акт о наложении ареста (описи).</td></tr>
-<tr><td data-label="Кто накладывает">Последствие для сделки</td><td data-label="Основание">Росреестр приостанавливает регистрацию.</td><td data-label="Когда бывает">Росреестр приостанавливает регистрацию.</td></tr>
+<tr><td data-label="Признак">Что запрещено</td><td data-label="Запрет регистрационных действий">Регистрация перехода права, ипотеки и других прав.</td><td data-label="Арест">Распоряжение имуществом, при необходимости пользование.</td></tr>
+<tr><td data-label="Признак">Кто накладывает</td><td data-label="Запрет регистрационных действий">Пристав, суд.</td><td data-label="Арест">Пристав, суд, суд по ходатайству следствия.</td></tr>
+<tr><td data-label="Признак">Опись имущества</td><td data-label="Запрет регистрационных действий">Нет.</td><td data-label="Арест">Может составляться акт о наложении ареста (описи).</td></tr>
+<tr><td data-label="Признак">Последствие для сделки</td><td data-label="Запрет регистрационных действий">Росреестр приостанавливает регистрацию.</td><td data-label="Арест">Росреестр приостанавливает регистрацию.</td></tr>
 </tbody>
 </table></div>
 <p>Для покупателя разница небольшая: в обоих случаях сделку не зарегистрируют, пока ограничение не снимут. Росреестр приостанавливает регистрацию по одному и тому же основанию, пункту 37 части 1 статьи 26 закона о регистрации, где названы и арест, и запрет совершать определённые действия с недвижимостью.</p>
@@ -159,10 +159,10 @@ pre{white-space:pre-wrap;background:var(--soft);padding:14px 16px;border-radius:
 </tr>
 </thead>
 <tbody>
-<tr><td data-label="Кто накладывает">Направление постановления пристава о снятии ареста в Росреестр</td><td data-label="Основание">Трёхдневный срок со дня постановления (ч. 8 ст. 80 229-ФЗ).</td></tr>
-<tr><td data-label="Кто накладывает">Направление акта суда или органа об отмене ограничения</td><td data-label="Основание">Не более трёх рабочих дней (ч. 13 ст. 32 218-ФЗ).</td></tr>
-<tr><td data-label="Кто накладывает">Сообщение суда об отмене обеспечения иска</td><td data-label="Основание">Незамедлительно (ч. 4 ст. 144 ГПК РФ).</td></tr>
-<tr><td data-label="Кто накладывает">Внесение в ЕГРН сведений о наложении или снятии ареста или запрета</td><td data-label="Основание">Три рабочих дня с поступления акта в орган регистрации (п. 8 ч. 1 ст. 16 218-ФЗ).</td></tr>
+<tr><td data-label="Этап">Направление постановления пристава о снятии ареста в Росреестр</td><td data-label="Срок по закону">Трёхдневный срок со дня постановления (ч. 8 ст. 80 229-ФЗ).</td></tr>
+<tr><td data-label="Этап">Направление акта суда или органа об отмене ограничения</td><td data-label="Срок по закону">Не более трёх рабочих дней (ч. 13 ст. 32 218-ФЗ).</td></tr>
+<tr><td data-label="Этап">Сообщение суда об отмене обеспечения иска</td><td data-label="Срок по закону">Незамедлительно (ч. 4 ст. 144 ГПК РФ).</td></tr>
+<tr><td data-label="Этап">Внесение в ЕГРН сведений о наложении или снятии ареста или запрета</td><td data-label="Срок по закону">Три рабочих дня с поступления акта в орган регистрации (п. 8 ч. 1 ст. 16 218-ФЗ).</td></tr>
 </tbody>
 </table></div>
 <p>Срок между оплатой долга и постановлением пристава зависит от того, когда в ФССП поступят сведения об оплате или деньги будут перечислены взыскателю. Я закладываю этот этап в график сделки отдельно и не назначаю регистрацию, пока не увижу чистую выписку.</p>
