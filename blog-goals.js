@@ -107,6 +107,10 @@
     }
     if (!node || node === doc) return;
     var href = node.getAttribute("href") || "";
-    if (href && (isCta(href) || inCtaBox(node))) goal("cta_click", { slug: slug() });
+    if (href && (isCta(href) || inCtaBox(node))) {
+      // place: top | text | mid | end | author, from data-cta set by render_blog.py
+      var place = node.getAttribute("data-cta") || "";
+      goal("cta_click", place ? { slug: slug(), place: place } : { slug: slug() });
+    }
   }, true);
 })();
